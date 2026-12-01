@@ -14,6 +14,7 @@ const CALCULATOR_LINKS = [
 ];
 
 const RESEARCH_LINKS = [
+  { href: "/driver-license-compact/", label: "DLC Reciprocity", desc: "Out-of-state point & NRVC lookup" },
   { href: "/cases/", label: "Case Studies", desc: "Real-ledger 3-year financial audits" },
   { href: "/guides/", label: "Defense Guides", desc: "Statutory & courtroom playbooks" },
   { href: "/statutes/", label: "Statute Index", desc: "51-jurisdiction vehicle code reference" },
@@ -119,6 +120,7 @@ export default function Navigation() {
   const isStatesActive = pathname?.startsWith("/states");
   const isPitfallsActive = pathname?.startsWith("/pitfalls");
   const isResearchActive =
+    pathname?.startsWith("/driver-license-compact") ||
     pathname?.startsWith("/cases") ||
     pathname?.startsWith("/guides") ||
     pathname?.startsWith("/statutes") ||

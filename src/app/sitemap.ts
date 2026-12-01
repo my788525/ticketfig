@@ -38,6 +38,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const flagshipToolRoutes: MetadataRoute.Sitemap = [
     '/toolkits/',
     '/pitfalls/',
+    '/driver-license-compact/',
     '/calculators/ticket-error-forensics/',
     '/calculators/discovery-calibration-builder/',
     '/reports/2026-us-50-state-traffic-ticket-and-radar-appeal-index/',

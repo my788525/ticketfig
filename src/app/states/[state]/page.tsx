@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { TICKET_STATUTES_2026, TICKET_STATUTE_BY_SLUG } from "@/data/ticket_statutes_2026";
 import { JsonLd, breadcrumbJsonLd, faqJsonLd } from "@/components/JsonLd";
 import ToolPaywallDossier from "@/components/ToolPaywallDossier";
+import TableExitStrip from "@/components/TableExitStrip";
 
 export function generateStaticParams() {
   return TICKET_STATUTES_2026.map((s) => ({ state: s.slug }));
@@ -53,6 +54,15 @@ export default async function StateDetailPage({
   ];
 
   const avg3YrMinor = Math.round(2400 * (st.minorHikePct / 100) * (st.lookbackMonths / 12));
+  const avg3YrMajor = Math.round(2400 * (st.majorHikePct / 100) * (st.lookbackMonths / 12));
+  const minorBaseMid = Math.round((st.baseFineMinor[0] + st.baseFineMinor[1]) / 2);
+  const majorBaseMid = Math.round((st.baseFineMajor[0] + st.baseFineMajor[1]) / 2);
+  const minorCourtTotal = Math.round(minorBaseMid * st.assessmentMultiplier);
+  const majorCourtTotal = Math.round(majorBaseMid * st.assessmentMultiplier);
+  const example1Total = minorCourtTotal + avg3YrMinor;
+  const example2Total = majorCourtTotal + st.stateSurchargeAmount3Yr + avg3YrMajor;
+  const example3Cost = st.trafficSchoolEligible ? minorCourtTotal + 65 : 150;
+  const example3Savings = Math.max(0, example1Total - example3Cost);
 
   return (
     <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-8">
@@ -89,16 +99,16 @@ export default async function StateDetailPage({
         {/* Quick-Jump Anchor Pills */}
         <nav aria-label="Quick jump" className="flex flex-wrap gap-2 pt-2">
           <a href="#direct-answer" className="px-3 py-1 rounded-full bg-slate-100 hover:bg-[#0f2747] hover:text-white text-xs font-bold text-[#0f2747] transition">
-            Direct Statutory Answer
+            Key Takeaways
           </a>
           <a href="#benchmark-table" className="px-3 py-1 rounded-full bg-slate-100 hover:bg-[#0f2747] hover:text-white text-xs font-bold text-[#0f2747] transition">
-            {st.abbr} Benchmark Table
+            At-a-Glance Statutory Table
+          </a>
+          <a href="#worked-examples" className="px-3 py-1 rounded-full bg-slate-100 hover:bg-[#0f2747] hover:text-white text-xs font-bold text-[#0f2747] transition">
+            3 Worked Examples
           </a>
           <a href="#defense-kit" className="px-3 py-1 rounded-full bg-amber-100 hover:bg-[#c8a24a] text-xs font-bold text-[#0f2747] transition">
             Written Defense Kit
-          </a>
-          <a href="#statutory-rules" className="px-3 py-1 rounded-full bg-slate-100 hover:bg-[#0f2747] hover:text-white text-xs font-bold text-[#0f2747] transition">
-            Statutory Rules
           </a>
           <a href="#faq" className="px-3 py-1 rounded-full bg-slate-100 hover:bg-[#0f2747] hover:text-white text-xs font-bold text-[#0f2747] transition">
             FAQs
@@ -106,25 +116,37 @@ export default async function StateDetailPage({
         </nav>
       </div>
 
-      {/* Above-the-Fold Direct Statutory Answer Box */}
-      <div id="direct-answer" className="bg-white border-2 border-[#0f2747] rounded-2xl p-5 sm:p-6 shadow-sm space-y-2">
-        <div className="text-[11px] font-extrabold uppercase tracking-wider text-[#c8a24a]">
-          Direct Statutory Answer · {st.name} ({st.abbr})
-        </div>
+      {/* Part 1: Key Takeaways Summary Box */}
+      <section id="direct-answer" className="bg-white border-2 border-[#0f2747] rounded-2xl p-5 sm:p-6 shadow-sm space-y-3">
+        <h2 className="text-xs font-extrabold uppercase tracking-wider text-[#c8a24a]">
+          Key Takeaways · {st.name} ({st.abbr}) 2026
+        </h2>
         <p className="text-sm text-slate-800 leading-relaxed">
           Under <strong>{st.statuteRef}</strong>, a {st.name} speeding conviction adds{" "}
           <strong>{st.hasPoints ? `${st.minorPoints}–${st.majorPoints} DMV points` : "0 numeric DMV points"}</strong>{" "}
           ({st.pointSystemName}) and triggers an average <strong>+{st.minorHikePct}% to +{st.majorHikePct}%</strong>{" "}
           annual auto insurance surcharge over a <strong>{st.lookbackMonths}-month</strong> lookback (~$
-          {avg3YrMinor.toLocaleString()} on a $2,400/yr policy).{" "}
-          {st.trafficSchoolEligible
-            ? `Statutory traffic school / deferral is available (${st.trafficSchoolRule}).`
-            : `Traffic school does not automatically mask insurer surcharges (${st.trafficSchoolRule}).`}{" "}
-          {st.writtenDeclarationAvailable
-            ? `Mail-in Written Declaration is permitted under ${st.writtenDeclarationStatute}.`
-            : `Contestation requires court appearance or local counsel (${st.writtenDeclarationStatute}).`}
+          {avg3YrMinor.toLocaleString()} on a $2,400/yr policy).
         </p>
-      </div>
+        <ul className="text-xs sm:text-sm text-slate-700 space-y-1.5 list-disc pl-5">
+          <li>
+            <strong>Penalty Multiplier &amp; Surcharge:</strong> Base fines (${st.baseFineMinor[0]}–${st.baseFineMajor[1]}) scale by <strong>×{st.assessmentMultiplier}x</strong> court assessments
+            {st.stateSurchargeAmount3Yr > 0 ? ` plus $${st.stateSurchargeAmount3Yr.toLocaleString()} in direct state surcharges` : ""}.
+          </li>
+          <li>
+            <strong>Traffic School / Deferral:</strong>{" "}
+            {st.trafficSchoolEligible
+              ? `Available to mask or dismiss eligible tickets (${st.trafficSchoolRule}).`
+              : `Does not automatically mask insurer surcharges (${st.trafficSchoolRule}).`}
+          </li>
+          <li>
+            <strong>Written Declaration:</strong>{" "}
+            {st.writtenDeclarationAvailable
+              ? `Mail-in contestation is permitted under ${st.writtenDeclarationStatute}.`
+              : `Requires court appearance or local counsel (${st.writtenDeclarationStatute}).`}
+          </li>
+        </ul>
+      </section>
 
       {/* KPI Strip */}
       <div className="grid grid-cols-1 sm:grid-cols-4 gap-4 tabular-nums">
@@ -158,10 +180,10 @@ export default async function StateDetailPage({
         </div>
       </div>
 
-      {/* HTML Benchmark Table */}
+      {/* Part 2: At-a-Glance Statutory Data Table */}
       <div id="benchmark-table" className="bg-white border border-slate-200 rounded-2xl p-6 shadow-xs space-y-4">
         <h2 className="text-lg font-bold text-[#0f2747]">
-          {st.name} ({st.abbr}) 2026 Speeding Exposure Benchmark Table
+          At-a-Glance Statutory Data Table · {st.name} ({st.abbr})
         </h2>
         <div className="overflow-x-auto">
           <table className="w-full text-xs text-left border-collapse tabular-nums">
@@ -202,6 +224,63 @@ export default async function StateDetailPage({
           </table>
         </div>
       </div>
+
+      <TableExitStrip
+        calculationType={`state_statutory_table_${st.abbr}`}
+        summaryData={{
+          state: st.name,
+          abbr: st.abbr,
+          minor_hike_pct: st.minorHikePct,
+          major_hike_pct: st.majorHikePct,
+          lookback_months: st.lookbackMonths,
+          assessment_multiplier: st.assessmentMultiplier,
+          avg_3yr_minor_surcharge: avg3YrMinor,
+        }}
+      />
+
+      {/* Part 3: 3 Concrete Dollar Worked Examples */}
+      <section id="worked-examples" className="bg-white border border-slate-200 rounded-2xl p-6 shadow-xs space-y-4">
+        <div className="space-y-1">
+          <h2 className="text-lg font-bold text-[#0f2747]">
+            3 Concrete Dollar Worked Examples ({st.name} 2026)
+          </h2>
+          <p className="text-xs text-slate-600">
+            Modeled on a $2,400/yr baseline auto policy using {st.abbr}&apos;s ×{st.assessmentMultiplier}x assessment multiplier and {st.lookbackMonths}-month lookback.
+          </p>
+        </div>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-4 tabular-nums">
+          <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
+            <div className="text-[11px] font-extrabold uppercase tracking-wider text-slate-500">
+              Example 1 · Pay Minor Ticket
+            </div>
+            <div className="text-xl font-extrabold text-rose-700">${example1Total.toLocaleString()} Total</div>
+            <p className="text-xs text-slate-700 leading-relaxed">
+              Paying a 1–14 mph over ticket outright: ${minorBaseMid} midpoint base fine × {st.assessmentMultiplier}x = <strong>${minorCourtTotal.toLocaleString()}</strong> court total, plus <strong>${avg3YrMinor.toLocaleString()}</strong> in +{st.minorHikePct}%/yr insurance surcharges over {st.lookbackMonths} months.
+            </p>
+          </div>
+          <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
+            <div className="text-[11px] font-extrabold uppercase tracking-wider text-slate-500">
+              Example 2 · Major Speeding (15+ mph)
+            </div>
+            <div className="text-xl font-extrabold text-rose-800">${example2Total.toLocaleString()} Total</div>
+            <p className="text-xs text-slate-700 leading-relaxed">
+              Major conviction: ${majorBaseMid} base fine × {st.assessmentMultiplier}x = <strong>${majorCourtTotal.toLocaleString()}</strong>
+              {st.stateSurchargeAmount3Yr > 0 ? ` + $${st.stateSurchargeAmount3Yr.toLocaleString()} state surcharge` : ""}, plus <strong>${avg3YrMajor.toLocaleString()}</strong> in +{st.majorHikePct}%/yr insurance hikes.
+            </p>
+          </div>
+          <div className="p-4 rounded-xl bg-emerald-50 border border-emerald-200 space-y-2">
+            <div className="text-[11px] font-extrabold uppercase tracking-wider text-emerald-800">
+              Example 3 · {st.trafficSchoolEligible ? "Traffic School Mask" : "Written / Motion Dismissal"}
+            </div>
+            <div className="text-xl font-extrabold text-emerald-800">${example3Savings.toLocaleString()} Saved</div>
+            <p className="text-xs text-emerald-900 leading-relaxed">
+              {st.trafficSchoolEligible
+                ? `Paying $${minorCourtTotal.toLocaleString()} court total + ~$65 traffic school fee ($${example3Cost.toLocaleString()} total) masks the point and avoids $${avg3YrMinor.toLocaleString()} in surcharges.`
+                : `Contesting via ${st.writtenDeclarationStatute} (~$${example3Cost} filing/discovery prep) to win dismissal avoids the $${avg3YrMinor.toLocaleString()} 3-year insurance surcharge.`}
+            </p>
+          </div>
+        </div>
+      </section>
 
       {/* Inline Offer @ ~35-40% Scroll Depth */}
       <div id="defense-kit">
@@ -272,8 +351,9 @@ export default async function StateDetailPage({
         </Link>
       </div>
 
+      {/* Part 4: Frequently Asked Questions */}
       <section id="faq" className="bg-white border border-slate-200 rounded-2xl p-6 space-y-4">
-        <h2 className="text-lg font-bold text-[#0f2747]">{st.name} Traffic Ticket FAQs</h2>
+        <h2 className="text-lg font-bold text-[#0f2747]">Frequently Asked Questions · {st.name}</h2>
         <div className="space-y-3">
           {faqs.map((f) => (
             <div key={f.question} className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-1">
@@ -283,6 +363,17 @@ export default async function StateDetailPage({
           ))}
         </div>
       </section>
+
+      <TableExitStrip
+        calculationType={`state_faq_checklist_${st.abbr}`}
+        summaryData={{
+          state: st.name,
+          abbr: st.abbr,
+          example1_total: example1Total,
+          example2_total: example2Total,
+          example3_savings: example3Savings,
+        }}
+      />
     </div>
   );
 }

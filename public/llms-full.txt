@@ -4,7 +4,7 @@
 
 This is the machine-readable companion to https://ticketfig.com/llms.txt. It lists every
 indexable page on ticketfig.com with its canonical URL.
-## Complete page index (83 pages)
+## Complete page index (84 pages)
 
 ### Home
 - [TicketFig — 2026 US Ticket & Insurance Defense](https://ticketfig.com)
@@ -34,6 +34,9 @@ indexable page on ticketfig.com with its canonical URL.
 
 ### /disclaimer
 - [Legal Disclaimer & Scope Limitations (2026) | TicketFig](https://ticketfig.com/disclaimer/)
+
+### /driver-license-compact
+- [Driver License Compact (DLC) & Out-of-State Ticket Reciprocity (2026) | TicketFig](https://ticketfig.com/driver-license-compact/)
 
 ### /editorial-policy
 - [Editorial Policy & Verification Standards | TicketFig](https://ticketfig.com/editorial-policy/)

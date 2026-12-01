@@ -4,6 +4,7 @@ import { TICKET_STATUTES_2026 } from "@/data/ticket_statutes_2026";
 import { CASE_STUDIES_2026, GUIDES_2026 } from "@/data/cases_and_guides_2026";
 import ToolPaywallDossier from "@/components/ToolPaywallDossier";
 import HiddenTrapsCallout from "@/components/HiddenTrapsCallout";
+import TableExitStrip from "@/components/TableExitStrip";
 import { JsonLd, faqJsonLd } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
@@ -286,6 +287,12 @@ export default function HomePage() {
           </div>
           <div className="flex flex-wrap gap-3">
             <Link
+              href="/driver-license-compact/"
+              className="text-xs font-bold text-[#0b1120] underline hover:text-amber-600"
+            >
+              DLC Out-of-State Reciprocity →
+            </Link>
+            <Link
               href="/calculators/written-declaration-eligibility/"
               className="text-xs font-bold text-[#0b1120] underline hover:text-amber-600"
             >
@@ -344,6 +351,14 @@ export default function HomePage() {
             </tbody>
           </table>
         </div>
+
+        <TableExitStrip
+          calculationType="home_10_state_statutory_matrix"
+          summaryData={{
+            states_compared: MATRIX_STATES.join(", "),
+            table: "2026 State Traffic Ticket Appeal & Written Declaration Matrix",
+          }}
+        />
       </section>
 
       {/* Real-Ledger Case Studies */}
@@ -424,6 +439,14 @@ export default function HomePage() {
             </div>
           ))}
         </div>
+
+        <TableExitStrip
+          calculationType="home_faq_checklist"
+          summaryData={{
+            page: "ticketfig_home",
+            faqs: HOME_FAQS.length,
+          }}
+        />
       </section>
     </div>
   );
