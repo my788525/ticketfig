@@ -75,14 +75,16 @@ export default function SpeedCamera2027Page() {
       </section>
 
       <ToolPaywallDossier
-        badge="2027 Written Defense & Discovery Kit"
-        title="Unlock Written Declaration & Calibration Discovery Templates"
-        desc="Download editable .DOCX Written Declaration (TR-205) and radar/LiDAR/camera calibration discovery motions."
+        badge="2027 7-File Defense Bundle · Only $9.90"
+        title="TR-205 Trial by Written Declaration & Radar Calibration FOIA Packet (2027)"
+        desc="7-file instant download (.DOCX + .XLSX + 51-State DB + .PDF): TR-205 Declaration .DOCX, Radar/ETS FOIA Request .DOCX, 3-Year Insurance ROI .XLSX, 51-State DB, and Playbook .PDF — only $9.90."
+        price="$9.90"
+        pid="pdt_0NszjQCAXdRulcX0klalc"
         features={[
-          "Editable .DOCX Written Declaration Templates",
-          "Speed Camera & Radar Calibration Discovery",
-          "3-Year Insurance ROI Excel Ledger",
-          "51-State DMV Point Compendium",
+          "TR-205 Written Declaration .DOCX",
+          "Radar / ETS Calibration FOIA Request .DOCX",
+          "3-Year Insurance ROI .XLSX + 51-State DB",
+          "2027 Written Defense Playbook .PDF (7 Files Total)",
         ]}
       />
     </div>

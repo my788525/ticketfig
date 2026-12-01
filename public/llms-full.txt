@@ -4,7 +4,7 @@
 
 This is the machine-readable companion to https://ticketfig.com/llms.txt. It lists every
 indexable page on ticketfig.com with its canonical URL.
-## Complete page index (82 pages)
+## Complete page index (83 pages)
 
 ### Home
 - [TicketFig — 2026 US Ticket & Insurance Defense](https://ticketfig.com)
@@ -55,6 +55,9 @@ indexable page on ticketfig.com with its canonical URL.
 
 ### /privacy
 - [Privacy Policy — GDPR, CCPA & AdSense (2026) | TicketFig](https://ticketfig.com/privacy/)
+
+### /reports
+- [2026 US 50-State Traffic Ticket & Radar Appeal Index (51 Jurisdictions) | TicketFig](https://ticketfig.com/reports/2026-us-50-state-traffic-ticket-and-radar-appeal-index/)
 
 ### /states
 - [51-State Ticket, DMV & Insurance Schedules | TicketFig](https://ticketfig.com/states/)
@@ -117,7 +120,7 @@ indexable page on ticketfig.com with its canonical URL.
 - [Terms of Use & Legal Disclaimer (2026) | TicketFig](https://ticketfig.com/terms/)
 
 ### /toolkits
-- [VIP Traffic Defense Toolkit Store (2026) | TicketFig](https://ticketfig.com/toolkits/)
+- [TR-205 Trial by Written Declaration & Radar Calibration FOIA Packet (2027) | TicketFig](https://ticketfig.com/toolkits/)
 
 ### /wizard
 - [4-Step Ticket Defense & Insurance Wizard | TicketFig](https://ticketfig.com/wizard/)

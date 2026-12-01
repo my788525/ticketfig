@@ -4,6 +4,7 @@ import { TICKET_STATUTES_2026 } from "@/data/ticket_statutes_2026";
 import { CASE_STUDIES_2026, GUIDES_2026 } from "@/data/cases_and_guides_2026";
 import ToolPaywallDossier from "@/components/ToolPaywallDossier";
 import HiddenTrapsCallout from "@/components/HiddenTrapsCallout";
+import { JsonLd, faqJsonLd } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
   title: {
@@ -55,13 +56,42 @@ const CALCULATORS = [
   },
 ];
 
+const MATRIX_STATES = ["CA", "TX", "FL", "NY", "IL", "PA", "OH", "GA", "NC", "VA"];
+
+const HOME_FAQS = [
+  {
+    question: "Which states allow Trial by Written Declaration (mail-in speeding ticket appeal) in 2026?",
+    answer:
+      "California (CVC § 40902 via Form TR-205) and Oregon (ORS § 153.080) provide full statutory Trial by Written Declaration by mail. Several other states—including Florida (Fla. R. Traf. Ct. 6.340 affidavit in limited counties), Texas (Art. 45.0511 DSC / deferred disposition requests by mail), and Illinois—offer mail-in deferral or mitigation options, while states such as New York, Pennsylvania, Ohio, Georgia, North Carolina, and Virginia generally require an in-person or attorney appearance to contest.",
+  },
+  {
+    question: "How can radar or LiDAR calibration records get a speeding ticket dismissed?",
+    answer:
+      "Most state evidence codes require the citing agency to prove the speed-measuring device was properly calibrated and operated by a certified officer. In California, CVC § 40802 also requires a current Engineering and Traffic Survey (ETS) within 5–7 years for radar-enforced speed zones, or the speed reading is inadmissible as a prohibited speed trap. Requesting tuning-fork logs, LiDAR calibration certificates, and FCC/POST records in pre-trial discovery frequently results in dismissal or non-moving reductions.",
+  },
+  {
+    question: "How much does a single speeding ticket increase auto insurance over 3 years?",
+    answer:
+      "Across major U.S. jurisdictions, a minor speeding conviction (1–14 mph over) triggers an average +18% to +30% annual auto insurance surcharge over a 36-month lookback window—costing $1,300 to $2,400+ on a $2,400/year policy, plus state assessments such as New York's $300+ Driver Responsibility Assessment at 6 points.",
+  },
+  {
+    question: "Does Traffic School prevent insurance rate hikes in every state?",
+    answer:
+      "No. While California (CVC § 42005) and Texas (Art. 45.0511 DSC) mask or dismiss eligible citations so insurers do not see the conviction, states like New York (PIRP) only reduce DMV points without masking the conviction from your MVR, and North Carolina's Safe Driver Incentive Plan (SDIP) imposes mandatory +30% to +45% surcharges unless reduced via Prayer for Judgment Continued (PJC) or improper equipment.",
+  },
+];
+
 export default function HomePage() {
   const featuredStates = TICKET_STATUTES_2026.filter((s) =>
     ["CA", "NY", "NC", "TX", "FL", "VA", "IL", "NJ"].includes(s.abbr)
   );
+  const matrixStates = MATRIX_STATES.map((abbr) =>
+    TICKET_STATUTES_2026.find((s) => s.abbr === abbr)
+  ).filter((s): s is NonNullable<typeof s> => Boolean(s));
 
   return (
     <div className="space-y-14 sm:space-y-16 pb-12">
+      <JsonLd data={faqJsonLd(HOME_FAQS)} />
       {/* Executive Legal-Brief Hero */}
       <section className="bg-gradient-to-br from-[#0b1120] via-[#111827] to-[#18181b] text-white border-b border-zinc-800">
         <div className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 py-12 sm:py-20 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
@@ -91,6 +121,12 @@ export default function HomePage() {
                 className="px-6 py-3.5 rounded-xl bg-zinc-800/90 hover:bg-zinc-700 text-white border border-zinc-700 font-bold text-sm text-center transition"
               >
                 Calculate 3-Year Ticket Cost
+              </Link>
+              <Link
+                href="/reports/2026-us-50-state-traffic-ticket-and-radar-appeal-index/"
+                className="px-6 py-3.5 rounded-xl bg-zinc-900/90 hover:bg-zinc-800 text-amber-300 border border-amber-500/40 font-bold text-sm text-center transition"
+              >
+                2026 51-Jurisdiction Research Report
               </Link>
             </div>
           </div>
@@ -237,6 +273,79 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* 2026 State Traffic Ticket Appeal & Written Declaration Matrix */}
+      <section id="statutory-matrix" className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 space-y-5">
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <h2 className="text-2xl font-extrabold text-[#0b1120]">
+              2026 State Traffic Ticket Appeal &amp; Written Declaration Matrix
+            </h2>
+            <p className="text-sm text-slate-600 mt-1.5">
+              Top 10 U.S. jurisdictions compared by Written Declaration eligibility, controlling appeal statute, DMV points, and 3-year insurance surcharge exposure.
+            </p>
+          </div>
+          <div className="flex flex-wrap gap-3">
+            <Link
+              href="/calculators/written-declaration-eligibility/"
+              className="text-xs font-bold text-[#0b1120] underline hover:text-amber-600"
+            >
+              Written Declaration Tool →
+            </Link>
+            <Link
+              href="/toolkits/"
+              className="text-xs font-bold text-amber-600 hover:underline"
+            >
+              2026 Defense Toolkits →
+            </Link>
+          </div>
+        </div>
+
+        <div className="bg-white border border-slate-200 rounded-2xl shadow-xs overflow-x-auto">
+          <table className="w-full text-xs text-left border-collapse tabular-nums">
+            <thead>
+              <tr className="bg-slate-50 border-b border-slate-200 text-slate-600 uppercase text-[10px]">
+                <th className="py-3 px-4">State</th>
+                <th className="py-3 px-3">Controlling Statute</th>
+                <th className="py-3 px-3">Written Declaration / Mail Appeal</th>
+                <th className="py-3 px-3">Minor / Major Pts</th>
+                <th className="py-3 px-3">3-Yr Ins. Hike</th>
+                <th className="py-3 px-4">Traffic School / Deferral</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+              {matrixStates.map((s) => (
+                <tr key={s.abbr} className="hover:bg-slate-50/70">
+                  <td className="py-3 px-4 font-bold text-[#0b1120] whitespace-nowrap">
+                    <Link href={`/states/${s.slug}/`} className="hover:text-amber-600 underline decoration-slate-300">
+                      {s.name} ({s.abbr})
+                    </Link>
+                  </td>
+                  <td className="py-3 px-3 text-slate-700 font-mono text-[11px]">{s.writtenDeclarationStatute}</td>
+                  <td className="py-3 px-3">
+                    {s.writtenDeclarationAvailable ? (
+                      <span className="inline-block px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 font-bold">
+                        Eligible
+                      </span>
+                    ) : (
+                      <span className="inline-block px-2 py-0.5 rounded bg-slate-100 text-slate-700 font-semibold">
+                        Court / Counsel
+                      </span>
+                    )}
+                  </td>
+                  <td className="py-3 px-3 font-semibold text-slate-800">
+                    {s.hasPoints ? `${s.minorPoints} / ${s.majorPoints} pts` : "No Points"}
+                  </td>
+                  <td className="py-3 px-3 font-bold text-rose-700">
+                    +{s.minorHikePct}% to +{s.majorHikePct}%/yr
+                  </td>
+                  <td className="py-3 px-4 text-slate-600 max-w-xs">{s.trafficSchoolRule}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
       {/* Real-Ledger Case Studies */}
       <section className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 space-y-6">
         <div className="flex flex-wrap items-end justify-between gap-4">
@@ -298,6 +407,21 @@ export default function HomePage() {
               <h3 className="text-base font-bold text-[#0b1120] leading-snug">{g.title}</h3>
               <p className="text-xs text-slate-600 line-clamp-2">{g.description}</p>
             </Link>
+          ))}
+        </div>
+      </section>
+
+      {/* Statutory Defense FAQs */}
+      <section id="faq" className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 space-y-5">
+        <h2 className="text-2xl font-extrabold text-[#0b1120]">
+          2026 Traffic Ticket Appeal &amp; Written Declaration FAQs
+        </h2>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+          {HOME_FAQS.map((f) => (
+            <div key={f.question} className="bg-white border border-slate-200 rounded-xl p-5 space-y-2">
+              <h3 className="text-sm font-bold text-[#0b1120]">{f.question}</h3>
+              <p className="text-xs text-slate-600 leading-relaxed">{f.answer}</p>
+            </div>
           ))}
         </div>
       </section>

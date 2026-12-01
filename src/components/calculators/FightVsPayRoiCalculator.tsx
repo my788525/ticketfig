@@ -443,15 +443,17 @@ Thank you for your time and consideration.`;
       </div>
 
       <ToolPaywallDossier
-        badge="2026 Written Defense & Discovery Kit"
-        title="Unlock Complete Fight vs. Pay Legal Templates"
-        desc="Download editable .docx declarations, Radar/LiDAR calibration discovery requests, and the .xlsx 3-Year ROI Ledger."
+        badge="2027 7-File Defense Bundle · Only $9.90"
+        title="TR-205 Trial by Written Declaration & Radar Calibration FOIA Packet (2027)"
+        desc="7-file instant download (.DOCX + .XLSX + 51-State DB + .PDF): TR-205 Declaration .DOCX, Radar/ETS FOIA Request .DOCX, 3-Year Insurance ROI .XLSX, 51-State DB, and Playbook .PDF — only $9.90."
+        price="$9.90"
+        pid="pdt_0NszjQCAXdRulcX0klalc"
         dynamicAmount={`$${model.bestSavings.toLocaleString()} Savings`}
         features={[
-          ".docx Trial-by-Written-Declaration Templates",
-          "Radar & LiDAR Calibration Discovery Request",
-          ".xlsx 3-Year Insurance ROI Ledger",
-          "51-State Traffic School Cooldown Tracker",
+          "TR-205 Written Declaration .DOCX",
+          "Radar / ETS Calibration FOIA Request .DOCX",
+          "3-Year Insurance ROI .XLSX + 51-State DB",
+          "2027 Written Defense Playbook .PDF (7 Files Total)",
         ]}
       />
     </div>

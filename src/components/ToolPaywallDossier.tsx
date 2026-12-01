@@ -30,6 +30,7 @@ export default function ToolPaywallDossier({
   sampleLines,
 }: ToolPaywallDossierProps) {
   const [showQr, setShowQr] = useState(false);
+  const [showSamplePreview, setShowSamplePreview] = useState(false);
   const [previewTab, setPreviewTab] = useState<"docx" | "xlsx">("docx");
   const [paymentSuccess, setPaymentSuccess] = useState(false);
   const [hasActivePass, setHasActivePass] = useState(false);
@@ -37,6 +38,12 @@ export default function ToolPaywallDossier({
   const [inputKey, setInputKey] = useState("");
   const [passError, setPassError] = useState("");
   const [verifyingPass, setVerifyingPass] = useState(false);
+
+  const [emailOpen, setEmailOpen] = useState(false);
+  const [emailVal, setEmailVal] = useState("");
+  const [emailSending, setEmailSending] = useState(false);
+  const [emailSent, setEmailSent] = useState(false);
+  const [emailErr, setEmailErr] = useState("");
 
   const checkoutUrl = `https://checkout.dodopayments.com/buy/${encodeURIComponent(pid)}`;
   const qrImageUrl = `https://api.qrserver.com/v1/create-qr-code/?size=160x160&margin=4&data=${encodeURIComponent(checkoutUrl)}`;
@@ -65,9 +72,60 @@ export default function ToolPaywallDossier({
         if (savedKey && savedKey.startsWith("PASS-")) {
           setHasActivePass(true);
         }
+        if (dynamicAmount || (sampleLines && sampleLines.length > 0)) {
+          const issueText =
+            sampleLines && sampleLines.length > 0
+              ? sampleLines.map((s) => `${s.label}: ${s.value}`).join(" · ")
+              : `${docType}: ${dynamicAmount || "$2,140"}`;
+          localStorage.setItem(
+            "matrix_pro_prefill",
+            JSON.stringify({
+              amount: dynamicAmount || "$2,140",
+              calcTitle: title || docType,
+              issueSummary: issueText,
+              ts: Date.now(),
+            })
+          );
+        }
       } catch {}
     }
-  }, [storageKey]);
+  }, [storageKey, dynamicAmount, sampleLines, title, docType]);
+
+  const handleSendEmailNumbers = async (e: React.FormEvent) => {
+    e.preventDefault();
+    const clean = emailVal.trim().toLowerCase();
+    if (!clean || !clean.includes("@")) {
+      setEmailErr("Enter a valid email address.");
+      return;
+    }
+    setEmailSending(true);
+    setEmailErr("");
+    try {
+      const summaryData: Record<string, string> = {};
+      if (dynamicAmount) summaryData["3-Year Financial Exposure"] = dynamicAmount;
+      (sampleLines || []).forEach((s) => {
+        summaryData[s.label] = s.value;
+      });
+      summaryData["Source URL"] = typeof window !== "undefined" ? window.location.href : `https://${site}`;
+      const res = await fetch("https://send.lianu.com/api/report/send", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          recipient_email: clean,
+          site_domain: site,
+          calculation_type: title || docType,
+          summary_data: summaryData,
+        }),
+      });
+      if (!res.ok) throw new Error("fail");
+      setEmailSent(true);
+      setEmailVal("");
+    } catch {
+      setEmailErr("Could not send right now. Please try again.");
+    } finally {
+      setEmailSending(false);
+    }
+  };
 
   const handleVerifyPass = async () => {
     const clean = inputKey.trim().toUpperCase();
@@ -275,7 +333,7 @@ export default function ToolPaywallDossier({
                     <span>Option</span><span>3-Yr Cost</span><span>Points</span>
                   </div>
                   <div className="grid grid-cols-3"><span>Pay Ticket</span><span className="text-rose-400">$2,140</span><span>+2 pts</span></div>
-                  <div className="grid grid-cols-3"><span>Contest</span><span className="text-emerald-400">$24.99</span><span>0 pts</span></div>
+                  <div className="grid grid-cols-3"><span>Contest</span><span className="text-emerald-400">{price}</span><span>0 pts</span></div>
                 </div>
               )}
             </div>
@@ -367,14 +425,114 @@ export default function ToolPaywallDossier({
 
           <div className="pt-2 border-t border-slate-800 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-400">
             <span>Benchmark: 1-Hr Traffic Attorney ($350+) · 30-Day Money-Back Guarantee</span>
-            <button
-              type="button"
-              onClick={() => setShowPassModal(true)}
-              className="text-[#c8a24a] hover:underline font-semibold cursor-pointer"
-            >
-              Enter Pass Key
-            </button>
+            <div className="flex flex-wrap items-center gap-4">
+              <button
+                type="button"
+                onClick={() => {
+                  setEmailOpen((v) => !v);
+                  setEmailSent(false);
+                  setEmailErr("");
+                }}
+                className="text-sky-300 hover:text-sky-200 hover:underline font-semibold cursor-pointer"
+              >
+                {emailOpen ? "Close Email Form ✕" : "Email My Numbers (Free)"}
+              </button>
+              <button
+                type="button"
+                onClick={() => setShowSamplePreview((v) => !v)}
+                className="text-emerald-300 hover:text-emerald-200 hover:underline font-semibold cursor-pointer"
+              >
+                {showSamplePreview ? "Hide pre-filled sample ▴" : "Preview pre-filled sample ▾"}
+              </button>
+              <button
+                type="button"
+                onClick={() => setShowPassModal(true)}
+                className="text-[#c8a24a] hover:underline font-semibold cursor-pointer"
+              >
+                Enter Pass Key
+              </button>
+            </div>
           </div>
+
+          {emailOpen && (
+            <form
+              onSubmit={handleSendEmailNumbers}
+              className="mt-3 p-3 rounded-xl bg-slate-950 border border-slate-700 flex flex-wrap items-center gap-2"
+            >
+              {emailSent ? (
+                <span className="text-xs font-semibold text-emerald-400">
+                  ✓ Sent to your inbox! Check your email for your TicketFig numbers.
+                </span>
+              ) : (
+                <>
+                  <input
+                    type="email"
+                    required
+                    value={emailVal}
+                    onChange={(e) => setEmailVal(e.target.value)}
+                    placeholder="you@example.com"
+                    className="flex-1 min-w-[190px] rounded-lg bg-slate-900 border border-slate-700 px-3 py-1.5 text-xs text-white"
+                  />
+                  <button
+                    type="submit"
+                    disabled={emailSending}
+                    className="rounded-lg bg-[#059669] hover:bg-emerald-600 px-3.5 py-1.5 text-xs font-bold text-white cursor-pointer disabled:opacity-60"
+                  >
+                    {emailSending ? "Sending..." : "Send My Breakdown →"}
+                  </button>
+                  {emailErr && <span className="text-[11px] text-rose-400">{emailErr}</span>}
+                </>
+              )}
+            </form>
+          )}
+
+          {showSamplePreview && (
+            <div className="mt-3 rounded-xl border border-slate-700 bg-white text-slate-900 p-4 sm:p-5 space-y-3 shadow-inner">
+              <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 pb-2">
+                <span className="text-[10px] font-mono uppercase tracking-wider font-bold text-[#0f2747]">
+                  LIVE PRE-FILLED SAMPLE · {docType}
+                </span>
+                <span className="text-[10px] font-mono font-semibold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded-full">
+                  {dynamicAmount || "Auto-Calculated"}
+                </span>
+              </div>
+
+              <div className="font-serif text-xs leading-relaxed text-slate-800 space-y-2">
+                <p className="font-sans text-[11px] font-bold uppercase tracking-wider text-rose-700">
+                  TRIAL BY WRITTEN DECLARATION (TR-205) &amp; RADAR DISCOVERY
+                </p>
+                <p>
+                  <strong>Re: Statement of Facts &amp; Calibration Request</strong> — 3-Year Exposure:{" "}
+                  <strong>{dynamicAmount || "$2,140"}</strong>
+                  {sampleLines && sampleLines.length > 0
+                    ? ` (${sampleLines.map((s) => `${s.label}: ${s.value}`).join(" · ")})`
+                    : ""}
+                </p>
+                <p>
+                  Pursuant to governing Trial by Written Declaration and informal discovery statutes, Defendant requests foundational proof of speed-measuring calibration, current Engineering &amp; Traffic Survey (ETS) validity, and officer training certification.
+                </p>
+              </div>
+
+              <div className="relative pt-1">
+                <div className="select-none pointer-events-none blur-[3.5px] opacity-65 font-serif text-xs leading-relaxed text-slate-700 space-y-2">
+                  <p>
+                    <strong>2. RADAR / LIDAR &amp; ETS FOUNDATION:</strong> Absent NIST-traceable 90-day tuning-fork certification and an unexpired Engineering &amp; Traffic Survey, speed-trap evidence is inadmissible under state vehicle code.
+                  </p>
+                  <p>
+                    <strong>3. RELIEF REQUESTED:</strong> Defendant respectfully requests a finding of Not Guilty and full bail refund, or in the alternative preserves all rights to Trial de Novo.
+                  </p>
+                </div>
+                <div className="absolute inset-0 flex items-center justify-center bg-gradient-to-t from-white via-white/80 to-transparent p-3">
+                  <a
+                    href={`/toolkits/?amount=${encodeURIComponent(dynamicAmount || "$2,140")}&calc=${encodeURIComponent(title || docType)}#pro-suite`}
+                    className="inline-flex items-center justify-center rounded-xl bg-[#0f2747] hover:bg-[#1a3b68] px-4 py-2.5 text-xs font-extrabold text-white no-underline shadow-md transition"
+                  >
+                    Auto-Fill Full Filing in Pro Suite ($9.90) &rarr;
+                  </a>
+                </div>
+              </div>
+            </div>
+          )}
         </div>
       </div>
     </div>

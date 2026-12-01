@@ -225,18 +225,18 @@ export default function DiscoveryCalibrationBuilder() {
       </div>
 
       <ToolPaywallDossier
-        badge="2026 Radar / LiDAR Discovery & Written Declaration Suite"
-        title="Unlock Complete FOIA, Subpoena & TR-205 Filing Package"
-        desc="Download ready-to-serve .docx Informal Discovery Demands, Certified Mail Proof-of-Service Forms, and Device-Specific Calibration Cross-Exam Packets."
-        price="$39.99"
-        pid="pdt_0NsmwwK4lKGumexh2H00t"
+        badge="2027 7-File Defense Bundle · Only $9.90"
+        title="TR-205 Trial by Written Declaration & Radar Calibration FOIA Packet (2027)"
+        desc="7-file instant download (.DOCX + .XLSX + 51-State DB + .PDF): TR-205 Declaration .DOCX, Radar/ETS FOIA Request .DOCX, 3-Year Insurance ROI .XLSX, 51-State DB, and Playbook .PDF — only $9.90."
+        price="$9.90"
+        pid="pdt_0NszjQCAXdRulcX0klalc"
         dynamicAmount={device}
-        docType="Formal Discovery & Calibration Subpoena Kit"
+        docType="TR-205 & Radar Calibration FOIA Packet (7-File Bundle)"
         features={[
-          "Editable .docx Informal Discovery & FOIA Letters",
-          "Stalker DSR 2X / ProLaser 4 / Bee III Spec Sheets",
-          "Certified Mail Service & Motion to Compel Templates",
-          "All-Access Matrix Pass (Unlocks All Tools)",
+          "TR-205 Written Declaration .DOCX",
+          "Radar / ETS Calibration FOIA Request .DOCX",
+          "3-Year Insurance ROI .XLSX + 51-State DB",
+          "2027 Written Defense Playbook .PDF (7 Files Total)",
         ]}
         sampleLines={[
           { label: "Jurisdiction", value: `${st.name} (${st.statuteRef})` },

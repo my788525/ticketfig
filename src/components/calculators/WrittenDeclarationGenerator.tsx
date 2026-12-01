@@ -184,15 +184,57 @@ STATEMENT OF FACTS & EVIDENTIARY OBJECTIONS:
         </div>
       </div>
 
+      {/* Live Personalized A4 Written Declaration Preview (Sharp Top + Blurred Bottom) */}
+      <div className="rounded-2xl border-2 border-slate-300 bg-white shadow-lg overflow-hidden no-print">
+        <div className="bg-[#0f2747] px-5 py-3 flex flex-wrap items-center justify-between gap-2 text-white">
+          <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider">
+            <span className="inline-block w-2 h-2 rounded-full bg-emerald-400"></span>
+            <span>Live Personalized Defense Draft · {st.name}</span>
+          </div>
+          <span className="text-[11px] font-mono text-slate-300">{st.writtenDeclarationStatute}</span>
+        </div>
+        <div className="p-6 sm:p-8 font-serif text-slate-800 space-y-4">
+          <div className="border-b border-slate-200 pb-4 space-y-1.5">
+            <div className="text-[11px] font-sans font-bold uppercase tracking-widest text-rose-700">
+              IN THE TRAFFIC COURT OF {st.name.toUpperCase()} · {method.toUpperCase()} CHALLENGE
+            </div>
+            <h4 className="text-lg font-extrabold text-slate-950 font-sans">
+              TRIAL BY WRITTEN DECLARATION &amp; {method.toUpperCase()} CALIBRATION DISCOVERY ({allegedSpeed} MPH IN {speedZone} MPH)
+            </h4>
+          </div>
+          <p className="text-sm leading-relaxed text-slate-800">
+            <strong>STATEMENT OF FACTS:</strong> Defendant respectfully pleads <strong>NOT GUILTY</strong> under <strong>{st.statuteRef}</strong> for the alleged <strong>{allegedSpeed} mph in a posted {speedZone} mph zone</strong> (+{Math.max(1, allegedSpeed - speedZone)} mph). Pursuant to <strong>{st.writtenDeclarationStatute}</strong>, prosecution must establish certified {method} calibration and a valid Engineering &amp; Traffic Survey (ETS).
+          </p>
+          <div className="relative pt-2">
+            <div className="select-none pointer-events-none blur-[3.5px] opacity-65 space-y-2.5 text-sm leading-relaxed text-slate-700">
+              <p><strong>2. {method.toUpperCase()} FOUNDATION OBJECTION:</strong> No pre/post-shift tuning fork log or certified operator credentials have been admitted into evidence.</p>
+              <p><strong>3. PRAYER FOR DISMISSAL OR TRAFFIC SCHOOL:</strong> Defendant requests full dismissal or preservation of Trial de Novo and Traffic School eligibility.</p>
+            </div>
+            <div className="absolute inset-0 flex flex-col items-center justify-center bg-gradient-to-t from-white via-white/85 to-transparent p-4 text-center">
+              <a
+                href="https://checkout.dodopayments.com/buy/pdt_0NszjQCAXdRulcX0klalc?src=ticketfig_calculators_WrittenDeclarationGenerator&redirect_url=https%3A%2F%2Fticketfig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess"
+                data-offer-id="pdt_0NszjQCAXdRulcX0klalc"
+                className="inline-flex items-center justify-center rounded-xl bg-emerald-600 hover:bg-emerald-500 px-6 py-3 text-sm font-black text-white shadow-lg transition no-underline font-sans"
+              >
+                Unlock Custom {st.name} TR-205 + FOIA 7-File Packet ($9.90) →
+              </a>
+              <span className="mt-1.5 text-[11px] font-sans text-slate-600">✓ Pre-configured for {method} (+{Math.max(1, allegedSpeed - speedZone)} mph) · .DOCX + .XLSX + 51-State DB</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
       <ToolPaywallDossier
-        badge="2026 Written Defense & Discovery Kit"
-        title="Download Full TR-205 & Discovery Word Templates"
-        desc="Includes ready-to-file Word templates for California CVC § 40902, Oregon ORS § 153.080, Washington IRLJ 3.5, plus Certified Mail Discovery Motions."
+        badge="2027 7-File Defense Bundle · Only $9.90"
+        title="TR-205 Trial by Written Declaration & Radar Calibration FOIA Packet (2027)"
+        desc="7-file instant download (.DOCX + .XLSX + 51-State DB + .PDF): TR-205 Declaration .DOCX, Radar/ETS FOIA Request .DOCX, 3-Year Insurance ROI .XLSX, 51-State DB, and Playbook .PDF — only $9.90."
+        price="$9.90"
+        pid="pdt_0NszjQCAXdRulcX0klalc"
         features={[
-          "Form TR-205 & Trial de Novo (TR-220) Guide",
-          "Radar, LiDAR & Pace Discovery Word Motions",
-          "51-State Written Contest Eligibility Matrix",
-          "Officer Cross-Examination & ETS Checklist",
+          "TR-205 Written Declaration .DOCX",
+          "Radar / ETS Calibration FOIA Request .DOCX",
+          "3-Year Insurance ROI .XLSX + 51-State DB",
+          "2027 Written Defense Playbook .PDF (7 Files Total)",
         ]}
       />
     </div>

@@ -230,27 +230,27 @@ export default function FightVsPayRoiPage() {
         </div>
       </section>
 
-      {/* Free Estimate vs. Pro Written Defense & Discovery Kit */}
+      {/* Free Estimate vs. 7-File TR-205 & Radar FOIA Packet */}
       <section className="bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 space-y-5 no-print">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="space-y-1">
             <h2 className="text-xl font-extrabold text-[#0f2747]">
-              Free ROI Estimate vs. Pro Written Defense &amp; Discovery Kit
+              Free ROI Estimate vs. TR-205 &amp; Radar Calibration FOIA Packet (2027)
             </h2>
             <p className="text-xs sm:text-sm text-slate-600">
-              Compare what the free simulator gives you vs. the turnkey $24.99 defense packet (56x–128x 3-year ROI).
+              Compare what the free simulator gives you vs. the turnkey $9.90 7-file defense packet (.DOCX + .XLSX + 51-State DB + .PDF).
             </p>
           </div>
           <a
-            href="https://checkout.dodopayments.com/buy/pdt_0NsmklI8rw00LaBQM8xhq"
+            href="https://checkout.dodopayments.com/buy/pdt_0NszjQCAXdRulcX0klalc?src=ticketfig_calculators_fight-vs-pay-roi&redirect_url=https%3A%2F%2Fticketfig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess"
             target="_blank"
             rel="noopener noreferrer"
             data-matrix-offer="1"
             data-offer-slot="inline"
-            data-offer-id="pdt_0NsmklI8rw00LaBQM8xhq"
+            data-offer-id="pdt_0NszjQCAXdRulcX0klalc"
             className="px-4 py-2.5 rounded-xl bg-[#c8a24a] hover:bg-amber-400 text-slate-950 text-xs font-extrabold transition"
           >
-            Unlock Pro Defense Kit ($24.99) &rarr;
+            Unlock 7-File Defense Packet ($9.90) &rarr;
           </a>
         </div>
 
@@ -260,29 +260,29 @@ export default function FightVsPayRoiPage() {
               <tr className="border-b-2 border-slate-200 bg-slate-50 text-[#0f2747]">
                 <th className="py-3 px-3 font-bold">Deliverable / Leverage Factor</th>
                 <th className="py-3 px-3 font-bold">Free ROI Simulator ($0)</th>
-                <th className="py-3 px-3 font-bold text-[#059669]">Pro Written Defense &amp; Discovery Kit ($24.99)</th>
+                <th className="py-3 px-3 font-bold text-[#059669]">TR-205 &amp; Radar FOIA 7-File Packet ($9.90)</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-slate-200 text-slate-700">
               <tr>
                 <td className="py-2.5 px-3 font-semibold">3-Year Insurance &amp; Fine EV Comparison</td>
                 <td className="py-2.5 px-3">✓ Full 4-path calculation</td>
-                <td className="py-2.5 px-3 font-semibold text-[#0f2747]">✓ Included + .xlsx 3-Year ROI Audit Ledger</td>
+                <td className="py-2.5 px-3 font-semibold text-[#0f2747]">✓ Included + 3-Year Insurance ROI .XLSX &amp; 51-State DB</td>
               </tr>
               <tr>
                 <td className="py-2.5 px-3 font-semibold">Trial by Written Declaration (TR-205 / ORS § 153.080)</td>
                 <td className="py-2.5 px-3">Summary plea snippet only</td>
-                <td className="py-2.5 px-3 font-semibold text-[#0f2747]">✓ Editable .docx statutory declaration templates</td>
+                <td className="py-2.5 px-3 font-semibold text-[#0f2747]">✓ Editable TR-205 Declaration .DOCX + Playbook .PDF</td>
               </tr>
               <tr>
-                <td className="py-2.5 px-3 font-semibold">Radar / LiDAR / ETS Calibration Discovery Motion</td>
+                <td className="py-2.5 px-3 font-semibold">Radar / ETS Calibration FOIA &amp; Discovery Request</td>
                 <td className="py-2.5 px-3">&mdash; Not included</td>
-                <td className="py-2.5 px-3 font-semibold text-[#0f2747]">✓ Formal .docx discovery &amp; subpoena requests</td>
+                <td className="py-2.5 px-3 font-semibold text-[#0f2747]">✓ Formal Radar/ETS FOIA Request .DOCX</td>
               </tr>
               <tr>
-                <td className="py-2.5 px-3 font-semibold">3-Year ROI Leverage ($24.99 vs. $1,400–$3,200 risk)</td>
+                <td className="py-2.5 px-3 font-semibold">3-Year ROI Leverage ($9.90 vs. $1,400–$3,200 risk)</td>
                 <td className="py-2.5 px-3">Diagnostic only</td>
-                <td className="py-2.5 px-3 font-extrabold text-[#059669]">56x–128x Net Financial Leverage + All-Access Pass</td>
+                <td className="py-2.5 px-3 font-extrabold text-[#059669]">140x–320x Net Financial Leverage (7-File Bundle)</td>
               </tr>
             </tbody>
           </table>

@@ -40,6 +40,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/pitfalls/',
     '/calculators/ticket-error-forensics/',
     '/calculators/discovery-calibration-builder/',
+    '/reports/2026-us-50-state-traffic-ticket-and-radar-appeal-index/',
   ].map((r) => ({
     url: BASE + r,
     lastModified: '2026-11-27',

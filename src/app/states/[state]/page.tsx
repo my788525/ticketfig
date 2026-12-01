@@ -46,6 +46,10 @@ export default async function StateDetailPage({
       question: `Can I contest a ${st.name} traffic ticket by mail (Written Declaration)?`,
       answer: `${st.writtenDeclarationAvailable ? "Yes." : "Generally no."} ${st.writtenDeclarationRule} (Controlling rule: ${st.writtenDeclarationStatute}).`,
     },
+    {
+      question: `Do I have Radar or LiDAR calibration discovery rights in ${st.name}?`,
+      answer: `Yes. Under ${st.name} traffic court discovery and evidence rules (${st.statuteRef}), you can request the officer's speed-measuring device calibration logs, tuning-fork certificates, operator training records, and any applicable speed survey before trial. Use TicketFig's Discovery & Calibration Builder or 2026 Defense Toolkits to prepare your formal request.`,
+    },
   ];
 
   const avg3YrMinor = Math.round(2400 * (st.minorHikePct / 100) * (st.lookbackMonths / 12));
@@ -253,6 +257,18 @@ export default async function StateDetailPage({
           className="px-5 py-3 rounded-xl bg-[#059669] text-white text-xs font-bold hover:bg-emerald-600 transition"
         >
           Generate {st.abbr} Discovery / Written Defense Brief →
+        </Link>
+        <Link
+          href="/calculators/discovery-calibration-builder/"
+          className="px-5 py-3 rounded-xl bg-amber-500 text-zinc-950 text-xs font-bold hover:bg-amber-400 transition"
+        >
+          Radar &amp; LiDAR Calibration Discovery →
+        </Link>
+        <Link
+          href="/toolkits/"
+          className="px-5 py-3 rounded-xl border border-slate-300 bg-white text-[#0f2747] text-xs font-bold hover:border-[#0f2747] transition"
+        >
+          {st.abbr} 2026 Defense Toolkits →
         </Link>
       </div>
 

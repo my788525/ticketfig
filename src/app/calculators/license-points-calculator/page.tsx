@@ -242,7 +242,7 @@ export default function LicensePointsCalculatorPage() {
             </p>
           </div>
           <a
-            href="https://checkout.dodopayments.com/buy/pdt_0NsmklI8rw00LaBQM8xhq"
+            href="https://checkout.dodopayments.com/buy/pdt_0NsmklI8rw00LaBQM8xhq?src=ticketfig_calculators_license-points-calculator&redirect_url=https%3A%2F%2Fticketfig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess"
             target="_blank"
             rel="noopener noreferrer"
             data-matrix-offer="1"
