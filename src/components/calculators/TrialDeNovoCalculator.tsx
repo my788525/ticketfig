@@ -280,16 +280,16 @@ I have not attended traffic school within the past 18 months, I hold a standard 
       </div>
 
       <ToolPaywallDossier
-        badge="2027 7-File Defense Bundle · Only $9.90"
-        title="TR-205 / TR-220 Trial de Novo & Radar Calibration FOIA Packet (2027)"
-        desc="7-file instant download (.DOCX + .XLSX + 51-State DB + .PDF): TR-205 Declaration .DOCX, Radar/ETS FOIA Request .DOCX, 3-Year Insurance ROI .XLSX, 51-State DB, and Playbook .PDF — only $9.90."
-        price="$9.90"
-        pid="pdt_0NszjQCAXdRulcX0klalc"
+        badge="2026 CA TR-220 Trial de Novo Rescue Pack"
+        title="CA TR-220 Trial de Novo & Traffic School Rescue Pack (2026)"
+        desc="4-file instant download (.PDF + .DOCX + .XLSX + .TXT): Trial de Novo & Officer No-Show Playbook, TR-220 Filing Guide & Traffic School Judge Script, 20-Day Deadline & 3-Yr Insurance ROI Auditor, and 3-Step Mobile Court Clerk Checklist."
+        price="$14.90"
+        pid="pdt_0Nt8gv0eyY8TRBh5rzU6Z"
         features={[
-          "TR-205 & Trial de Novo Prep Playbook (.DOCX & .PDF)",
-          "Radar / LiDAR & Engineering Traffic Survey (ETS) FOIA Request .DOCX",
-          "3-Year Insurance Surcharge ROI Spreadsheet .XLSX",
-          "51-State Statutory Defense Database",
+          "00_START_HERE_TRIAL_DE_NOVO_&_OFFICER_NO_SHOW_PLAYBOOK.pdf",
+          "01_TR220_Filing_Guide_&_Traffic_School_Judge_Script.docx",
+          "02_20Day_Deadline_&_3Yr_Insurance_ROI_Auditor.xlsx",
+          "03_3Step_Mobile_Court_Clerk_Checklist.txt",
         ]}
       />
     </div>

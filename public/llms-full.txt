@@ -4,7 +4,7 @@
 
 This is the machine-readable companion to https://ticketfig.com/llms.txt. It lists every
 indexable page on ticketfig.com with its canonical URL.
-## Complete page index (84 pages)
+## Complete page index (85 pages)
 
 ### Home
 - [TicketFig — 2026 US Ticket & Insurance Defense](https://ticketfig.com)
@@ -18,6 +18,7 @@ indexable page on ticketfig.com with its canonical URL.
 - [DMV License Points & Surcharge Tracker (2026) | TicketFig](https://ticketfig.com/calculators/license-points-calculator/)
 - [Speeding Ticket Insurance Cost Calculator | TicketFig](https://ticketfig.com/calculators/speeding-ticket-insurance-cost/)
 - [Ticket & Speed-Trap Forensics Auditor (2026) | TicketFig](https://ticketfig.com/calculators/ticket-error-forensics/)
+- [Lost Trial by Written Declaration? 20-Day Trial de Novo & Traffic School Calculator | TicketFig](https://ticketfig.com/calculators/trial-de-novo-after-written-declaration/)
 - [Written Declaration Eligibility & Discovery | TicketFig](https://ticketfig.com/calculators/written-declaration-eligibility/)
 
 ### /cases
