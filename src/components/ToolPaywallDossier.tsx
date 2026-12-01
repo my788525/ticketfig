@@ -543,6 +543,19 @@ export default function ToolPaywallDossier({
           )}
         </div>
       </div>
+
+      {/* Primary Statutory Scope & When NOT to DIY (Limitations) */}
+      <div className="mt-6 rounded-xl bg-slate-950/80 border border-slate-700/80 p-3.5 sm:p-4 text-xs text-slate-300 space-y-1.5 relative z-10 leading-relaxed">
+        <div className="text-[11px] font-bold uppercase tracking-wider text-slate-200">
+          Primary Statutory Scope &amp; When NOT to DIY (Limitations)
+        </div>
+        <p className="text-slate-400">
+          <strong className="text-slate-200">Primary Citations:</strong> CA CVC &sect;&sect; 40902 (Trial by Written Declaration / Trial de Novo), 42005 (Traffic School), Driver License Compact (DLC)
+        </p>
+        <p>
+          <strong className="text-amber-300">When NOT to DIY:</strong> Do not rely on DIY minor-ticket templates if you hold a Commercial Driver&apos;s License (CDL), face DUI/reckless driving charges, or risk mandatory license suspension &mdash; hire a local traffic attorney.
+        </p>
+      </div>
     </div>
   );
 }
