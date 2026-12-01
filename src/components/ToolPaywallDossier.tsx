@@ -288,11 +288,11 @@ export default function ToolPaywallDossier({
               )}
             </div>
 
-            <div className="space-y-1 text-[10px] font-mono text-slate-400 border-t border-slate-800 pt-3">
-              <div className="flex justify-between"><span>├── 01_Written_Declaration_Templates.docx</span><span className="text-[#c8a24a]">Word</span></div>
-              <div className="flex justify-between"><span>├── 02_Radar_LiDAR_Discovery_Motion.docx</span><span className="text-[#c8a24a]">Word</span></div>
-              <div className="flex justify-between"><span>├── 03_3Yr_Insurance_ROI_Ledger.xlsx</span><span className="text-emerald-400">Excel</span></div>
-              <div className="flex justify-between"><span>└── 04_51_State_Statutes_Compendium.pdf</span><span className="text-slate-300">PDF</span></div>
+            <div className="space-y-1.5 text-[10px] font-mono text-slate-400 border-t border-slate-800 pt-3">
+              <div className="flex items-start justify-between gap-2"><span className="min-w-0 break-all">├── 01_Written_Declaration_Templates.docx</span><span className="text-[#c8a24a] shrink-0">Word</span></div>
+              <div className="flex items-start justify-between gap-2"><span className="min-w-0 break-all">├── 02_Radar_LiDAR_Discovery_Motion.docx</span><span className="text-[#c8a24a] shrink-0">Word</span></div>
+              <div className="flex items-start justify-between gap-2"><span className="min-w-0 break-all">├── 03_3Yr_Insurance_ROI_Ledger.xlsx</span><span className="text-emerald-400 shrink-0">Excel</span></div>
+              <div className="flex items-start justify-between gap-2"><span className="min-w-0 break-all">└── 04_51_State_Statutes_Compendium.pdf</span><span className="text-slate-300 shrink-0">PDF</span></div>
             </div>
 
             <div className="pt-3 mt-3 border-t border-slate-800 space-y-2">
@@ -366,6 +366,14 @@ export default function ToolPaywallDossier({
             <span className="text-[#c8a24a] font-semibold">
               Upgrade → Turnkey .docx Filings + .xlsx ROI Ledger
             </span>
+          </div>
+          <div className="rounded-xl bg-emerald-950/50 border border-emerald-500/40 px-3.5 py-2.5 text-xs text-emerald-200 space-y-1">
+            <div className="font-bold text-emerald-300">
+              ✓ Eligible Minor / Written-Declaration Tickets: No Court Appearance · 3-Step Mail-In Checklist · Fill Only 3 Blanks
+            </div>
+            <div className="text-[11px] text-slate-300">
+              <strong>When to hire a lawyer:</strong> Complex cases (15+ mph over, CDL, reckless driving, or high-point suspension risk) warrant a local traffic attorney. For standard minor tickets, DIY mail-in takes 10 minutes vs. $300+ attorney fees.
+            </div>
           </div>
           <p className="text-slate-300 text-sm leading-relaxed">{desc}</p>
 

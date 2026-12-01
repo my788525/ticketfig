@@ -167,6 +167,14 @@ STATEMENT OF FACTS & EVIDENTIARY OBJECTIONS:
               <div className="font-bold text-emerald-900">
                 {method} Calibration Discovery Checklist
               </div>
+              {st.writtenDeclarationAvailable && (
+                <div className="font-semibold text-emerald-950 bg-emerald-100/80 border border-emerald-300 rounded-lg px-2.5 py-1.5">
+                  ✓ No Court Appearance · 3-Step Mail-In Checklist · Fill Only 3 Blanks
+                </div>
+              )}
+              <div className="text-[11px] text-slate-700 pt-0.5">
+                Note: Complex or high-point cases (15+ mph major speeding, CDL, reckless driving, or prior points) warrant a local traffic attorney.
+              </div>
               <ul className="list-disc pl-5 text-emerald-800 space-y-1">
                 <li>90-day device maintenance &amp; calibration certificate</li>
                 <li>Officer current {method} operator training &amp; POST/state certification</li>

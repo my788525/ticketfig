@@ -384,10 +384,21 @@ Thank you for your time and consideration.`;
               </div>
             </div>
 
-            <div className="p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-xs text-emerald-900">
-              <span className="font-extrabold uppercase tracking-wider mr-1.5">Optimal Strategy:</span>
-              {model.recommended} (Projected savings up to{" "}
-              <strong className="tabular-nums">${model.bestSavings.toLocaleString()}</strong> over 3 years)
+            <div className="p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-xs text-emerald-900 space-y-1.5">
+              <div>
+                <span className="font-extrabold uppercase tracking-wider mr-1.5">Optimal Strategy:</span>
+                {model.recommended} (Projected savings up to{" "}
+                <strong className="tabular-nums">${model.bestSavings.toLocaleString()}</strong> over 3 years)
+              </div>
+              {st.writtenDeclarationAvailable && !isMajor ? (
+                <div className="pt-1.5 border-t border-emerald-200/80 text-emerald-950 font-semibold">
+                  ✓ Low-Friction DIY Eligible: No Court Appearance · 3-Step Mail-In Checklist · Fill Only 3 Blanks
+                </div>
+              ) : (
+                <div className="pt-1.5 border-t border-emerald-200/80 text-slate-700">
+                  Note: Complex or high-point cases (such as {isMajor ? "15+ mph over, " : ""}CDL violations, or suspension-risk tickets) warrant consulting a local traffic attorney.
+                </div>
+              )}
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 tabular-nums">
