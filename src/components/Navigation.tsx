@@ -9,6 +9,7 @@ const CALCULATOR_LINKS = [
   { href: "/calculators/fight-vs-pay-roi/", label: "Fight vs. Pay ROI", desc: "Expected-value contest simulator" },
   { href: "/calculators/license-points-calculator/", label: "Points Tracker", desc: "DMV point & suspension audit" },
   { href: "/calculators/written-declaration-eligibility/", label: "Written Defense", desc: "Mail-in eligibility & brief generator" },
+  { href: "/calculators/trial-de-novo-after-written-declaration/", label: "Trial de Novo", desc: "20-day TR-220 & traffic school rescue" },
   { href: "/calculators/ticket-error-forensics/", label: "Ticket Forensics", desc: "Dismissal leverage & speed-trap audit" },
   { href: "/calculators/discovery-calibration-builder/", label: "Discovery Builder", desc: "Radar/LiDAR & FOIA discovery request" },
 ];

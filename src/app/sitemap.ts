@@ -41,6 +41,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/driver-license-compact/',
     '/calculators/ticket-error-forensics/',
     '/calculators/discovery-calibration-builder/',
+    '/calculators/trial-de-novo-after-written-declaration/',
     '/reports/2026-us-50-state-traffic-ticket-and-radar-appeal-index/',
   ].map((r) => ({
     url: BASE + r,
