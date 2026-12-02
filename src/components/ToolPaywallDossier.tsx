@@ -155,34 +155,32 @@ export default function ToolPaywallDossier({
 
   return (
     <div
-      className="my-8 bg-[#0f2747] border border-slate-800 rounded-2xl p-6 sm:p-8 shadow-xl relative overflow-hidden no-print"
+      className="my-8 bg-slate-50 border border-slate-200 border-l-4 border-l-slate-800 rounded-xl p-5 sm:p-7 relative overflow-hidden no-print"
       data-matrix-offer="1"
       data-offer-slot="inline"
       data-offer-id={pid}
     >
-      <div className="absolute top-0 right-0 w-80 h-80 bg-[#c8a24a]/10 rounded-full blur-3xl pointer-events-none" />
-
       {paymentSuccess && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4">
-          <div className="bg-[#0f2747] border-2 border-[#059669] rounded-2xl p-6 sm:p-8 max-w-lg w-full text-center space-y-4 shadow-2xl">
-            <div className="w-14 h-14 bg-[#059669]/20 text-emerald-400 rounded-full flex items-center justify-center text-2xl mx-auto">
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/60 p-4">
+          <div className="bg-white border border-slate-200 rounded-xl p-6 sm:p-8 max-w-lg w-full text-center space-y-4 shadow-xl">
+            <div className="w-14 h-14 bg-emerald-50 border border-emerald-200 text-emerald-700 rounded-full flex items-center justify-center text-2xl mx-auto">
               ✓
             </div>
-            <h4 className="text-2xl font-bold text-white">All-Access Pass Confirmed</h4>
-            <p className="text-sm text-slate-300">
+            <h4 className="text-2xl font-bold text-slate-900">All-Access Pass Confirmed</h4>
+            <p className="text-sm text-slate-600">
               Your unwatermarked 3-Year Financial Exposure &amp; Written Defense Brief is ready to print or save as PDF.
             </p>
             <button
               type="button"
               onClick={() => window.print()}
-              className="w-full bg-[#059669] hover:bg-emerald-500 text-white font-bold py-3.5 px-6 rounded-xl text-sm transition cursor-pointer"
+              className="w-full bg-slate-900 hover:bg-slate-800 text-white font-semibold py-3.5 px-6 rounded-lg text-sm transition cursor-pointer"
             >
               Print / Save Certified Brief PDF
             </button>
             <button
               type="button"
               onClick={() => setPaymentSuccess(false)}
-              className="text-xs text-slate-400 hover:text-white underline cursor-pointer"
+              className="text-xs text-slate-600 hover:text-slate-900 underline cursor-pointer"
             >
               Return to Workbench
             </button>
@@ -191,33 +189,33 @@ export default function ToolPaywallDossier({
       )}
 
       {showPassModal && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4">
-          <div className="bg-slate-900 border border-slate-700 rounded-2xl p-6 max-w-md w-full space-y-4 shadow-2xl">
-            <h4 className="text-lg font-bold text-white">Activate Matrix All-Access Pass</h4>
-            <p className="text-xs text-slate-300">
-              Enter your 16-character pass key (<code className="text-[#c8a24a] font-mono">PASS-XXXX-XXXX-XXXX-XXXX</code>).
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/60 p-4">
+          <div className="bg-white border border-slate-200 rounded-xl p-6 max-w-md w-full space-y-4 shadow-xl">
+            <h4 className="text-lg font-bold text-slate-900">Activate Matrix All-Access Pass</h4>
+            <p className="text-xs text-slate-600">
+              Enter your 16-character pass key (<code className="bg-slate-100 px-1 py-0.5 rounded text-slate-800 font-mono">PASS-XXXX-XXXX-XXXX-XXXX</code>).
             </p>
             <input
               type="text"
               value={inputKey}
               onChange={(e) => setInputKey(e.target.value.toUpperCase())}
               placeholder="PASS-ABCD-EFGH-JKMN-PQRT"
-              className="w-full font-mono bg-slate-950 border border-slate-700 rounded-xl px-3 py-2.5 text-sm text-white focus:outline-none focus:ring-2 focus:ring-[#c8a24a]"
+              className="w-full font-mono bg-slate-50 border border-slate-300 rounded-lg px-3 py-2.5 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-slate-400"
             />
-            {passError && <div className="text-xs text-rose-400 font-medium">{passError}</div>}
+            {passError && <div className="text-xs text-rose-700 font-medium">{passError}</div>}
             <div className="flex gap-2">
               <button
                 type="button"
                 disabled={verifyingPass}
                 onClick={handleVerifyPass}
-                className="flex-1 bg-[#c8a24a] hover:bg-amber-400 text-slate-950 font-bold py-2.5 rounded-xl text-xs transition cursor-pointer"
+                className="flex-1 bg-slate-900 hover:bg-slate-800 text-white font-semibold py-2.5 rounded-lg text-xs transition cursor-pointer"
               >
                 {verifyingPass ? "Verifying..." : "Activate Pass"}
               </button>
               <button
                 type="button"
                 onClick={() => setShowPassModal(false)}
-                className="px-4 py-2.5 bg-slate-800 text-slate-300 rounded-xl text-xs hover:bg-slate-700 transition cursor-pointer"
+                className="px-4 py-2.5 bg-slate-100 text-slate-700 border border-slate-200 rounded-lg text-xs hover:bg-slate-200 transition cursor-pointer"
               >
                 Cancel
               </button>
@@ -227,97 +225,97 @@ export default function ToolPaywallDossier({
       )}
 
       {/* Behavioral CRO: Zeigarnik 85% Progress + Loss Aversion + Statutory Window */}
-      <div className="mb-6 rounded-2xl bg-slate-950/90 border border-[#c8a24a]/35 p-4 space-y-2.5 relative z-10">
+      <div className="mb-6 rounded-lg bg-white border border-slate-200 p-4 space-y-2.5 relative z-10">
         <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
-          <span className="font-bold text-white">
-            Written Defense Readiness: <span className="text-[#c8a24a]">85% Complete</span>
+          <span className="font-bold text-slate-900">
+            Written Defense Readiness: <span className="text-slate-700">85% Complete</span>
           </span>
-          <span className="text-[11px] font-mono px-2.5 py-0.5 rounded-full bg-amber-500/15 border border-amber-400/40 text-amber-300">
-            ⏳ Strict Plea / TR-205 Deadline · Traffic Lawyer: $350–$500 vs. {price}
+          <span className="text-[11px] font-mono px-2.5 py-0.5 rounded-full bg-slate-200/80 text-slate-800">
+            Strict Plea / TR-205 Deadline · Traffic Lawyer: $350–$500 vs. {price}
           </span>
         </div>
-        <div className="w-full h-2 rounded-full bg-slate-800 overflow-hidden">
-          <div className="h-full w-[85%] rounded-full bg-gradient-to-r from-[#059669] via-[#c8a24a] to-amber-400" />
+        <div className="w-full h-1.5 rounded-full bg-slate-200 overflow-hidden">
+          <div className="h-full w-[85%] rounded-full bg-slate-800" />
         </div>
-        <div className="text-[11px] text-amber-200/90 leading-snug">
-          <strong>⚠️ 3-Year Surcharge Warning:</strong> Paying a moving violation online locks in $1,650–$3,200+ in 36-month auto insurance hikes.
+        <div className="text-[11px] text-slate-600 leading-snug">
+          <strong className="text-slate-900">3-Year Surcharge Warning:</strong> Paying a moving violation online locks in $1,650–$3,200+ in 36-month auto insurance hikes.
         </div>
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
         {/* Left Column: Legal Brief Dossier Preview */}
         <div className="lg:col-span-5 flex justify-center">
-          <div className="w-full max-w-[330px] bg-slate-950 border border-slate-700/80 rounded-xl p-5 shadow-2xl">
-            <div className="border-b border-slate-800 pb-3 flex justify-between items-center">
+          <div className="w-full max-w-[330px] bg-white border border-slate-200 rounded-lg p-4 shadow-xs">
+            <div className="border-b border-slate-200 pb-3 flex justify-between items-center">
               <div>
-                <div className="text-[10px] font-mono uppercase tracking-widest text-slate-400">
+                <div className="text-[10px] font-mono uppercase tracking-widest text-slate-500">
                   TICKETFIG · 2026 STATUTORY BRIEF
                 </div>
-                <div className="text-xs font-bold text-white uppercase mt-0.5">{docType}</div>
+                <div className="text-xs font-bold text-slate-900 uppercase mt-0.5">{docType}</div>
               </div>
-              <div className="w-7 h-7 rounded-full border border-[#c8a24a]/60 bg-[#c8a24a]/10 flex items-center justify-center text-[11px] text-[#c8a24a] font-bold">
+              <div className="w-7 h-7 rounded-full border border-slate-300 bg-slate-100 flex items-center justify-center text-[11px] text-slate-700 font-bold">
                 §
               </div>
             </div>
 
             <div className="my-4 space-y-2 text-[11px] font-mono tabular-nums">
               {dynamicAmount && (
-                <div className="flex justify-between text-amber-300 bg-[#c8a24a]/10 p-2 rounded border border-[#c8a24a]/30">
-                  <span className="font-bold">Audited 3-Yr Exposure:</span>
-                  <span className="font-black">{dynamicAmount}</span>
+                <div className="flex justify-between text-slate-800 bg-slate-100 p-2 rounded border border-slate-200">
+                  <span className="font-semibold">Audited 3-Yr Exposure:</span>
+                  <span className="font-bold text-slate-900">{dynamicAmount}</span>
                 </div>
               )}
               {sampleLines ? (
                 sampleLines.map((s, i) => (
-                  <div key={i} className="flex justify-between text-slate-300">
-                    <span className="text-slate-400">{s.label}:</span>
-                    <span className="font-semibold text-white">{s.value}</span>
+                  <div key={i} className="flex justify-between text-slate-600">
+                    <span>{s.label}:</span>
+                    <span className="font-semibold text-slate-900">{s.value}</span>
                   </div>
                 ))
               ) : (
                 <>
-                  <div className="flex justify-between text-slate-300">
-                    <span className="text-slate-400">Statutory Basis:</span>
-                    <span className="text-emerald-400 font-semibold">51-Jurisdiction Verified</span>
+                  <div className="flex justify-between text-slate-600">
+                    <span>Statutory Basis:</span>
+                    <span className="text-emerald-700 font-semibold">51-Jurisdiction Verified</span>
                   </div>
-                  <div className="flex justify-between text-slate-300">
-                    <span className="text-slate-400">Defense Packet:</span>
-                    <span className="text-white font-semibold">TR-205 + Discovery</span>
+                  <div className="flex justify-between text-slate-600">
+                    <span>Defense Packet:</span>
+                    <span className="text-slate-900 font-semibold">TR-205 + Discovery</span>
                   </div>
                 </>
               )}
             </div>
 
-            <div className="space-y-1.5 text-[10px] font-mono text-slate-400 border-t border-slate-800 pt-3">
-              <div className="flex items-start justify-between gap-2"><span className="min-w-0 break-all">├── 01_Written_Declaration_Templates.docx</span><span className="text-[#c8a24a] shrink-0">Word</span></div>
-              <div className="flex items-start justify-between gap-2"><span className="min-w-0 break-all">├── 02_Radar_LiDAR_Discovery_Motion.docx</span><span className="text-[#c8a24a] shrink-0">Word</span></div>
-              <div className="flex items-start justify-between gap-2"><span className="min-w-0 break-all">├── 03_3Yr_Insurance_ROI_Ledger.xlsx</span><span className="text-emerald-400 shrink-0">Excel</span></div>
-              <div className="flex items-start justify-between gap-2"><span className="min-w-0 break-all">└── 04_51_State_Statutes_Compendium.pdf</span><span className="text-slate-300 shrink-0">PDF</span></div>
+            <div className="space-y-1.5 text-[10px] font-mono text-slate-700 border-t border-slate-200 pt-3">
+              <div className="flex items-start justify-between gap-2"><span className="min-w-0 break-all">├── 01_Written_Declaration_Templates.docx</span><span className="text-slate-500 shrink-0">Word</span></div>
+              <div className="flex items-start justify-between gap-2"><span className="min-w-0 break-all">├── 02_Radar_LiDAR_Discovery_Motion.docx</span><span className="text-slate-500 shrink-0">Word</span></div>
+              <div className="flex items-start justify-between gap-2"><span className="min-w-0 break-all">├── 03_3Yr_Insurance_ROI_Ledger.xlsx</span><span className="text-slate-500 shrink-0">Excel</span></div>
+              <div className="flex items-start justify-between gap-2"><span className="min-w-0 break-all">└── 04_51_State_Statutes_Compendium.pdf</span><span className="text-slate-500 shrink-0">PDF</span></div>
             </div>
 
-            <div className="pt-3 mt-3 border-t border-slate-800 space-y-2">
+            <div className="pt-3 mt-3 border-t border-slate-200 space-y-2">
               <div className="flex items-center justify-between gap-1 text-[10px] font-mono">
-                <span className="text-[#c8a24a] font-bold">LIVE KIT PREVIEW</span>
+                <span className="text-slate-800 font-bold">LIVE KIT PREVIEW</span>
                 <div className="flex gap-1">
                   <button
                     type="button"
                     onClick={() => setPreviewTab("docx")}
-                    className={`px-2 py-0.5 rounded cursor-pointer ${previewTab === "docx" ? "bg-[#c8a24a] text-slate-950 font-bold" : "bg-slate-800 text-slate-300"}`}
+                    className={`px-2 py-0.5 rounded cursor-pointer ${previewTab === "docx" ? "bg-slate-900 text-white font-bold" : "bg-slate-100 text-slate-700 hover:bg-slate-200"}`}
                   >
                     .DOCX
                   </button>
                   <button
                     type="button"
                     onClick={() => setPreviewTab("xlsx")}
-                    className={`px-2 py-0.5 rounded cursor-pointer ${previewTab === "xlsx" ? "bg-emerald-600 text-white font-bold" : "bg-slate-800 text-slate-300"}`}
+                    className={`px-2 py-0.5 rounded cursor-pointer ${previewTab === "xlsx" ? "bg-slate-900 text-white font-bold" : "bg-slate-100 text-slate-700 hover:bg-slate-200"}`}
                   >
                     .XLSX
                   </button>
                 </div>
               </div>
               {previewTab === "docx" ? (
-                <div className="bg-white/95 text-slate-900 rounded-lg p-2.5 text-[10px] leading-snug space-y-1 font-serif">
-                  <div className="font-bold text-[#0b1120] uppercase tracking-wider text-[9px] font-mono">
+                <div className="bg-slate-50 border border-slate-200 text-slate-900 rounded-lg p-2.5 text-[10px] leading-snug space-y-1 font-serif">
+                  <div className="font-bold text-slate-900 uppercase tracking-wider text-[9px] font-mono">
                     TRIAL BY WRITTEN DECLARATION · DISCOVERY
                   </div>
                   <div className="font-bold">Re: Request for Calibration &amp; Officer Logs</div>
@@ -328,12 +326,12 @@ export default function ToolPaywallDossier({
                   <div className="h-1.5 w-3/5 bg-slate-200 rounded" />
                 </div>
               ) : (
-                <div className="bg-slate-950 border border-slate-700 rounded-lg p-2 text-[9px] font-mono text-slate-300 space-y-1">
-                  <div className="grid grid-cols-3 text-amber-400 font-bold border-b border-slate-800 pb-0.5">
+                <div className="bg-slate-50 border border-slate-200 rounded-lg p-2 text-[9px] font-mono text-slate-700 space-y-1">
+                  <div className="grid grid-cols-3 text-slate-900 font-bold border-b border-slate-200 pb-0.5">
                     <span>Option</span><span>3-Yr Cost</span><span>Points</span>
                   </div>
-                  <div className="grid grid-cols-3"><span>Pay Ticket</span><span className="text-rose-400">$2,140</span><span>+2 pts</span></div>
-                  <div className="grid grid-cols-3"><span>Contest</span><span className="text-emerald-400">{price}</span><span>0 pts</span></div>
+                  <div className="grid grid-cols-3"><span>Pay Ticket</span><span className="text-rose-700 font-semibold">$2,140</span><span>+2 pts</span></div>
+                  <div className="grid grid-cols-3"><span>Contest</span><span className="text-emerald-700 font-semibold">{price}</span><span>0 pts</span></div>
                 </div>
               )}
             </div>
@@ -343,44 +341,44 @@ export default function ToolPaywallDossier({
         {/* Right Column: Offer & Actions */}
         <div className="lg:col-span-7 space-y-4">
           <div className="flex flex-wrap items-center gap-2">
-            <span className="px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-[#c8a24a]/20 text-[#c8a24a] border border-[#c8a24a]/40">
+            <span className="px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-slate-200/80 text-slate-800">
               {badge}
             </span>
-            <span className="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-950/90 text-emerald-300 border border-[#059669]/40">
+            <span className="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-slate-200/80 text-slate-800">
               100% In-Browser · Zero Data Uploaded
             </span>
             {hasActivePass && (
-              <span className="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-sky-950 text-sky-300 border border-sky-500/40">
+              <span className="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-50 text-emerald-800 border border-emerald-200">
                 All-Access Matrix Pass Active
               </span>
             )}
           </div>
 
-          <h3 className="text-2xl font-extrabold text-white tracking-tight">
+          <h3 className="text-2xl font-extrabold text-slate-900 tracking-tight">
             {dynamicAmount ? `Defend Against ${dynamicAmount} in 3-Year Exposure` : title}
           </h3>
-          <div className="rounded-xl bg-slate-950/80 border border-slate-700/80 px-3.5 py-2.5 text-xs text-slate-300 flex flex-wrap items-center justify-between gap-2">
+          <div className="rounded-lg bg-white border border-slate-200 px-3.5 py-2.5 text-xs text-slate-700 flex flex-wrap items-center justify-between gap-2">
             <span>
-              <strong className="text-emerald-400">Free Brief Included:</strong> Full 3-Year Exposure Printout &amp; Statutory Summary
+              <strong className="text-emerald-700">Free Brief Included:</strong> Full 3-Year Exposure Printout &amp; Statutory Summary
             </span>
-            <span className="text-[#c8a24a] font-semibold">
+            <span className="text-slate-900 font-semibold">
               Upgrade → Turnkey .docx Filings + .xlsx ROI Ledger
             </span>
           </div>
-          <div className="rounded-xl bg-emerald-950/50 border border-emerald-500/40 px-3.5 py-2.5 text-xs text-emerald-200 space-y-1">
-            <div className="font-bold text-emerald-300">
+          <div className="rounded-lg bg-white border border-slate-200 px-3.5 py-2.5 text-xs text-slate-700 space-y-1">
+            <div className="font-bold text-emerald-700">
               ✓ Eligible Minor / Written-Declaration Tickets: No Court Appearance · 3-Step Mail-In Checklist · Fill Only 3 Blanks
             </div>
-            <div className="text-[11px] text-slate-300">
-              <strong>When to hire a lawyer:</strong> Complex cases (15+ mph over, CDL, reckless driving, or high-point suspension risk) warrant a local traffic attorney. For standard minor tickets, DIY mail-in takes 10 minutes vs. $300+ attorney fees.
+            <div className="text-[11px] text-slate-600">
+              <strong className="text-slate-900">When to hire a lawyer:</strong> Complex cases (15+ mph over, CDL, reckless driving, or high-point suspension risk) warrant a local traffic attorney. For standard minor tickets, DIY mail-in takes 10 minutes vs. $300+ attorney fees.
             </div>
           </div>
-          <p className="text-slate-300 text-sm leading-relaxed">{desc}</p>
+          <p className="text-slate-600 text-sm leading-relaxed">{desc}</p>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-slate-200">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-slate-700">
             {features.map((f, i) => (
               <div key={i} className="flex items-start space-x-2">
-                <span className="text-emerald-400 font-bold">✓</span>
+                <span className="text-emerald-700 font-bold">✓</span>
                 <span>{f}</span>
               </div>
             ))}
@@ -391,7 +389,7 @@ export default function ToolPaywallDossier({
               <button
                 type="button"
                 onClick={() => window.print()}
-                className="flex-1 bg-[#059669] hover:bg-emerald-500 text-white font-bold px-6 py-3.5 rounded-xl text-sm transition cursor-pointer"
+                className="flex-1 bg-slate-900 hover:bg-slate-800 text-white font-semibold px-6 py-3.5 rounded-lg text-sm transition cursor-pointer"
               >
                 Pass Active: Print / Export Brief PDF
               </button>
@@ -401,7 +399,7 @@ export default function ToolPaywallDossier({
                 onClick={handleCheckout}
                 data-offer-action="buy"
                 data-offer-id={pid}
-                className="flex-1 bg-[#c8a24a] hover:bg-amber-400 text-slate-950 font-extrabold px-6 py-3.5 rounded-xl text-sm transition shadow-lg cursor-pointer"
+                className="flex-1 bg-slate-900 hover:bg-slate-800 text-white font-semibold px-6 py-3.5 rounded-lg text-sm transition cursor-pointer"
               >
                 Unlock All-Access Matrix Pass ({price})
               </button>
@@ -409,29 +407,29 @@ export default function ToolPaywallDossier({
             <button
               type="button"
               onClick={() => setShowQr(!showQr)}
-              className="px-4 py-3.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 text-xs font-semibold transition cursor-pointer"
+              className="px-4 py-3.5 rounded-lg bg-white hover:bg-slate-100 text-slate-800 border border-slate-300 text-xs font-semibold transition cursor-pointer"
             >
               {showQr ? "Hide Mobile QR" : "Pay via Phone"}
             </button>
           </div>
 
           {showQr && (
-            <div className="p-4 bg-slate-950 border border-slate-700 rounded-xl flex items-center space-x-4">
+            <div className="p-4 bg-white border border-slate-200 rounded-lg flex items-center space-x-4">
               <img
                 src={qrImageUrl}
                 alt="Scan to checkout on mobile"
-                className="w-20 h-20 rounded-lg bg-white p-1 shrink-0"
+                className="w-20 h-20 rounded-lg bg-white border border-slate-200 p-1 shrink-0"
               />
-              <div className="text-xs text-slate-300 space-y-1">
-                <div className="font-bold text-white">Apple Pay / Google Pay Mobile Checkout</div>
-                <p className="text-slate-400 text-[11px]">
+              <div className="text-xs text-slate-600 space-y-1">
+                <div className="font-bold text-slate-900">Apple Pay / Google Pay Mobile Checkout</div>
+                <p className="text-slate-600 text-[11px]">
                   Corporate firewall blocking checkout? Scan with your phone camera to unlock instantly.
                 </p>
               </div>
             </div>
           )}
 
-          <div className="pt-2 border-t border-slate-800 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-400">
+          <div className="pt-2 border-t border-slate-200 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-600">
             <span>Benchmark: 1-Hr Traffic Attorney ($350+) · 30-Day Money-Back Guarantee</span>
             <div className="flex flex-wrap items-center gap-4">
               <button
@@ -441,21 +439,21 @@ export default function ToolPaywallDossier({
                   setEmailSent(false);
                   setEmailErr("");
                 }}
-                className="text-sky-300 hover:text-sky-200 hover:underline font-semibold cursor-pointer"
+                className="text-slate-900 hover:text-slate-700 hover:underline font-semibold cursor-pointer"
               >
                 {emailOpen ? "Close Email Form ✕" : "Email My Numbers (Free)"}
               </button>
               <button
                 type="button"
                 onClick={() => setShowSamplePreview((v) => !v)}
-                className="text-emerald-300 hover:text-emerald-200 hover:underline font-semibold cursor-pointer"
+                className="text-emerald-700 hover:text-emerald-800 hover:underline font-semibold cursor-pointer"
               >
                 {showSamplePreview ? "Hide pre-filled sample ▴" : "Preview pre-filled sample ▾"}
               </button>
               <button
                 type="button"
                 onClick={() => setShowPassModal(true)}
-                className="text-[#c8a24a] hover:underline font-semibold cursor-pointer"
+                className="text-slate-900 hover:underline font-semibold cursor-pointer"
               >
                 Enter Pass Key
               </button>
@@ -465,10 +463,10 @@ export default function ToolPaywallDossier({
           {emailOpen && (
             <form
               onSubmit={handleSendEmailNumbers}
-              className="mt-3 p-3 rounded-xl bg-slate-950 border border-slate-700 flex flex-wrap items-center gap-2"
+              className="mt-3 p-3 rounded-lg bg-white border border-slate-200 flex flex-wrap items-center gap-2"
             >
               {emailSent ? (
-                <span className="text-xs font-semibold text-emerald-400">
+                <span className="text-xs font-semibold text-emerald-700">
                   ✓ Sent to your inbox! Check your email for your TicketFig numbers.
                 </span>
               ) : (
@@ -479,25 +477,25 @@ export default function ToolPaywallDossier({
                     value={emailVal}
                     onChange={(e) => setEmailVal(e.target.value)}
                     placeholder="you@example.com"
-                    className="flex-1 min-w-[190px] rounded-lg bg-slate-900 border border-slate-700 px-3 py-1.5 text-xs text-white"
+                    className="flex-1 min-w-[190px] rounded-lg bg-slate-50 border border-slate-300 px-3 py-1.5 text-xs text-slate-900 focus:outline-none focus:ring-2 focus:ring-slate-400"
                   />
                   <button
                     type="submit"
                     disabled={emailSending}
-                    className="rounded-lg bg-[#059669] hover:bg-emerald-600 px-3.5 py-1.5 text-xs font-bold text-white cursor-pointer disabled:opacity-60"
+                    className="rounded-lg bg-slate-900 hover:bg-slate-800 px-3.5 py-1.5 text-xs font-semibold text-white cursor-pointer disabled:opacity-60"
                   >
                     {emailSending ? "Sending..." : "Send My Breakdown →"}
                   </button>
-                  {emailErr && <span className="text-[11px] text-rose-400">{emailErr}</span>}
+                  {emailErr && <span className="text-[11px] text-rose-700">{emailErr}</span>}
                 </>
               )}
             </form>
           )}
 
           {showSamplePreview && (
-            <div className="mt-3 rounded-xl border border-slate-700 bg-white text-slate-900 p-4 sm:p-5 space-y-3 shadow-inner">
+            <div className="mt-3 rounded-lg border border-slate-200 bg-white text-slate-900 p-4 sm:p-5 space-y-3 shadow-xs">
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 pb-2">
-                <span className="text-[10px] font-mono uppercase tracking-wider font-bold text-[#0f2747]">
+                <span className="text-[10px] font-mono uppercase tracking-wider font-bold text-slate-900">
                   LIVE PRE-FILLED SAMPLE · {docType}
                 </span>
                 <span className="text-[10px] font-mono font-semibold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded-full">
@@ -533,7 +531,7 @@ export default function ToolPaywallDossier({
                 <div className="absolute inset-0 flex items-center justify-center bg-gradient-to-t from-white via-white/80 to-transparent p-3">
                   <a
                     href={`/toolkits/?amount=${encodeURIComponent(dynamicAmount || "$2,140")}&calc=${encodeURIComponent(title || docType)}#pro-suite`}
-                    className="inline-flex items-center justify-center rounded-xl bg-[#0f2747] hover:bg-[#1a3b68] px-4 py-2.5 text-xs font-extrabold text-white no-underline shadow-md transition"
+                    className="inline-flex items-center justify-center rounded-lg bg-slate-900 hover:bg-slate-800 px-4 py-2.5 text-xs font-semibold text-white no-underline transition"
                   >
                     Auto-Fill Full Filing in Pro Suite ($9.90) &rarr;
                   </a>
@@ -545,15 +543,15 @@ export default function ToolPaywallDossier({
       </div>
 
       {/* Primary Statutory Scope & When NOT to DIY (Limitations) */}
-      <div className="mt-6 rounded-xl bg-slate-950/80 border border-slate-700/80 p-3.5 sm:p-4 text-xs text-slate-300 space-y-1.5 relative z-10 leading-relaxed">
-        <div className="text-[11px] font-bold uppercase tracking-wider text-slate-200">
+      <div className="mt-6 rounded-lg bg-white border border-slate-200 p-3.5 sm:p-4 text-xs text-slate-600 space-y-1.5 relative z-10 leading-relaxed">
+        <div className="text-[11px] font-bold uppercase tracking-wider text-slate-900">
           Primary Statutory Scope &amp; When NOT to DIY (Limitations)
         </div>
-        <p className="text-slate-400">
-          <strong className="text-slate-200">Primary Citations:</strong> CA CVC &sect;&sect; 40902 (Trial by Written Declaration / Trial de Novo), 42005 (Traffic School), Driver License Compact (DLC)
+        <p>
+          <strong className="text-slate-900">Primary Citations:</strong> CA CVC &sect;&sect; 40902 (Trial by Written Declaration / Trial de Novo), 42005 (Traffic School), Driver License Compact (DLC)
         </p>
         <p>
-          <strong className="text-amber-300">When NOT to DIY:</strong> Do not rely on DIY minor-ticket templates if you hold a Commercial Driver&apos;s License (CDL), face DUI/reckless driving charges, or risk mandatory license suspension &mdash; hire a local traffic attorney.
+          <strong className="text-slate-900">When NOT to DIY:</strong> Do not rely on DIY minor-ticket templates if you hold a Commercial Driver&apos;s License (CDL), face DUI/reckless driving charges, or risk mandatory license suspension &mdash; hire a local traffic attorney.
         </p>
       </div>
     </div>
