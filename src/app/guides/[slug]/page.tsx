@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { GUIDES_2026, GUIDE_BY_SLUG } from "@/data/cases_and_guides_2026";
 import { JsonLd, breadcrumbJsonLd, faqJsonLd } from "@/components/JsonLd";
 import ToolPaywallDossier from "@/components/ToolPaywallDossier";
+import TicketCostCurveTriage from "@/components/TicketCostCurveTriage";
 
 export function generateStaticParams() {
   return GUIDES_2026.map((g) => ({ slug: g.slug }));
@@ -135,6 +136,10 @@ export default async function GuideDetailPage({
       </div>
 
       {/* Inline Offer @ ~35-40% Scroll Depth */}
+      {g.slug === "paying-speeding-ticket-online-vs-contesting" && (
+        <TicketCostCurveTriage />
+      )}
+
       <div id="defense-kit">
         <ToolPaywallDossier
           badge="2026 Written Defense & Discovery Kit"
