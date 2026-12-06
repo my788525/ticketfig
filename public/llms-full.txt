@@ -15,127 +15,128 @@ asserts no figures of its own — every number lives on the page it is cited fro
 - Prefer the page that most closely matches the question, then quote the figure as published there.
 - De-indexed (noindex) pages are intentionally excluded from this index.
 - Human-readable starting points: https://ticketfig.com/ · https://ticketfig.com/llms.txt · https://ticketfig.com/sitemap.xml
-## Complete page index (85 pages)
+## Complete page index (86 pages)
 
 ### Home
 - [TicketFig — 2026 US Ticket & Insurance Defense](https://ticketfig.com)
 
 ### /about
-- [About TicketFig — 51-State Ticket Platform | TicketFig](https://ticketfig.com/about/)
+- [about](https://ticketfig.com/about/)
 
 ### /calculators
-- [Written Declaration & Discovery Builder (2026) | TicketFig](https://ticketfig.com/calculators/discovery-calibration-builder/)
-- [Fight vs. Pay Ticket 3-Year ROI Simulator | TicketFig](https://ticketfig.com/calculators/fight-vs-pay-roi/)
-- [DMV License Points & Surcharge Tracker (2026) | TicketFig](https://ticketfig.com/calculators/license-points-calculator/)
-- [Speeding Ticket Insurance Cost Calculator | TicketFig](https://ticketfig.com/calculators/speeding-ticket-insurance-cost/)
-- [Ticket & Speed-Trap Forensics Auditor (2026) | TicketFig](https://ticketfig.com/calculators/ticket-error-forensics/)
-- [Lost Trial by Written Declaration? 20-Day Trial de Novo & Traffic School Calculator | TicketFig](https://ticketfig.com/calculators/trial-de-novo-after-written-declaration/)
-- [Written Declaration Eligibility & Discovery | TicketFig](https://ticketfig.com/calculators/written-declaration-eligibility/)
+- [discovery-calibration-builder](https://ticketfig.com/calculators/discovery-calibration-builder/)
+- [fight-vs-pay-roi](https://ticketfig.com/calculators/fight-vs-pay-roi/)
+- [license-points-calculator](https://ticketfig.com/calculators/license-points-calculator/)
+- [speeding-ticket-insurance-cost](https://ticketfig.com/calculators/speeding-ticket-insurance-cost/)
+- [ticket-error-forensics](https://ticketfig.com/calculators/ticket-error-forensics/)
+- [trial-de-novo-after-written-declaration](https://ticketfig.com/calculators/trial-de-novo-after-written-declaration/)
+- [written-declaration-eligibility](https://ticketfig.com/calculators/written-declaration-eligibility/)
 
 ### /cases
-- [Traffic Ticket Defense Case Studies (2026) | TicketFig](https://ticketfig.com/cases/)
-- [California 78-in-65 Speeding Ticket: CVC § | TicketFig](https://ticketfig.com/cases/california-78-in-65-cvc-40902-written-declaration/)
-- [New York 77-in-55 (6-Point) Ticket: Avoiding | TicketFig](https://ticketfig.com/cases/new-york-6-point-driver-responsibility-assessment/)
-- [North Carolina 69-in-55 Citation: Avoiding the | TicketFig](https://ticketfig.com/cases/north-carolina-sdip-pjc-insurance-hike-avoided/)
+- [cases](https://ticketfig.com/cases/)
+- [california-78-in-65-cvc-40902-written-declaration](https://ticketfig.com/cases/california-78-in-65-cvc-40902-written-declaration/)
+- [new-york-6-point-driver-responsibility-assessment](https://ticketfig.com/cases/new-york-6-point-driver-responsibility-assessment/)
+- [north-carolina-sdip-pjc-insurance-hike-avoided](https://ticketfig.com/cases/north-carolina-sdip-pjc-insurance-hike-avoided/)
 
 ### /changelog
-- [2026 Statutory & Platform Changelog | TicketFig](https://ticketfig.com/changelog/)
+- [changelog](https://ticketfig.com/changelog/)
 
 ### /contact
-- [Contact & Statutory Corrections Desk | TicketFig](https://ticketfig.com/contact/)
+- [contact](https://ticketfig.com/contact/)
 
 ### /disclaimer
-- [Legal Disclaimer & Scope Limitations (2026) | TicketFig](https://ticketfig.com/disclaimer/)
+- [disclaimer](https://ticketfig.com/disclaimer/)
 
 ### /driver-license-compact
-- [Driver License Compact (DLC) & Out-of-State Ticket Reciprocity (2026) | TicketFig](https://ticketfig.com/driver-license-compact/)
+- [driver-license-compact](https://ticketfig.com/driver-license-compact/)
 
 ### /editorial-policy
-- [Editorial Policy & Verification Standards | TicketFig](https://ticketfig.com/editorial-policy/)
+- [editorial-policy](https://ticketfig.com/editorial-policy/)
 
 ### /guides
-- [2026 Traffic Ticket Defense & Cost Guides | TicketFig](https://ticketfig.com/guides/)
-- [Auto Insurance Lookback Windows: 36 Months vs. | TicketFig](https://ticketfig.com/guides/auto-insurance-lookback-windows-3-vs-5-years/)
-- [California Trial by Written Declaration (CVC § | TicketFig](https://ticketfig.com/guides/california-trial-by-written-declaration-40902/)
-- [Corporate Fleet & Executive Background Check | TicketFig](https://ticketfig.com/guides/corporate-fleet-background-check-mvr-impact/)
-- [North Carolina SDIP & PJC Guide: How 1 Point | TicketFig](https://ticketfig.com/guides/north-carolina-sdip-and-pjc-guide/)
-- [Radar vs. LiDAR Calibration Discovery: What to | TicketFig](https://ticketfig.com/guides/radar-vs-lidar-calibration-discovery/)
-- [Traffic School vs. Fighting a Ticket: 2026 | TicketFig](https://ticketfig.com/guides/traffic-school-vs-fighting-ticket/)
+- [guides](https://ticketfig.com/guides/)
+- [auto-insurance-lookback-windows-3-vs-5-years](https://ticketfig.com/guides/auto-insurance-lookback-windows-3-vs-5-years/)
+- [california-trial-by-written-declaration-40902](https://ticketfig.com/guides/california-trial-by-written-declaration-40902/)
+- [corporate-fleet-background-check-mvr-impact](https://ticketfig.com/guides/corporate-fleet-background-check-mvr-impact/)
+- [north-carolina-sdip-and-pjc-guide](https://ticketfig.com/guides/north-carolina-sdip-and-pjc-guide/)
+- [paying-speeding-ticket-online-vs-contesting](https://ticketfig.com/guides/paying-speeding-ticket-online-vs-contesting/)
+- [radar-vs-lidar-calibration-discovery](https://ticketfig.com/guides/radar-vs-lidar-calibration-discovery/)
+- [traffic-school-vs-fighting-ticket](https://ticketfig.com/guides/traffic-school-vs-fighting-ticket/)
 
 ### /methodology
-- [Actuarial & Statutory Methodology (2026) | TicketFig](https://ticketfig.com/methodology/)
+- [methodology](https://ticketfig.com/methodology/)
 
 ### /pitfalls
-- [Traffic Ticket Pitfalls & Survival Playbook | TicketFig](https://ticketfig.com/pitfalls/)
+- [pitfalls](https://ticketfig.com/pitfalls/)
 
 ### /privacy
-- [Privacy Policy — GDPR, CCPA & AdSense (2026) | TicketFig](https://ticketfig.com/privacy/)
+- [privacy](https://ticketfig.com/privacy/)
 
 ### /reports
-- [2026 US 50-State Traffic Ticket & Radar Appeal Index (51 Jurisdictions) | TicketFig](https://ticketfig.com/reports/2026-us-50-state-traffic-ticket-and-radar-appeal-index/)
+- [2026-us-50-state-traffic-ticket-and-radar-appeal-index](https://ticketfig.com/reports/2026-us-50-state-traffic-ticket-and-radar-appeal-index/)
 
 ### /states
-- [51-State Ticket, DMV & Insurance Schedules | TicketFig](https://ticketfig.com/states/)
-- [Alabama Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/alabama/)
-- [Alaska Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/alaska/)
-- [Arizona Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/arizona/)
-- [Arkansas Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/arkansas/)
-- [California Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/california/)
-- [Colorado Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/colorado/)
-- [Connecticut Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/connecticut/)
-- [Delaware Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/delaware/)
-- [District of Columbia Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/district-of-columbia/)
-- [Florida Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/florida/)
-- [Georgia Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/georgia/)
-- [Hawaii Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/hawaii/)
-- [Idaho Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/idaho/)
-- [Illinois Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/illinois/)
-- [Indiana Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/indiana/)
-- [Iowa Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/iowa/)
-- [Kansas Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/kansas/)
-- [Kentucky Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/kentucky/)
-- [Louisiana Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/louisiana/)
-- [Maine Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/maine/)
-- [Maryland Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/maryland/)
-- [Massachusetts Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/massachusetts/)
-- [Michigan Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/michigan/)
-- [Minnesota Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/minnesota/)
-- [Mississippi Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/mississippi/)
-- [Missouri Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/missouri/)
-- [Montana Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/montana/)
-- [Nebraska Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/nebraska/)
-- [Nevada Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/nevada/)
-- [New Hampshire Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/new-hampshire/)
-- [New Jersey Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/new-jersey/)
-- [New Mexico Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/new-mexico/)
-- [New York Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/new-york/)
-- [North Carolina Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/north-carolina/)
-- [North Dakota Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/north-dakota/)
-- [Ohio Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/ohio/)
-- [Oklahoma Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/oklahoma/)
-- [Oregon Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/oregon/)
-- [Pennsylvania Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/pennsylvania/)
-- [Rhode Island Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/rhode-island/)
-- [South Carolina Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/south-carolina/)
-- [South Dakota Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/south-dakota/)
-- [Tennessee Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/tennessee/)
-- [Texas Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/texas/)
-- [Utah Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/utah/)
-- [Vermont Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/vermont/)
-- [Virginia Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/virginia/)
-- [Washington Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/washington/)
-- [West Virginia Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/west-virginia/)
-- [Wisconsin Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/wisconsin/)
-- [Wyoming Ticket Defense (2026) | TicketFig](https://ticketfig.com/states/wyoming/)
+- [states](https://ticketfig.com/states/)
+- [alabama](https://ticketfig.com/states/alabama/)
+- [alaska](https://ticketfig.com/states/alaska/)
+- [arizona](https://ticketfig.com/states/arizona/)
+- [arkansas](https://ticketfig.com/states/arkansas/)
+- [california](https://ticketfig.com/states/california/)
+- [colorado](https://ticketfig.com/states/colorado/)
+- [connecticut](https://ticketfig.com/states/connecticut/)
+- [delaware](https://ticketfig.com/states/delaware/)
+- [district-of-columbia](https://ticketfig.com/states/district-of-columbia/)
+- [florida](https://ticketfig.com/states/florida/)
+- [georgia](https://ticketfig.com/states/georgia/)
+- [hawaii](https://ticketfig.com/states/hawaii/)
+- [idaho](https://ticketfig.com/states/idaho/)
+- [illinois](https://ticketfig.com/states/illinois/)
+- [indiana](https://ticketfig.com/states/indiana/)
+- [iowa](https://ticketfig.com/states/iowa/)
+- [kansas](https://ticketfig.com/states/kansas/)
+- [kentucky](https://ticketfig.com/states/kentucky/)
+- [louisiana](https://ticketfig.com/states/louisiana/)
+- [maine](https://ticketfig.com/states/maine/)
+- [maryland](https://ticketfig.com/states/maryland/)
+- [massachusetts](https://ticketfig.com/states/massachusetts/)
+- [michigan](https://ticketfig.com/states/michigan/)
+- [minnesota](https://ticketfig.com/states/minnesota/)
+- [mississippi](https://ticketfig.com/states/mississippi/)
+- [missouri](https://ticketfig.com/states/missouri/)
+- [montana](https://ticketfig.com/states/montana/)
+- [nebraska](https://ticketfig.com/states/nebraska/)
+- [nevada](https://ticketfig.com/states/nevada/)
+- [new-hampshire](https://ticketfig.com/states/new-hampshire/)
+- [new-jersey](https://ticketfig.com/states/new-jersey/)
+- [new-mexico](https://ticketfig.com/states/new-mexico/)
+- [new-york](https://ticketfig.com/states/new-york/)
+- [north-carolina](https://ticketfig.com/states/north-carolina/)
+- [north-dakota](https://ticketfig.com/states/north-dakota/)
+- [ohio](https://ticketfig.com/states/ohio/)
+- [oklahoma](https://ticketfig.com/states/oklahoma/)
+- [oregon](https://ticketfig.com/states/oregon/)
+- [pennsylvania](https://ticketfig.com/states/pennsylvania/)
+- [rhode-island](https://ticketfig.com/states/rhode-island/)
+- [south-carolina](https://ticketfig.com/states/south-carolina/)
+- [south-dakota](https://ticketfig.com/states/south-dakota/)
+- [tennessee](https://ticketfig.com/states/tennessee/)
+- [texas](https://ticketfig.com/states/texas/)
+- [utah](https://ticketfig.com/states/utah/)
+- [vermont](https://ticketfig.com/states/vermont/)
+- [virginia](https://ticketfig.com/states/virginia/)
+- [washington](https://ticketfig.com/states/washington/)
+- [west-virginia](https://ticketfig.com/states/west-virginia/)
+- [wisconsin](https://ticketfig.com/states/wisconsin/)
+- [wyoming](https://ticketfig.com/states/wyoming/)
 
 ### /statutes
-- [U.S. Traffic Statutes & .gov DMV Links (2026) | TicketFig](https://ticketfig.com/statutes/)
+- [statutes](https://ticketfig.com/statutes/)
 
 ### /terms
-- [Terms of Use & Legal Disclaimer (2026) | TicketFig](https://ticketfig.com/terms/)
+- [terms](https://ticketfig.com/terms/)
 
 ### /toolkits
-- [TR-205 Trial by Written Declaration & Radar Calibration FOIA Packet (2027) | TicketFig](https://ticketfig.com/toolkits/)
+- [toolkits](https://ticketfig.com/toolkits/)
 
 ### /wizard
-- [4-Step Ticket Defense & Insurance Wizard | TicketFig](https://ticketfig.com/wizard/)
+- [wizard](https://ticketfig.com/wizard/)

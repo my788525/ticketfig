@@ -162,13 +162,22 @@ export default async function GuideDetailPage({
           </section>
         ))}
 
-        <div className="pt-2">
+        <div className="pt-2 flex flex-wrap gap-3">
           <Link
             href={g.relatedCalculator.href}
             className="inline-block px-5 py-3 rounded-xl bg-[#0f2747] text-white text-xs font-bold hover:bg-slate-800 transition"
           >
             {g.relatedCalculator.label} →
           </Link>
+          {g.secondaryLinks?.map((sec) => (
+            <Link
+              key={sec.href}
+              href={sec.href}
+              className="inline-block px-5 py-3 rounded-xl bg-slate-100 text-[#0f2747] border border-slate-200 text-xs font-bold hover:bg-slate-200 transition"
+            >
+              {sec.label} →
+            </Link>
+          ))}
         </div>
       </div>
 
