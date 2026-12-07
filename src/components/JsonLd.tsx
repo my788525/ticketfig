@@ -82,3 +82,31 @@ export function organizationJsonLd() {
       'Institutional-grade US traffic ticket, 3-year auto insurance surcharge, and written declaration defense platform covering all 50 states + DC.',
   };
 }
+
+export function videoObjectJsonLd(opts: {
+  name: string;
+  description: string;
+  thumbnailUrl: string;
+  uploadDate: string;
+  embedUrl: string;
+  contentUrl: string;
+}) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'VideoObject',
+    name: opts.name,
+    description: opts.description,
+    thumbnailUrl: [opts.thumbnailUrl],
+    uploadDate: opts.uploadDate,
+    embedUrl: opts.embedUrl,
+    contentUrl: opts.contentUrl,
+    publisher: {
+      '@type': 'Organization',
+      name: 'TicketFig',
+      logo: {
+        '@type': 'ImageObject',
+        url: 'https://ticketfig.com/favicon.svg',
+      },
+    },
+  };
+}

@@ -2,9 +2,10 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { GUIDES_2026, GUIDE_BY_SLUG } from "@/data/cases_and_guides_2026";
-import { JsonLd, breadcrumbJsonLd, faqJsonLd } from "@/components/JsonLd";
+import { JsonLd, breadcrumbJsonLd, faqJsonLd, videoObjectJsonLd } from "@/components/JsonLd";
 import ToolPaywallDossier from "@/components/ToolPaywallDossier";
 import TicketCostCurveTriage from "@/components/TicketCostCurveTriage";
+import VideoWalkthroughEmbed from "@/components/VideoWalkthroughEmbed";
 
 export function generateStaticParams() {
   return GUIDES_2026.map((g) => ({ slug: g.slug }));
@@ -45,18 +46,33 @@ export default async function GuideDetailPage({
   const g = GUIDE_BY_SLUG[slug];
   if (!g) notFound();
 
+  const isSpeedingGuide = g.slug === "paying-speeding-ticket-online-vs-contesting";
+
+  const jsonLdBlocks: Record<string, unknown>[] = [
+    breadcrumbJsonLd([
+      { name: "Home", url: "https://ticketfig.com/" },
+      { name: "Guides", url: "https://ticketfig.com/guides/" },
+      { name: g.title, url: `https://ticketfig.com/guides/${g.slug}/` },
+    ]),
+    faqJsonLd(g.faqs),
+  ];
+
+  if (isSpeedingGuide) {
+    jsonLdBlocks.push(
+      videoObjectJsonLd({
+        name: g.title,
+        description: g.description,
+        thumbnailUrl: "https://i.ytimg.com/vi/QOev8IID7T8/hqdefault.jpg",
+        uploadDate: "2026-12-01T00:00:00Z",
+        embedUrl: "https://www.youtube.com/embed/QOev8IID7T8",
+        contentUrl: "https://www.youtube.com/watch?v=QOev8IID7T8",
+      })
+    );
+  }
+
   return (
     <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-8">
-      <JsonLd
-        data={[
-          breadcrumbJsonLd([
-            { name: "Home", url: "https://ticketfig.com/" },
-            { name: "Guides", url: "https://ticketfig.com/guides/" },
-            { name: g.title, url: `https://ticketfig.com/guides/${g.slug}/` },
-          ]),
-          faqJsonLd(g.faqs),
-        ]}
-      />
+      <JsonLd data={jsonLdBlocks} />
 
       <div className="space-y-2">
         <div className="text-xs font-semibold text-slate-500">
@@ -136,8 +152,11 @@ export default async function GuideDetailPage({
       </div>
 
       {/* Inline Offer @ ~35-40% Scroll Depth */}
-      {g.slug === "paying-speeding-ticket-online-vs-contesting" && (
-        <TicketCostCurveTriage />
+      {isSpeedingGuide && (
+        <>
+          <VideoWalkthroughEmbed videoId="QOev8IID7T8" />
+          <TicketCostCurveTriage />
+        </>
       )}
 
       <div id="defense-kit">
