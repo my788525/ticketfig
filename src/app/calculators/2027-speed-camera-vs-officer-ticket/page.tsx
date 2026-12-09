@@ -44,12 +44,21 @@ export default function SpeedCamera2027Page() {
             url: "https://ticketfig.com/calculators/2027-speed-camera-vs-officer-ticket/",
           }),
           faqJsonLd(FAQS),
+          {
+            "@context": "https://schema.org",
+            "@type": "VideoObject",
+            name: "2027 Work-Zone & Automated Speed Camera Ticket Rules (IL HB 2857 / CA AB 645)",
+            description: "60-second briefing on 2027 automated speed camera civil penalties vs. officer moving violations.",
+            thumbnailUrl: "https://i.ytimg.com/vi/YhN_OIGjSGA/hqdefault.jpg",
+            uploadDate: "2026-12-09T00:00:00Z",
+            embedUrl: "https://www.youtube.com/embed/YhN_OIGjSGA",
+          },
         ]}
       />
 
       <div className="space-y-2 border-b border-slate-200 pb-6 no-print">
         <div className="text-xs font-mono uppercase tracking-widest text-amber-600 font-bold">
-          2027 ENFORCEMENT TRACKER · CA AB 645 / NY / FL / WA
+          2027 ENFORCEMENT TRACKER · IL HB 2857 (JAN 1, 2027) / CA AB 645 / NY / FL / WA
         </div>
         <h1 className="text-3xl sm:text-4xl font-extrabold text-[#0b1120] tracking-tight">
           2027 Speed Camera vs. Officer Ticket Audit
@@ -61,6 +70,23 @@ export default function SpeedCamera2027Page() {
       </div>
 
       <SpeedCameraAuditCalc />
+
+      <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm flex flex-col sm:flex-row items-center gap-6 no-print">
+        <div className="w-[210px] shrink-0 aspect-[9/16] rounded-xl overflow-hidden bg-slate-900 shadow">
+          <iframe
+            className="w-full h-full"
+            src="https://www.youtube.com/embed/YhN_OIGjSGA"
+            title="2027 Work-Zone Speed Camera Law Breakdown"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowFullScreen
+          />
+        </div>
+        <div className="space-y-2">
+          <span className="inline-block px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900 text-xs font-bold uppercase">Jan 1, 2027 Effective · IL HB 2857 &amp; CA AB 645</span>
+          <h2 className="text-lg font-extrabold text-[#0b1120]">Work-Zone Automated Speed Cameras vs. Officer Citations</h2>
+          <p className="text-sm text-slate-600">Learn the difference between zero-point civil camera notices (IL HB 2857, CA AB 645, NY VTL § 1180-b) and point-bearing officer tickets that trigger 3-year insurance surcharges.</p>
+        </div>
+      </div>
 
       <section className="bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 space-y-4">
         <h2 className="text-xl font-extrabold text-[#0b1120]">2027 Automated Speed Camera FAQs</h2>
