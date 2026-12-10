@@ -27,3 +27,4 @@
 - 51 U.S. Jurisdictions (50 States + DC): https://ticketfig.com/states/
 - Primary Sitemap: https://ticketfig.com/sitemap.xml
 - Full LLM Index: https://ticketfig.com/llms-full.txt
+- [50-State DUI Penalty & License Suspension Calculator](https://ticketfig.com/calculators/dui-penalties-by-state/)

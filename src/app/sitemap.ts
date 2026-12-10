@@ -14,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/calculators/fight-vs-pay-roi/',
     '/calculators/license-points-calculator/',
     '/calculators/written-declaration-eligibility/',
+    '/calculators/dui-penalties-by-state/',
     '/states/',
     '/cases/',
     '/guides/',
