@@ -5,6 +5,7 @@ import { CASE_STUDIES_2026, GUIDES_2026 } from "@/data/cases_and_guides_2026";
 import ToolPaywallDossier from "@/components/ToolPaywallDossier";
 import HiddenTrapsCallout from "@/components/HiddenTrapsCallout";
 import TableExitStrip from "@/components/TableExitStrip";
+import HeroQuickEstimator from "@/components/HeroQuickEstimator";
 import { JsonLd, faqJsonLd } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
@@ -12,7 +13,7 @@ export const metadata: Metadata = {
     absolute: "TicketFig — 2026 US Ticket & Insurance Defense",
   },
   description:
-    "Institutional-grade 51-jurisdiction traffic ticket actuarial workbench. Calculate 3-year auto insurance surcharges, Fight vs. Pay ROI, DMV points, and Trial by Written Declaration eligibility.",
+    "51-jurisdiction traffic ticket actuarial workbench. Calculate 3-year auto insurance surcharges, Fight vs. Pay ROI, and DMV points.",
   alternates: {
     canonical: "/",
   },
@@ -132,7 +133,9 @@ export default function HomePage() {
             </div>
           </div>
 
-          <div className="lg:col-span-5 bg-zinc-950/90 border border-zinc-800 rounded-2xl p-5 sm:p-6 space-y-4 shadow-2xl">
+          <div className="lg:col-span-5 space-y-4">
+            <HeroQuickEstimator />
+            <div className="bg-zinc-950/90 border border-zinc-800 rounded-2xl p-5 sm:p-6 space-y-4 shadow-2xl">
             <div className="flex items-center justify-between gap-2 border-b border-zinc-800 pb-3">
               <span className="text-xs font-mono uppercase tracking-wider text-amber-400">
                 2026 Statutory Snapshot
@@ -157,6 +160,7 @@ export default function HomePage() {
                 <span className="font-bold text-emerald-400 shrink-0">DSC / Art. 45.0511 Shield</span>
               </div>
             </div>
+          </div>
           </div>
         </div>
       </section>
@@ -230,7 +234,7 @@ export default function HomePage() {
             "Editable .docx Written Declaration Templates",
             "Radar & LiDAR Calibration Discovery Requests",
             ".xlsx 51-State DMV Point & 3-Yr ROI Ledger",
-            "All-Access Matrix Pass (Unlocks All Tools)",
+            "TicketFig Defense Toolkit (Unlocks All Tools)",
           ]}
         />
       </div>

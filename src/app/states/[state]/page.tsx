@@ -292,7 +292,7 @@ export default async function StateDetailPage({
             `${st.name} .docx Statutory Defense Templates`,
             "Radar & LiDAR Calibration Discovery Request",
             ".xlsx 3-Year Insurance Surcharge Ledger",
-            "All-Access Matrix Pass Included",
+            "TicketFig Defense Toolkit Included",
           ]}
         />
       </div>

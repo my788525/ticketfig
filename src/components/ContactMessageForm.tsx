@@ -126,7 +126,7 @@ export default function ContactMessageForm() {
               className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 bg-white focus:outline-none focus:border-[#0b1120]"
             >
               <option value="Statutory Correction">Vehicle Code / Bail Schedule Update</option>
-              <option value="Digital Kit & Pass Support">Defense Kit / Matrix Pass Support</option>
+              <option value="Digital Kit & Pass Support">Defense Kit / Defense Toolkit Support</option>
               <option value="Calculator Bug Report">Calculator Edge Case / Bug Report</option>
               <option value="Press & Data Citation">Press / Actuarial Data Inquiry</option>
               <option value="Privacy & GDPR/CCPA">Privacy / GDPR / CCPA Request</option>

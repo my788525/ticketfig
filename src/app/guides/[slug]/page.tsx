@@ -168,7 +168,7 @@ export default async function GuideDetailPage({
             "Editable .docx Written Declaration Templates",
             "Radar & LiDAR Discovery Request Forms",
             ".xlsx 51-State DMV Point & ROI Ledger",
-            "All-Access Matrix Pass Included",
+            "TicketFig Defense Toolkit Included",
           ]}
         />
       </div>

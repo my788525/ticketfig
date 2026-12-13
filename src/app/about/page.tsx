@@ -131,14 +131,10 @@ export default function AboutPage() {
         </div>
       </div>
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context": "https://schema.org", "@type": "AboutPage", "url": "https://ticketfig.com/about/", "author": {"@type": "Person", "name": "Trevor Halvorsen", "jobTitle": "Traffic Law & Citation Data Analyst", "knowsAbout": ["DMV Point Systems", "Speeding Fine Schedules", "CDL Violations"], "url": "https://ticketfig.com/about/#trevor-halvorsen"}, "reviewedBy": {"@type": "Person", "name": "TicketFig Traffic Research Team", "jobTitle": "Traffic Defense & DMV Compliance Reviewer", "knowsAbout": ["State Vehicle Codes", "License Suspension Thresholds", "Insurance Surcharge Impact"], "url": "https://ticketfig.com/about/#nadia-castellanos"}}` }} />
-      <section id="trevor-halvorsen" className="mt-8 p-4 border border-slate-200 rounded-xl">
-        <h2 className="text-lg font-bold">Trevor Halvorsen — Traffic Law & Citation Data Analyst</h2>
-        <p className="mt-2 text-sm text-slate-600">Trevor compiles state DMV point schedules, court surcharge multipliers, and traffic-school eligibility rules across 51 U.S. jurisdictions.</p>
-      </section>
-      <section id="nadia-castellanos" className="mt-4 p-4 border border-slate-200 rounded-xl">
-        <h2 className="text-lg font-bold">TicketFig Traffic Research Team — Traffic Defense & DMV Compliance Reviewer</h2>
-        <p className="mt-2 text-sm text-slate-600">Nadia is a traffic-defense attorney who reviews TicketFig citation calculators and statutory penalty tables.</p>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context": "https://schema.org", "@type": "AboutPage", "url": "https://ticketfig.com/about/", "author": {"@type": "Organization", "name": "The TicketFig Traffic & Insurance Research Team", "url": "https://ticketfig.com/about/#research-team"}, "reviewedBy": {"@type": "Organization", "name": "The TicketFig Traffic & Insurance Research Team", "url": "https://ticketfig.com/about/#research-team"}}` }} />
+      <section id="research-team" className="mt-8 p-4 border border-slate-200 rounded-xl">
+        <h2 className="text-lg font-bold">The TicketFig Traffic &amp; Insurance Research Team</h2>
+        <p className="mt-2 text-sm text-slate-600">Our actuarial and statutory research team compiles state DMV point schedules, court surcharge multipliers, traffic-school masking rules, and 3-year insurance surcharge benchmarks across 51 U.S. jurisdictions. For statutory corrections or editorial inquiries, contact <a href="mailto:editorial@ticketfig.com" className="text-[#059669] hover:underline">editorial@ticketfig.com</a>.</p>
       </section>
     </div>
   );

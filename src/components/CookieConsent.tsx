@@ -95,7 +95,7 @@ export default function CookieConsent() {
     <div
       role="dialog"
       aria-label="Cookie and Privacy Consent"
-      className="fixed bottom-4 left-4 right-4 sm:left-auto sm:right-6 sm:max-w-md z-50 bg-[#0f2747] text-slate-100 border border-slate-700 rounded-2xl p-5 shadow-2xl no-print"
+      className="fixed bottom-4 left-4 right-4 sm:left-4 sm:right-auto sm:max-w-sm z-50 bg-[#0f2747] text-slate-100 border border-slate-700 rounded-2xl p-4 shadow-2xl no-print"
     >
       <div className="space-y-3">
         <div className="flex items-center justify-between gap-2">

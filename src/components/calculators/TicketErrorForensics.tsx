@@ -442,7 +442,7 @@ III. FALLBACK & MITIGATION PRESERVATION
           "Editable .docx Speed-Trap & ETS Motions",
           "Radar / LiDAR / Pacing Cross-Exam Scripts",
           "51-State Written Contest & Trial de Novo Guide",
-          "All-Access Matrix Pass (Unlocks All Tools)",
+          "TicketFig Defense Toolkit (Unlocks All Tools)",
         ]}
         sampleLines={[
           { label: "Jurisdiction", value: `${st.name} (${st.statuteRef})` },

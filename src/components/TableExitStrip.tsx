@@ -29,7 +29,7 @@ export default function TableExitStrip({
     setErrorMsg("");
 
     try {
-      const res = await fetch("https://send.lianu.com/api/report/send", {
+      const res = await fetch("/api/report/send", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({

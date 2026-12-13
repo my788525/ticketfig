@@ -92,7 +92,7 @@ const DODO_TIERS: DodoTier[] = [
       "Editable .docx Written Declaration Templates",
       "Radar & LiDAR Calibration Discovery Requests",
       ".xlsx 51-State DMV Point & 3-Yr ROI Ledger",
-      "All-Access Matrix Pass (Unlocks All Tools)",
+      "TicketFig Defense Toolkit (Unlocks All Tools)",
     ],
   },
   {
@@ -321,7 +321,7 @@ export default function TicketDefenseWizard() {
 
   const handleDirectCheckout = (pid: string) => {
     try {
-      fetch("https://send.lianu.com/api/vip/track-click", {
+      fetch("/api/vip/track-click", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({

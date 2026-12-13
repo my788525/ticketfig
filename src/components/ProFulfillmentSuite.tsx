@@ -116,7 +116,7 @@ export default function ProFulfillmentSuite({
     setVerifying(true);
     setKeyErr("");
     try {
-      const r = await fetch("https://send.lianu.com/api/vip/verify-pass", {
+      const r = await fetch("/api/vip/verify-pass", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ key: clean }),

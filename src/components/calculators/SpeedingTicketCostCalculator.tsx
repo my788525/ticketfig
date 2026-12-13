@@ -124,7 +124,7 @@ export default function SpeedingTicketCostCalculator() {
   const statutorySummaryText = `3-YEAR FINANCIAL EXPOSURE BRIEF — ${st.name.toUpperCase()} (${st.abbr})
 Statute: ${st.statuteRef} · Authority: ${st.authorityName}
 Citation: +${mphOver} mph over limit (${isMajor ? "Major 15+" : "Minor 1–14"})
-DMV Points: ${st.hasPoints ? `${calc.pointsAdded} pts (${st.pointSystemName})` : `0 numeric pts (${st.pointSystemName})`}
+DMV Points: ${st.hasPoints ? `${calc.pointsAdded} ${calc.pointsAdded === 1 ? 'pt' : 'pts'} (${st.pointSystemName})` : `0 numeric pts (${st.pointSystemName})`}
 Court Fine + Assessments: $${calc.courtTotal.toLocaleString()} ($${baseFine} base × ${st.assessmentMultiplier}x)
 ${calc.years}-Yr Insurance Surcharge: +$${calc.insurance3Yr.toLocaleString()} (+${calc.effectiveHikePct}%/yr on $${calc.effectivePremium.toLocaleString()}/yr)
 State DMV / Super Speeder Surcharge: $${calc.stateSurcharge.toLocaleString()} (${st.stateSurchargeRule})
@@ -440,7 +440,7 @@ Submitted without waiver of right to contest or elect ${st.trafficSchoolEligible
                   DMV Points / Court Total
                 </div>
                 <div className="text-2xl font-extrabold tabular-nums text-[#0f2747] mt-1">
-                  {st.hasPoints ? `${calc.pointsAdded} pts` : "0 pts*"} · ${calc.courtTotal}
+                  {st.hasPoints ? `${calc.pointsAdded} ${calc.pointsAdded === 1 ? 'pt' : 'pts'}` : "0 pts*"} · ${calc.courtTotal}
                 </div>
                 <div className="text-[11px] text-slate-500 mt-1">{st.pointSystemName}</div>
               </div>

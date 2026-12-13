@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     template: '%s | TicketFig',
   },
   description:
-    'Calculate your true 3-year auto insurance surcharge, DMV license points, and Fight vs. Pay ROI across all 50 states + DC. Generate statutory Trial by Written Declaration (CVC § 40902) and radar/LiDAR calibration discovery briefs.',
+    'Calculate 3-year auto insurance surcharges, DMV license points, and Fight vs. Pay ROI across all 50 states + DC. Free traffic ticket defense tools.',
   keywords: [
     'speeding ticket insurance cost calculator',
     'fight vs pay speeding ticket ROI',
@@ -92,6 +92,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main className="flex-1">{children}</main>
         <Footer />
         <CookieConsent />
+        <Script src="https://mail.lianu.com/matrix-analytics.js" strategy="afterInteractive" />
       </body>
     </html>
   );

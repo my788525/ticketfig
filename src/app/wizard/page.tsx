@@ -135,7 +135,7 @@ export default function TicketDefenseWizardPage() {
               <tr>
                 <td className="py-2.5 px-3 font-semibold">3-Year Financial Leverage ($24.99 vs. $1,400–$3,200)</td>
                 <td className="py-2.5 px-3">Diagnostic baseline</td>
-                <td className="py-2.5 px-3 font-extrabold text-[#059669]">56x–128x ROI + All-Access Matrix Pass</td>
+                <td className="py-2.5 px-3 font-extrabold text-[#059669]">56x–128x ROI + TicketFig Defense Toolkit</td>
               </tr>
             </tbody>
           </table>
@@ -153,7 +153,7 @@ export default function TicketDefenseWizardPage() {
           "Editable .docx Trial by Written Declaration Templates",
           "Radar, LiDAR & ETS Calibration Discovery Motions",
           ".xlsx 51-State DMV Point & 3-Yr Insurance ROI Ledger",
-          "All-Access Matrix Pass (Unlocks All 6 Calculators)",
+          "TicketFig Defense Toolkit (Unlocks All 6 Calculators)",
         ]}
       />
 

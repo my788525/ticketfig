@@ -87,7 +87,7 @@ export default function ContactPage() {
             Digital Kit Support &amp; Pass Key Assistance
           </h2>
           <p>
-            If you purchased an All-Access Matrix Pass or downloadable defense packet via Dodo
+            If you purchased an TicketFig Defense Toolkit or downloadable defense packet via Dodo
             Payments and need assistance retrieving your pass key or downloading your{" "}
             <code>.docx</code> / <code>.xlsx</code> templates, email{" "}
             <span className="font-mono text-xs bg-slate-100 px-1.5 py-0.5 rounded">

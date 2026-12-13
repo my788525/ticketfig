@@ -46,12 +46,13 @@ export default function SpeedCamera2027Page() {
           faqJsonLd(FAQS),
           {
             "@context": "https://schema.org",
-            "@type": "VideoObject",
-            name: "2027 Work-Zone & Automated Speed Camera Ticket Rules (IL HB 2857 / CA AB 645)",
-            description: "60-second briefing on 2027 automated speed camera civil penalties vs. officer moving violations.",
-            thumbnailUrl: "https://i.ytimg.com/vi/YhN_OIGjSGA/hqdefault.jpg",
-            uploadDate: "2026-12-09T00:00:00Z",
-            embedUrl: "https://www.youtube.com/embed/YhN_OIGjSGA",
+            "@type": "Article",
+            headline: "2027 Work-Zone & Automated Speed Camera Ticket Rules (IL HB 2857 / CA AB 645)",
+            description: "Briefing on 2027 automated speed camera civil penalties vs. officer moving violations.",
+            datePublished: "2026-12-09",
+            dateModified: "2026-12-13",
+            author: { "@type": "Organization", name: "The TicketFig Traffic & Insurance Research Team" },
+            publisher: { "@type": "Organization", name: "TicketFig", url: "https://ticketfig.com" },
           },
         ]}
       />

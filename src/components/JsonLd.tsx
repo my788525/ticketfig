@@ -93,13 +93,10 @@ export function videoObjectJsonLd(opts: {
 }) {
   return {
     '@context': 'https://schema.org',
-    '@type': 'VideoObject',
-    name: opts.name,
+    '@type': 'Article',
+    headline: opts.name,
     description: opts.description,
-    thumbnailUrl: [opts.thumbnailUrl],
-    uploadDate: opts.uploadDate,
-    embedUrl: opts.embedUrl,
-    contentUrl: opts.contentUrl,
+    datePublished: opts.uploadDate,
     publisher: {
       '@type': 'Organization',
       name: 'TicketFig',

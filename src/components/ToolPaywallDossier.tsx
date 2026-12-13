@@ -50,7 +50,7 @@ export default function ToolPaywallDossier({
 
   const handleCheckout = () => {
     try {
-      fetch("https://send.lianu.com/api/vip/track-click", {
+      fetch("/api/vip/track-click", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ site, product_id: pid, source: "dossier_v2" }),
@@ -107,7 +107,7 @@ export default function ToolPaywallDossier({
         summaryData[s.label] = s.value;
       });
       summaryData["Source URL"] = typeof window !== "undefined" ? window.location.href : `https://${site}`;
-      const res = await fetch("https://send.lianu.com/api/report/send", {
+      const res = await fetch("/api/report/send", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -133,7 +133,7 @@ export default function ToolPaywallDossier({
     setVerifyingPass(true);
     setPassError("");
     try {
-      const res = await fetch("https://send.lianu.com/api/vip/verify-pass", {
+      const res = await fetch("/api/vip/verify-pass", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ key: clean }),
@@ -349,7 +349,7 @@ export default function ToolPaywallDossier({
             </span>
             {hasActivePass && (
               <span className="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-50 text-emerald-800 border border-emerald-200">
-                All-Access Matrix Pass Active
+                TicketFig Defense Toolkit Active
               </span>
             )}
           </div>
@@ -401,7 +401,7 @@ export default function ToolPaywallDossier({
                 data-offer-id={pid}
                 className="flex-1 bg-slate-900 hover:bg-slate-800 text-white font-semibold px-6 py-3.5 rounded-lg text-sm transition cursor-pointer"
               >
-                Unlock All-Access Matrix Pass ({price})
+                Unlock TicketFig Defense Toolkit ({price})
               </button>
             )}
             <button

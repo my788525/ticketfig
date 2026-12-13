@@ -198,7 +198,7 @@ export default function PitfallsPlaybookPage() {
             "Editable .docx Written Declaration & Trial de Novo Templates",
             "Radar/LiDAR Tuning-Fork & ETS Speed-Trap Discovery Requests",
             "51-State Traffic School Cooldown & CDL Anti-Masking Reference",
-            "All-Access Matrix Pass (Unlocks Every TicketFig Workbench)",
+            "TicketFig Defense Toolkit (Unlocks Every TicketFig Workbench)",
           ]}
           dynamicAmount="$1,650–$3,200+"
           docType="2026 Written Defense & Discovery Brief"
