@@ -452,6 +452,89 @@ export default function HomePage() {
           }}
         />
       </section>
+
+      {/* SSR Citation-Ready Statutory Benchmark Block */}
+      <section className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 pb-16">
+        <div className="bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 space-y-6 shadow-xs">
+          <div className="space-y-3">
+            <h2 className="text-xl sm:text-2xl font-extrabold text-[#0b1120]">
+              2026 Speeding Ticket DMV Points, Suspension Thresholds &amp; 3-Year Insurance Hike Benchmarks
+            </h2>
+            <p className="text-sm text-slate-700 leading-relaxed">
+              Across 51 U.S. jurisdictions, a single speeding conviction adds <strong>2 to 6 DMV points</strong>, pushes drivers toward <strong>6 to 15-point suspension thresholds</strong>, and triggers a <strong>3-year auto insurance surcharge of +18% to +55%</strong>. Contesting by written declaration or completing traffic school can prevent points and rate hikes.{' '}
+              <Link href="/calculators/license-points-calculator/" className="font-bold text-[#0b1120] underline hover:text-amber-600">
+                Calculate your exact state points and 3-year surcharge →
+              </Link>
+            </p>
+          </div>
+
+          <div className="overflow-x-auto">
+            <table className="w-full text-left border-collapse text-xs sm:text-sm">
+              <thead>
+                <tr className="border-b-2 border-slate-200 text-[#0b1120]">
+                  <th className="py-2.5 pr-4 font-bold">Jurisdiction</th>
+                  <th className="py-2.5 pr-4 font-bold">Speeding Points (1–15 / 20+ mph over)</th>
+                  <th className="py-2.5 pr-4 font-bold">Suspension Threshold</th>
+                  <th className="py-2.5 font-bold">Avg. 3-Year Insurance Hike</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-100 text-slate-700">
+                <tr>
+                  <td className="py-2.5 pr-4 font-semibold text-[#0b1120]">California (VC § 12810)</td>
+                  <td className="py-2.5 pr-4">1 pt (1–25 mph) / 2 pts (100+ mph)</td>
+                  <td className="py-2.5 pr-4">4 pts in 12 mos (6 in 24)</td>
+                  <td className="py-2.5">+22% to +48% ($1,400–$3,100)</td>
+                </tr>
+                <tr>
+                  <td className="py-2.5 pr-4 font-semibold text-[#0b1120]">New York (VTL § 510)</td>
+                  <td className="py-2.5 pr-4">3–4 pts (1–20 mph) / 6–8 pts (21+ mph)</td>
+                  <td className="py-2.5 pr-4">11 pts in 18 mos (DRA at 6 pts)</td>
+                  <td className="py-2.5">+20% to +45% ($1,350–$2,950)</td>
+                </tr>
+                <tr>
+                  <td className="py-2.5 pr-4 font-semibold text-[#0b1120]">Florida (Fla. Stat. § 322.27)</td>
+                  <td className="py-2.5 pr-4">3 pts (1–15 mph) / 4 pts (16+ mph)</td>
+                  <td className="py-2.5 pr-4">12 pts in 12 mos (18 in 18)</td>
+                  <td className="py-2.5">+19% to +38% ($1,250–$2,600)</td>
+                </tr>
+                <tr>
+                  <td className="py-2.5 pr-4 font-semibold text-[#0b1120]">Texas (Transp. Code § 521)</td>
+                  <td className="py-2.5 pr-4">Conviction-based (no point surcharge)</td>
+                  <td className="py-2.5 pr-4">4 convictions in 12 mos</td>
+                  <td className="py-2.5">+18% to +35% ($1,150–$2,300)</td>
+                </tr>
+                <tr>
+                  <td className="py-2.5 pr-4 font-semibold text-[#0b1120]">Georgia (O.C.G.A. § 40-5-57)</td>
+                  <td className="py-2.5 pr-4">2 pts (15–18 mph) / 3–6 pts (19+ mph)</td>
+                  <td className="py-2.5 pr-4">15 pts in 24 mos</td>
+                  <td className="py-2.5">+21% to +42% ($1,300–$2,750)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div className="pt-2 border-t border-slate-100 text-xs text-slate-600 space-y-1.5">
+            <p>
+              <strong>3-Year Total Ticket Cost Formula:</strong>{' '}
+              <code>Total Exposure = Base Fine + Court Fees + (Annual Auto Premium × Surcharge % × 3 Years)</code>
+            </p>
+            <p>
+              <strong>Primary Data Sources:</strong>{' '}
+              <a href="https://www.dmv.ca.gov/portal/driver-education-and-safety/educational-materials/fast-facts/negligent-operator-treatment-system-nots-ffdl-15/" target="_blank" rel="noopener noreferrer" className="underline hover:text-[#0b1120]">
+                California DMV NOTS Point System (.gov)
+              </a>
+              {' · '}
+              <a href="https://dmv.ny.gov/points-and-penalties/about-new-york-state-point-system" target="_blank" rel="noopener noreferrer" className="underline hover:text-[#0b1120]">
+                New York DMV Point System (.gov)
+              </a>
+              {' · '}
+              <a href="https://www.flhsmv.gov/driver-licenses-id-cards/driver-license-suspensions-revocations/points-point-suspensions/" target="_blank" rel="noopener noreferrer" className="underline hover:text-[#0b1120]">
+                Florida FLHSMV Point Suspensions (.gov)
+              </a>
+            </p>
+          </div>
+        </div>
+      </section>
     </div>
   );
 }

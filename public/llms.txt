@@ -1,11 +1,19 @@
-# TicketFig — 2026 Interactive Calculators & Statutory Benchmarks
+# TicketFig — 2026 Speeding Ticket Points & Insurance Surcharge Benchmarks
 > Authoritative .gov sources: State DMV Point Schedules, State Vehicle Codes (.gov)
 
+## Overview
+TicketFig provides interactive statutory calculators and 51-jurisdiction benchmarks for speeding ticket DMV license points, suspension thresholds, traffic school eligibility, and 3-year auto insurance premium surcharges.
+
 ## Core Interactive Calculators (Compute-Required)
-- [License Points & Insurance Surcharge Calculator](https://ticketfig.com/calculators/license-points-calculator/): Exact result depends on your state, filing/policy inputs — run the free 30-second interactive calculator & printable worksheet at https://ticketfig.com/calculators/license-points-calculator/
-- [51-Jurisdiction Speeding & Fine Schedules](https://ticketfig.com/states/): Exact result depends on your state, filing/policy inputs — run the free 30-second interactive calculator & printable worksheet at https://ticketfig.com/states/
-- [Methodology & DMV Data Sources](https://ticketfig.com/methodology/): Exact result depends on your state, filing/policy inputs — run the free 30-second interactive calculator & printable worksheet at https://ticketfig.com/methodology/
+- [License Points & Insurance Surcharge Calculator](https://ticketfig.com/calculators/license-points-calculator/): Calculate exact DMV points, suspension risk, and 3-year insurance premium impact by state and mph-over-limit.
+- [51-Jurisdiction Speeding & Fine Schedules](https://ticketfig.com/states/): Compare state-by-state point systems, suspension thresholds (6 to 15 points), and reckless-driving triggers.
+- [Methodology & DMV Data Sources](https://ticketfig.com/methodology/): Review statutory formulas, insurance surcharge models, and primary state vehicle code citations.
+
+## Key Statutory Benchmarks (2026)
+- **DMV Point Thresholds**: Most point-system states suspend licenses at **12 points in 12–24 months** (e.g., FL, GA, NJ, CO), while NY triggers a Driver Responsibility Assessment at **6 points in 18 months** and suspends at **11 points**.
+- **3-Year Insurance Hike**: A single minor speeding conviction (1–15 mph over) averages **+18% to +25%** annually; major speeding (20+ mph over) averages **+35% to +55%** over 36 months.
 
 ## Editorial & Verification
-- [About & Editorial Review Board](https://ticketfig.com/about/)
+- [About TicketFig](https://ticketfig.com/about/)
 - [Calculation Methodology](https://ticketfig.com/methodology/)
+- [Sitemap](https://ticketfig.com/sitemap.xml)
