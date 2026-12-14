@@ -165,6 +165,24 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* Direct Answer Card */}
+      <section className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+        <div
+          role="region"
+          aria-label="Direct Answer"
+          className="bg-amber-50/70 border border-amber-200 border-l-4 border-l-amber-600 rounded-xl p-5 sm:p-6"
+        >
+          <div className="text-xs font-extrabold uppercase tracking-wider text-amber-800 mb-1.5">
+            Direct Answer
+          </div>
+          <p className="text-sm sm:text-base text-slate-900 leading-relaxed">
+            A single speeding ticket costs <strong>$1,300 to $2,400+ over 3 years</strong>—not just the $150–$400 court
+            fine—because insurers apply an average 18%–30% surcharge for 36 months. Use the 51-state calculators below to
+            check whether traffic school, Trial by Written Declaration, or radar discovery can mask the conviction.
+          </p>
+        </div>
+      </section>
+
       {/* 4 Executive Calculators */}
       <section className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 space-y-6">
         <div className="flex flex-wrap items-end justify-between gap-4">

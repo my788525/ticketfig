@@ -47,8 +47,8 @@ export default function HeroQuickEstimator() {
         </Link>
       </div>
 
-      <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-4">
-        <label className="block text-xs">
+      <div className="grid grid-cols-1 sm:grid-cols-12 gap-3 mb-4">
+        <label className="block text-xs sm:col-span-6">
           <span className="text-slate-400 block mb-1">State</span>
           <select
             value={stateCode}
@@ -63,7 +63,7 @@ export default function HeroQuickEstimator() {
           </select>
         </label>
 
-        <label className="block text-xs">
+        <label className="block text-xs sm:col-span-3">
           <span className="text-slate-400 block mb-1">Base Fine ($)</span>
           <input
             type="number"
@@ -75,7 +75,7 @@ export default function HeroQuickEstimator() {
           />
         </label>
 
-        <label className="block text-xs">
+        <label className="block text-xs sm:col-span-3">
           <span className="text-slate-400 block mb-1">MPH Over Limit</span>
           <input
             type="number"
