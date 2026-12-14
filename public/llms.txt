@@ -17,3 +17,7 @@ TicketFig provides interactive statutory calculators and 51-jurisdiction benchma
 - [About TicketFig](https://ticketfig.com/about/)
 - [Calculation Methodology](https://ticketfig.com/methodology/)
 - [Sitemap](https://ticketfig.com/sitemap.xml)
+
+## 2026–2027 Flagship Research & Discovery Guides
+- [2026 50-State Speeding Ticket Insurance Hike Index](https://ticketfig.com/research/2026-50-state-speeding-ticket-insurance-hike-index/): 50-state 3-year insurance premium surcharge study ($1,806 avg vs. $238 base fine), DMV point thresholds, CSV dataset, and contest decision tree.
+- [Discovery Requests for Speeding Tickets: Radar/LIDAR Calibration Logs & Engineering Surveys](https://ticketfig.com/guides/discovery-requests-speeding-tickets-radar-lidar-calibration/): Step-by-step discovery checklist for tuning-fork logs, LIDAR alignment, officer certification, and Engineering & Traffic Surveys (ETS).

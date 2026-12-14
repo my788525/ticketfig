@@ -44,6 +44,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/calculators/discovery-calibration-builder/',
     '/calculators/trial-de-novo-after-written-declaration/',
     '/reports/2026-us-50-state-traffic-ticket-and-radar-appeal-index/',
+    '/research/2026-50-state-speeding-ticket-insurance-hike-index/',
   ].map((r) => ({
     url: BASE + r,
     lastModified: '2026-11-27',

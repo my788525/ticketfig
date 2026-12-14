@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useMemo } from "react";
+import { useState, useMemo, useEffect } from "react";
 import { TICKET_STATUTES_2026, TICKET_STATUTE_BY_ABBR } from "@/data/ticket_statutes_2026";
 import ToolPaywallDossier from "@/components/ToolPaywallDossier";
 import CopyBriefBox from "@/components/CopyBriefBox";
@@ -50,6 +50,36 @@ export default function SpeedingTicketCostCalculator() {
   const [timeCostUsd, setTimeCostUsd] = useState(120);
   const [dismissalProb, setDismissalProb] = useState(45);
   const [copiedSummary, setCopiedSummary] = useState(false);
+  const [copiedLink, setCopiedLink] = useState(false);
+
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    const params = new URLSearchParams(window.location.search);
+    const s = params.get("state");
+    const m = params.get("mph");
+    const p = params.get("prem");
+    const md = params.get("mode");
+    const pr = params.get("prob");
+    if (s && TICKET_STATUTE_BY_ABBR[s.toUpperCase()]) setStateAbbr(s.toUpperCase());
+    if (m && !isNaN(Number(m))) setMphOver(Math.min(50, Math.max(1, Number(m))));
+    if (p && !isNaN(Number(p))) setAnnualPremium(Math.min(10000, Math.max(500, Number(p))));
+    if (md === "pro" || md === "quick") setMode(md);
+    if (pr && !isNaN(Number(pr))) setDismissalProb(Math.min(95, Math.max(5, Number(pr))));
+  }, []);
+
+  const handleShareLink = () => {
+    if (typeof window === "undefined") return;
+    const url = new URL(window.location.href);
+    url.searchParams.set("state", stateAbbr);
+    url.searchParams.set("mph", String(mphOver));
+    url.searchParams.set("prem", String(annualPremium));
+    url.searchParams.set("mode", mode);
+    url.searchParams.set("prob", String(dismissalProb));
+    window.history.replaceState({}, "", url.toString());
+    navigator.clipboard?.writeText(url.toString());
+    setCopiedLink(true);
+    setTimeout(() => setCopiedLink(false), 2000);
+  };
 
   const st = TICKET_STATUTE_BY_ABBR[stateAbbr] || TICKET_STATUTE_BY_ABBR["CA"];
   const isMajor = mphOver >= 15;
@@ -413,37 +443,91 @@ Submitted without waiver of right to contest or elect ${st.trafficSchoolEligible
               </div>
             </div>
 
-            {/* KPI Row */}
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-              <div className="p-4 rounded-xl bg-[#0f2747] text-white">
-                <div className="text-[11px] uppercase tracking-wider text-slate-300">
-                  Total {calc.years}-Yr Exposure
+            {/* 3-Column Pathway Comparison */}
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-5">
+              <div className="p-4 rounded-xl bg-[#0f2747] text-white border border-[#0f2747]">
+                <div className="text-[11px] uppercase tracking-wider text-slate-300 font-bold">
+                  1. Pay Fine (Accept Points)
                 </div>
-                <div className="text-3xl font-extrabold tabular-nums mt-1 text-[#c8a24a]">
+                <div className="text-2xl font-extrabold tabular-nums mt-1 text-[#c8a24a]">
                   ${calc.totalExposure.toLocaleString()}
                 </div>
-                <div className="text-[11px] text-slate-300 mt-1">If paid uncontested</div>
-              </div>
-              <div className="p-4 rounded-xl bg-slate-50 border border-slate-200">
-                <div className="text-[11px] uppercase tracking-wider text-slate-500 font-bold">
-                  {calc.years}-Yr Insurance Hike
-                </div>
-                <div className="text-2xl font-extrabold tabular-nums text-rose-700 mt-1">
-                  +${calc.insurance3Yr.toLocaleString()}
-                </div>
-                <div className="text-[11px] text-slate-500 mt-1">
-                  +{calc.effectiveHikePct}%/yr (${calc.annualInsuranceHike}/yr)
+                <div className="text-[11px] text-slate-300 mt-1">
+                  {st.hasPoints ? `+${calc.pointsAdded} ${calc.pointsAdded === 1 ? "pt" : "pts"}` : "0 pts*"} · +${calc.insurance3Yr.toLocaleString()} ins.
                 </div>
               </div>
-              <div className="p-4 rounded-xl bg-slate-50 border border-slate-200">
-                <div className="text-[11px] uppercase tracking-wider text-slate-500 font-bold">
-                  DMV Points / Court Total
+              <div className="p-4 rounded-xl bg-emerald-50 border border-emerald-200">
+                <div className="text-[11px] uppercase tracking-wider text-emerald-800 font-bold">
+                  2. Traffic School / Masking
                 </div>
-                <div className="text-2xl font-extrabold tabular-nums text-[#0f2747] mt-1">
-                  {st.hasPoints ? `${calc.pointsAdded} ${calc.pointsAdded === 1 ? 'pt' : 'pts'}` : "0 pts*"} · ${calc.courtTotal}
+                <div className="text-2xl font-extrabold tabular-nums text-emerald-900 mt-1">
+                  {calc.schoolTotal !== null ? `$${calc.schoolTotal.toLocaleString()}` : "Not Statutory"}
                 </div>
-                <div className="text-[11px] text-slate-500 mt-1">{st.pointSystemName}</div>
+                <div className="text-[11px] text-emerald-700 mt-1">
+                  {calc.schoolTotal !== null
+                    ? `Saves $${Math.max(0, calc.totalExposure - calc.schoolTotal).toLocaleString()} vs. paying`
+                    : "Check court deferral / PJC"}
+                </div>
               </div>
+              <div className="p-4 rounded-xl bg-amber-50 border border-amber-200">
+                <div className="text-[11px] uppercase tracking-wider text-amber-900 font-bold">
+                  3. Contest / Written Decl.
+                </div>
+                <div className="text-2xl font-extrabold tabular-nums text-amber-950 mt-1">
+                  ${calc.writtenDeclEv.toLocaleString()} <span className="text-xs font-semibold">EV</span>
+                </div>
+                <div className="text-[11px] text-amber-800 mt-1">
+                  {dismissalProb}% dismissal · Saves ${Math.max(0, calc.totalExposure - calc.writtenDeclEv).toLocaleString()}
+                </div>
+              </div>
+            </div>
+
+            {/* Live SVG 3-Pathway Cost Comparison Chart */}
+            <div className="mb-5 p-4 rounded-xl bg-slate-50 border border-slate-200">
+              <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <span className="text-xs font-bold uppercase tracking-wider text-slate-600">
+                  Live {calc.years}-Year Cost Breakdown ({st.abbr} · +{mphOver} mph)
+                </span>
+                <button
+                  type="button"
+                  onClick={handleShareLink}
+                  className="text-xs font-semibold px-2.5 py-1 rounded-lg bg-white border border-slate-300 text-slate-700 hover:bg-slate-100 transition"
+                >
+                  {copiedLink ? "✓ Link Copied" : "Copy Shareable Link"}
+                </button>
+              </div>
+              {(() => {
+                const maxVal = Math.max(calc.totalExposure, calc.schoolTotal ?? 0, calc.writtenDeclEv, 100);
+                const rows = [
+                  { label: "Pay Fine (Points)", val: calc.totalExposure, color: "#0f2747" },
+                  {
+                    label: "Traffic School",
+                    val: calc.schoolTotal ?? calc.totalExposure,
+                    color: calc.schoolTotal !== null ? "#059669" : "#94a3b8",
+                    note: calc.schoolTotal === null ? "N/A" : undefined,
+                  },
+                  { label: "Contest / Written Decl. EV", val: calc.writtenDeclEv, color: "#d97706" },
+                ];
+                return (
+                  <svg viewBox="0 0 520 120" className="w-full h-auto" role="img" aria-label="3-Year Cost Comparison Chart">
+                    {rows.map((r, i) => {
+                      const y = 12 + i * 36;
+                      const barW = Math.max(8, Math.round((r.val / maxVal) * 290));
+                      return (
+                        <g key={r.label}>
+                          <text x="0" y={y + 15} fontSize="11" fontWeight="600" fill="#334155">
+                            {r.label}
+                          </text>
+                          <rect x="155" y={y + 2} width={barW} height="18" rx="4" fill={r.color} />
+                          <text x={155 + barW + 8} y={y + 15} fontSize="11" fontWeight="700" fill="#0f172a">
+                            {r.note ? r.note : `$${r.val.toLocaleString()}`}
+                          </text>
+                        </g>
+                      );
+                    })}
+                  </svg>
+                );
+              })()}
             </div>
 
             {/* Line-item Ledger */}
@@ -505,6 +589,23 @@ Submitted without waiver of right to contest or elect ${st.trafficSchoolEligible
                 </div>
                 <p className="text-amber-800 mt-1">{st.writtenDeclarationRule}</p>
               </div>
+            </div>
+            {/* Contextual CTA to Dispute Kit */}
+            <div className="p-4 rounded-xl bg-gradient-to-r from-[#0f2747] to-[#1e3a5f] text-white flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div>
+                <div className="text-xs font-bold uppercase tracking-wider text-[#c8a24a]">
+                  Save up to ${Math.max(0, calc.totalExposure - calc.writtenDeclEv).toLocaleString()} in {st.abbr}
+                </div>
+                <div className="text-sm font-semibold mt-0.5">
+                  Download the {st.name} Written Declaration &amp; Calibration Discovery Kit
+                </div>
+              </div>
+              <a
+                href="https://checkout.dodopayments.com/buy/pdt_0NszjQCAXdRulcX0klalc?src=ticketfig_speeding_cost_calc&redirect_url=https%3A%2F%2Fticketfig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess"
+                className="shrink-0 inline-flex items-center justify-center px-4 py-2.5 rounded-lg bg-[#c8a24a] text-[#0f2747] font-bold text-xs hover:bg-[#d8b45c] transition"
+              >
+                Get Dispute Kit →
+              </a>
             </div>
           </div>
 

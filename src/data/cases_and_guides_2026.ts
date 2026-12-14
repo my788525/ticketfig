@@ -425,6 +425,82 @@ export const GUIDES_2026: GuideArticle[] = [
     ],
     relatedCalculator: { href: '/calculators/speeding-ticket-insurance-cost/', label: 'Model Your 36-Month Insurance Surcharge' },
   },
+  {
+    slug: 'discovery-requests-speeding-tickets-radar-lidar-calibration',
+    title: 'Discovery Requests for Speeding Tickets: Radar/LIDAR Calibration Logs & Officer Engineering Survey Checklists',
+    description: 'How to file a formal discovery request for radar tuning-fork logs, LIDAR alignment tests, officer training certificates, and Engineering & Traffic Surveys (ETS) under state rules.',
+    category: 'Discovery & Evidence',
+    readTime: '11 min read',
+    updatedAt: '2026-12-14',
+    directAnswerTitle: 'Direct Answer: Core Discovery Items to Request (2026–2027)',
+    directAnswerRows: [
+      {
+        metric: 'Radar / LIDAR Calibration Logs',
+        value: 'Pre- & post-shift tuning fork / alignment test logs',
+        statutoryNote: 'Required by NHTSA Model Minimum Performance Specifications & state evidence rules',
+      },
+      {
+        metric: 'Officer Training & Certification',
+        value: 'POST / state academy speed-measurement certificate',
+        statutoryNote: 'Must be active on the citation date; expired certs undermine foundation',
+      },
+      {
+        metric: 'Engineering & Traffic Survey (ETS)',
+        value: 'Current speed-zone survey (typically within 5–7 years)',
+        statutoryNote: 'Required in states like CA (CVC § 40802) to enforce non-residential prima facie limits',
+      },
+      {
+        metric: 'Dashcam / Bodycam & Citation Notes',
+        value: 'Officer handwritten notes + video/audio of the stop',
+        statutoryNote: 'Discoverable under Brady / state criminal & infraction discovery rules (e.g., CA PC § 1054)',
+      },
+    ],
+    sections: [
+      {
+        heading: '1. Why Formal Discovery Changes Speeding Ticket Leverage',
+        paragraphs: [
+          'Most drivers walk into traffic court or submit a Trial by Written Declaration arguing that they "were keeping up with traffic." Courts routinely reject subjective speed estimates. A formal, timely Discovery Request shifts the burden back onto the prosecution and citing agency to produce objective foundational evidence.',
+          'Before you decide whether to pay, take traffic school, or contest, run your citation numbers in our 3-Year True Cost Estimator (/calculators/speeding-ticket-cost/) and compare your state in the 2026 50-State Insurance Hike Index (/research/2026-50-state-speeding-ticket-insurance-hike-index/). When 3-year insurance surcharges average $1,806 against a $238 base fine, investing 30 minutes in a structured discovery request is often the highest-ROI defense step.',
+        ],
+      },
+      {
+        heading: '2. Radar & LIDAR Calibration Log Checklist',
+        paragraphs: [
+          'Under NHTSA speed-measuring device standards (https://www.nhtsa.gov/risky-driving/speeding) and state administrative codes, radar and LIDAR units must undergo periodic bench calibration as well as daily pre-shift and post-shift accuracy checks.',
+          'In your discovery request, specifically demand: (a) the serial number, make, and model of the radar or LIDAR unit; (b) the annual or semi-annual bench calibration certificate from an accredited lab; (c) the officer’s daily log showing pre-shift and post-shift tuning-fork or fixed-distance LIDAR alignment tests on the exact date of your citation; and (d) any repair or maintenance records for that unit within the preceding 12 months.',
+        ],
+      },
+      {
+        heading: '3. Engineering & Traffic Survey (ETS) & Speed-Trap Rules',
+        paragraphs: [
+          'In several jurisdictions—most notably California under CVC § 40802 (https://leginfo.legislature.ca.gov/)—a speed-trap defense applies if the posted speed limit is not justified by a current Engineering and Traffic Survey (ETS) conducted within the statutory window (typically 5 to 7 years, or up to 14 years if certified by a registered traffic engineer).',
+          'If your ticket was issued using radar or LIDAR on a non-local arterial road, request a certified copy of the current Engineering and Traffic Survey covering that exact roadway segment and milepost. If the survey is expired or missing, the radar/LIDAR evidence may be inadmissible.',
+        ],
+      },
+      {
+        heading: '4. Worked Example: Serving Discovery 20+ Days Before Trial',
+        paragraphs: [
+          'Suppose you are cited for 78 mph in a 65 mph zone. Step 1: Plead Not Guilty and request a trial date (or Trial by Written Declaration). Step 2: At least 20 to 30 days before your deadline, serve a written Discovery Request via certified mail (or court-approved e-filing) on both the citing law enforcement agency’s records/discovery unit and the prosecutor or city attorney.',
+          'Step 3: If the agency fails to produce the calibration log or ETS at least 5–10 days before trial, file a written Motion to Compel or Motion to Dismiss for Failure to Produce Discovery at the hearing. Even when the agency does produce the packet, discrepancies—such as a missing post-shift check or an expired officer certification—provide concrete grounds for dismissal.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'When should I send a speeding ticket discovery request?',
+        answer: 'Send your written discovery request at least 20 to 30 days before your scheduled arraignment/trial date or Trial by Written Declaration deadline so the agency has a statutory window to respond.',
+      },
+      {
+        question: 'What if the police department ignores my discovery request?',
+        answer: 'Keep your certified mail receipt or proof of service. At trial, present the proof of service and move to exclude the radar/LIDAR speed reading or dismiss the citation for failure to provide timely discovery.',
+      },
+    ],
+    relatedCalculator: { href: '/calculators/speeding-ticket-cost/', label: 'Calculate Your 3-Year True Cost & Contest EV' },
+    secondaryLinks: [
+      { href: '/research/2026-50-state-speeding-ticket-insurance-hike-index/', label: '2026 50-State Insurance Hike Index' },
+      { href: '/toolkits/', label: 'Get the Complete Dispute & Discovery Kit' },
+    ],
+  },
 ];
 
 export const CASE_BY_SLUG: Record<string, CaseStudy> = Object.fromEntries(
