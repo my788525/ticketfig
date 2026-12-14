@@ -233,7 +233,7 @@ export default function HeroQuickEstimator() {
       <VipConversionModule
         stateName={est.stateName}
         mphOver={mphOver}
-        insuranceHike3Yr={est.insuranceHike3Yr}
+        insuranceHike3Yr={est.hike3Yr}
         totalTrueCost3Yr={est.payTotal}
       />
     </div>
