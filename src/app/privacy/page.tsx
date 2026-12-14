@@ -52,7 +52,7 @@ export default function PrivacyPage() {
             preference and, if you purchase a TicketFig Defense Toolkit, to store your license key
             locally so you can export unwatermarked briefs without re-entering your key. We also
             use privacy-preserving aggregate analytics — including our first-party telemetry script
-            (<code>mail.lianu.com/matrix-analytics.js</code>) and Cloudflare Web Analytics
+            (<code>/_m/s.js</code>) and Cloudflare Web Analytics
             (<code>static.cloudflareinsights.com</code>) — to measure page performance, tool usage,
             and checkout referrals without building personal behavioral profiles. Digital toolkit
             purchases are processed securely via Dodo Payments (<code>checkout.dodopayments.com</code>).
