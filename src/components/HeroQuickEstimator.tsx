@@ -2,6 +2,7 @@
 
 import { useState, useMemo } from "react";
 import Link from "next/link";
+import VipConversionModule from "@/components/VipConversionModule";
 
 const STATE_MULTIPLIERS: Record<string, { name: string; hikePct: number; schoolFee: number }> = {
   CA: { name: "California (CA)", hikePct: 0.28, schoolFee: 65 },
@@ -229,6 +230,12 @@ export default function HeroQuickEstimator() {
           {copied ? "✓ Copied Embed HTML" : "Copy Embed Code (Free with Attribution)"}
         </button>
       </div>
+      <VipConversionModule
+        stateName={est.stateName}
+        mphOver={mphOver}
+        insuranceHike3Yr={est.insuranceHike3Yr}
+        totalTrueCost3Yr={est.payTotal}
+      />
     </div>
   );
 }
