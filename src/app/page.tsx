@@ -97,7 +97,7 @@ export default function HomePage() {
       <JsonLd data={faqJsonLd(HOME_FAQS)} />
       {/* Executive Legal-Brief Hero */}
       <section className="bg-gradient-to-br from-[#0b1120] via-[#111827] to-[#18181b] text-white border-b border-zinc-800">
-        <div className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 py-12 sm:py-20 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+        <div className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 py-10 sm:py-16 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
           <div className="lg:col-span-7">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-zinc-900/90 border border-amber-500/40 text-amber-400 text-[11px] sm:text-xs font-bold uppercase tracking-wider max-w-full">
               51 U.S. Jurisdictions · 2026 Statutory Schedules

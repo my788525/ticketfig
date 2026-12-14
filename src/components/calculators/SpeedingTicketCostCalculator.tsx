@@ -2,7 +2,7 @@
 
 import { useState, useMemo, useEffect } from "react";
 import { TICKET_STATUTES_2026, TICKET_STATUTE_BY_ABBR } from "@/data/ticket_statutes_2026";
-import ToolPaywallDossier from "@/components/ToolPaywallDossier";
+import VipConversionModule from "@/components/VipConversionModule";
 import CopyBriefBox from "@/components/CopyBriefBox";
 
 const PRESETS = [
@@ -83,6 +83,7 @@ export default function SpeedingTicketCostCalculator() {
 
   const st = TICKET_STATUTE_BY_ABBR[stateAbbr] || TICKET_STATUTE_BY_ABBR["CA"];
   const isMajor = mphOver >= 15;
+  const isVaReckless = st.abbr === "VA" && mphOver >= 20;
   const defaultBaseFine = isMajor ? st.baseFineMajor[0] : st.baseFineMinor[0];
   const baseFine = baseFineOverride ?? defaultBaseFine;
 
@@ -108,7 +109,8 @@ export default function SpeedingTicketCostCalculator() {
     const totalExposure = courtTotal + insurance3Yr + stateSurcharge;
     const pointsAdded = isMajor ? st.majorPoints : st.minorPoints;
 
-    const schoolTotal = st.trafficSchoolEligible ? courtTotal + trafficSchoolFee + timeCostUsd : null;
+    const schoolTotal =
+      st.trafficSchoolEligible && !isVaReckless ? courtTotal + trafficSchoolFee + timeCostUsd : null;
     const pWin = dismissalProb / 100;
     const writtenDeclEv = Math.round((1 - pWin) * (schoolTotal ?? totalExposure));
     const projectedSavings = Math.max(
@@ -134,6 +136,7 @@ export default function SpeedingTicketCostCalculator() {
     baseFine,
     st,
     isMajor,
+    isVaReckless,
     mode,
     priorTickets,
     policyProfile,
@@ -443,6 +446,29 @@ Submitted without waiver of right to contest or elect ${st.trafficSchoolEligible
               </div>
             </div>
 
+            {isVaReckless && (
+              <div
+                role="alert"
+                className="mb-5 rounded-xl border-2 border-red-600 bg-red-600 text-white p-4 shadow-lg"
+              >
+                <div className="flex items-start gap-3">
+                  <span className="shrink-0 inline-flex items-center justify-center rounded-md bg-white text-red-700 font-black text-xs px-2 py-0.5 uppercase tracking-wider">
+                    Criminal Threshold
+                  </span>
+                  <div className="space-y-1">
+                    <div className="text-sm font-extrabold">
+                      Virginia Class 1 Misdemeanor Reckless Driving (Va. Code § 46.2-862)
+                    </div>
+                    <p className="text-xs text-red-50 leading-relaxed">
+                      Driving <strong>20+ mph over the speed limit</strong> (or over 85 mph) in Virginia is a{" "}
+                      <strong>Class 1 Misdemeanor</strong>, not a routine prepayable traffic infraction. Traffic School /
+                      Written Declaration is <strong>Not Automatically Eligible — Misdemeanor Court Appearance Required</strong>.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            )}
+
             {/* 3-Column Pathway Comparison */}
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-5">
               <div className="p-4 rounded-xl bg-[#0f2747] text-white border border-[#0f2747]">
@@ -456,28 +482,42 @@ Submitted without waiver of right to contest or elect ${st.trafficSchoolEligible
                   {st.hasPoints ? `+${calc.pointsAdded} ${calc.pointsAdded === 1 ? "pt" : "pts"}` : "0 pts*"} · +${calc.insurance3Yr.toLocaleString()} ins.
                 </div>
               </div>
-              <div className="p-4 rounded-xl bg-emerald-50 border border-emerald-200">
-                <div className="text-[11px] uppercase tracking-wider text-emerald-800 font-bold">
+              <div className={`p-4 rounded-xl border ${isVaReckless ? "bg-red-50 border-red-300" : "bg-emerald-50 border-emerald-200"}`}>
+                <div className={`text-[11px] uppercase tracking-wider font-bold ${isVaReckless ? "text-red-800" : "text-emerald-800"}`}>
                   2. Traffic School / Masking
                 </div>
-                <div className="text-2xl font-extrabold tabular-nums text-emerald-900 mt-1">
-                  {calc.schoolTotal !== null ? `$${calc.schoolTotal.toLocaleString()}` : "Not Statutory"}
+                <div className={`text-2xl font-extrabold tabular-nums mt-1 ${isVaReckless ? "text-red-900 text-base leading-snug" : "text-emerald-900"}`}>
+                  {isVaReckless
+                    ? "Not Automatically Eligible"
+                    : calc.schoolTotal !== null
+                    ? `$${calc.schoolTotal.toLocaleString()}`
+                    : "Not Statutory"}
                 </div>
-                <div className="text-[11px] text-emerald-700 mt-1">
-                  {calc.schoolTotal !== null
+                <div className={`text-[11px] mt-1 ${isVaReckless ? "text-red-700 font-semibold" : "text-emerald-700"}`}>
+                  {isVaReckless
+                    ? "Misdemeanor Court Appearance Required"
+                    : calc.schoolTotal !== null
                     ? `Saves $${Math.max(0, calc.totalExposure - calc.schoolTotal).toLocaleString()} vs. paying`
                     : "Check court deferral / PJC"}
                 </div>
               </div>
-              <div className="p-4 rounded-xl bg-amber-50 border border-amber-200">
-                <div className="text-[11px] uppercase tracking-wider text-amber-900 font-bold">
+              <div className={`p-4 rounded-xl border ${isVaReckless ? "bg-red-50 border-red-300" : "bg-amber-50 border-amber-200"}`}>
+                <div className={`text-[11px] uppercase tracking-wider font-bold ${isVaReckless ? "text-red-800" : "text-amber-900"}`}>
                   3. Contest / Written Decl.
                 </div>
-                <div className="text-2xl font-extrabold tabular-nums text-amber-950 mt-1">
-                  ${calc.writtenDeclEv.toLocaleString()} <span className="text-xs font-semibold">EV</span>
+                <div className={`text-2xl font-extrabold tabular-nums mt-1 ${isVaReckless ? "text-red-900 text-base leading-snug" : "text-amber-950"}`}>
+                  {isVaReckless ? (
+                    "Court / Counsel Required"
+                  ) : (
+                    <>
+                      ${calc.writtenDeclEv.toLocaleString()} <span className="text-xs font-semibold">EV</span>
+                    </>
+                  )}
                 </div>
-                <div className="text-[11px] text-amber-800 mt-1">
-                  {dismissalProb}% dismissal · Saves ${Math.max(0, calc.totalExposure - calc.writtenDeclEv).toLocaleString()}
+                <div className={`text-[11px] mt-1 ${isVaReckless ? "text-red-700 font-semibold" : "text-amber-800"}`}>
+                  {isVaReckless
+                    ? "Not Automatically Eligible — Misdemeanor Court Appearance Required"
+                    : `${dismissalProb}% dismissal · Saves $${Math.max(0, calc.totalExposure - calc.writtenDeclEv).toLocaleString()}`}
                 </div>
               </div>
             </div>
@@ -504,7 +544,7 @@ Submitted without waiver of right to contest or elect ${st.trafficSchoolEligible
                     label: "Traffic School",
                     val: calc.schoolTotal ?? calc.totalExposure,
                     color: calc.schoolTotal !== null ? "#059669" : "#94a3b8",
-                    note: calc.schoolTotal === null ? "N/A" : undefined,
+                    note: isVaReckless ? "Misdemeanor / Court Req." : calc.schoolTotal === null ? "N/A" : undefined,
                   },
                   { label: "Contest / Written Decl. EV", val: calc.writtenDeclEv, color: "#d97706" },
                 ];
@@ -617,23 +657,18 @@ Submitted without waiver of right to contest or elect ${st.trafficSchoolEligible
         </div>
       </div>
 
-      <ToolPaywallDossier
-        badge="2026 Written Defense & Discovery Kit"
-        title="Export Complete 3-Year Defense & Discovery Packet"
-        desc="Includes editable .docx Trial by Written Declaration templates (TR-205 / ORS § 153.080), Radar/LiDAR Calibration Discovery Requests, and the .xlsx 3-Year ROI Ledger."
-        dynamicAmount={`$${calc.totalExposure.toLocaleString()}`}
-        storageKey="speeding_insurance_cost"
-        sampleLines={[
-          { label: "Jurisdiction", value: `${st.name} (${st.abbr})` },
-          { label: "Insurance Surcharge", value: `+$${calc.insurance3Yr.toLocaleString()} (${calc.years} yrs)` },
-          { label: "Written Defense", value: st.writtenDeclarationAvailable ? st.writtenDeclarationStatute : "Counsel Plea" },
-        ]}
-        features={[
-          "Editable .docx Written Declaration Templates",
-          "Radar & LiDAR Calibration Discovery Request",
-          ".xlsx 3-Year Insurance & ROI Ledger",
-          "Trial de Novo & Traffic School Fallback Guide",
-        ]}
+      <VipConversionModule
+        stateName={st.name}
+        mphOver={mphOver}
+        insuranceHike3Yr={calc.insurance3Yr}
+        totalTrueCost3Yr={calc.totalExposure}
+        defensePath={
+          isVaReckless
+            ? "VA Class 1 Misdemeanor — Counsel / Court Appearance"
+            : st.writtenDeclarationAvailable
+            ? "Trial by Written Declaration / Informal Discovery"
+            : "Court Appearance / Informal Discovery"
+        }
       />
     </div>
   );
