@@ -6,6 +6,7 @@ import ToolPaywallDossier from "@/components/ToolPaywallDossier";
 import HiddenTrapsCallout from "@/components/HiddenTrapsCallout";
 import TableExitStrip from "@/components/TableExitStrip";
 import HeroQuickEstimator from "@/components/HeroQuickEstimator";
+import TicketDecisionTreeSvg from "@/components/TicketDecisionTreeSvg";
 import { JsonLd, faqJsonLd } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
@@ -181,6 +182,11 @@ export default function HomePage() {
             check whether traffic school, Trial by Written Declaration, or radar discovery can mask the conviction.
           </p>
         </div>
+      </section>
+
+      {/* Decision Tree SVG */}
+      <section className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+        <TicketDecisionTreeSvg />
       </section>
 
       {/* 4 Executive Calculators */}
