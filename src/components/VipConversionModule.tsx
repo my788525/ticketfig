@@ -6,10 +6,10 @@ import { useEffect, useRef, useState } from 'react';
 // Tier 1 ($9): Written Contest / TBWD Template
 // TODO: Replace with $9 single-template Dodo link when created
 export const DODO_TIER1_URL =
-  'https://checkout.dodopayments.com/buy/pdt_0NszjQCAXdRulcX0klalc?src=ticketfig_tier1_tbwd&redirect_url=https%3A%2F%2Fticketfig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess';
+  'https://mail.lianu.com/api/creem/checkout?pid=prod_7T5pRdrGrJugfSOB1sXZfb?src=ticketfig_tier1_tbwd&redirect_url=https%3A%2F%2Fticketfig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess';
 // Tier 2 ($19): Complete Ticket Defense & Discovery Kit (MOST POPULAR)
 export const DODO_TIER2_URL =
-  'https://checkout.dodopayments.com/buy/pdt_0NszjQCAXdRulcX0klalc?src=ticketfig_tier2_defense&redirect_url=https%3A%2F%2Fticketfig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess';
+  'https://mail.lianu.com/api/creem/checkout?pid=prod_7T5pRdrGrJugfSOB1sXZfb?src=ticketfig_tier2_defense&redirect_url=https%3A%2F%2Fticketfig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess';
 
 interface VipConversionModuleProps {
   stateName: string;

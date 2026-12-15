@@ -242,12 +242,12 @@ export default function LicensePointsCalculatorPage() {
             </p>
           </div>
           <a
-            href="https://checkout.dodopayments.com/buy/pdt_0NsmklI8rw00LaBQM8xhq?src=ticketfig_calculators_license-points-calculator&redirect_url=https%3A%2F%2Fticketfig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess"
+            href="https://mail.lianu.com/api/creem/checkout?pid=prod_7T5pRdrGrJugfSOB1sXZfb?src=ticketfig_calculators_license-points-calculator&redirect_url=https%3A%2F%2Fticketfig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess"
             target="_blank"
             rel="noopener noreferrer"
             data-matrix-offer="1"
             data-offer-slot="inline"
-            data-offer-id="pdt_0NsmklI8rw00LaBQM8xhq"
+            data-offer-id="prod_7T5pRdrGrJugfSOB1sXZfb"
             className="px-4 py-2.5 rounded-xl bg-[#c8a24a] hover:bg-amber-400 text-slate-950 text-xs font-extrabold transition"
           >
             Unlock Pro Point-Defense Kit ($24.99) &rarr;

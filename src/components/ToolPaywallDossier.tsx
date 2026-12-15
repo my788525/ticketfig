@@ -21,7 +21,7 @@ export default function ToolPaywallDossier({
   title,
   desc,
   price = "$24.99",
-  pid = "pdt_0NsmklI8rw00LaBQM8xhq",
+  pid = "prod_7T5pRdrGrJugfSOB1sXZfb",
   site = "ticketfig.com",
   features,
   dynamicAmount,

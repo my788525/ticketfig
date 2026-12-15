@@ -147,7 +147,7 @@ export default function TicketDefenseWizardPage() {
         title="Unlock the Complete Written Defense & Calibration Discovery Kit"
         desc="Download editable .docx Trial by Written Declaration templates (CVC § 40902 / ORS § 153.080), Radar & LiDAR calibration discovery motions, and our .xlsx 3-Year Insurance ROI Ledger."
         price="$24.99"
-        pid="pdt_0NsmklI8rw00LaBQM8xhq"
+        pid="prod_7T5pRdrGrJugfSOB1sXZfb"
         docType="Written Defense & Calibration Discovery Kit"
         features={[
           "Editable .docx Trial by Written Declaration Templates",

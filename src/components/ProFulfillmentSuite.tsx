@@ -179,7 +179,7 @@ export default function ProFulfillmentSuite({
     window.print();
   };
 
-  const checkoutPassUrl = `https://checkout.dodopayments.com/buy/pdt_0NryTUNyfdta6f959Z51a?src=${encodeURIComponent(siteDomain.split(".")[0] + "_pro_suite")}&redirect_url=${encodeURIComponent(`https://${siteDomain}/toolkits/?status=success`)}`;
+  const checkoutPassUrl = `https://mail.lianu.com/api/creem/checkout?pid=prod_7T5pRdrGrJugfSOB1sXZfb?src=${encodeURIComponent(siteDomain.split(".")[0] + "_pro_suite")}&redirect_url=${encodeURIComponent(`https://${siteDomain}/toolkits/?status=success`)}`;
 
   return (
     <section

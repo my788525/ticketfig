@@ -67,7 +67,7 @@ interface DodoTier {
 const DODO_TIERS: DodoTier[] = [
   {
     id: "mitigation",
-    pid: "pdt_0NsmwvJQ7pEkoshCRJ4IE",
+    pid: "prod_2Z6XY3syvroS42IiJwVqMu",
     price: "$19.99",
     badge: "Traffic School & PJC Mitigation",
     title: "Traffic School, PJC & Insurance Surcharge Mitigation Pack",
@@ -82,7 +82,7 @@ const DODO_TIERS: DodoTier[] = [
   },
   {
     id: "written",
-    pid: "pdt_0NsmklI8rw00LaBQM8xhq",
+    pid: "prod_7T5pRdrGrJugfSOB1sXZfb",
     price: "$24.99",
     badge: "Written Defense & Discovery",
     title: "50-State Traffic Ticket Written Defense & 3-Year Insurance Shield VIP Suite",
@@ -97,7 +97,7 @@ const DODO_TIERS: DodoTier[] = [
   },
   {
     id: "plea",
-    pid: "pdt_0NsmwwK4lKGumexh2H00t",
+    pid: "prod_6lmm2qH4hrvBmXfZZ6uFSq",
     price: "$39.99",
     badge: "High-Risk 25+ mph / Near-Suspension",
     title: "Prosecutor Plea Reduction & Calibration Subpoena Kit",

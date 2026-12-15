@@ -5,7 +5,7 @@ import ToolkitsHeroClient from "./ToolkitsHeroClient";
 import ProFulfillmentSuite from "@/components/ProFulfillmentSuite";
 
 const CHECKOUT_URL =
-  "https://checkout.dodopayments.com/buy/pdt_0NszjQCAXdRulcX0klalc?src=ticketfig_toolkits&redirect_url=https%3A%2F%2Fticketfig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess";
+  "https://mail.lianu.com/api/creem/checkout?pid=prod_7T5pRdrGrJugfSOB1sXZfb?src=ticketfig_toolkits&redirect_url=https%3A%2F%2Fticketfig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess";
 const PAGE_URL = "https://ticketfig.com/toolkits/";
 
 export const metadata: Metadata = {

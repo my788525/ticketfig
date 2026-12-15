@@ -193,7 +193,7 @@ export default function PitfallsPlaybookPage() {
           title="Avoid Every Black Hole: Download the Complete 51-State Defense & Discovery Kit"
           desc="Get editable .docx Trial by Written Declaration (TR-205 / ORS § 153.080) briefs, formal Radar/LiDAR & ETS Discovery Requests, and our 51-state .xlsx 3-Year ROI Ledger before you miss a statutory deadline."
           price="$24.99"
-          pid="pdt_0NsmklI8rw00LaBQM8xhq"
+          pid="prod_7T5pRdrGrJugfSOB1sXZfb"
           features={[
             "Editable .docx Written Declaration & Trial de Novo Templates",
             "Radar/LiDAR Tuning-Fork & ETS Speed-Trap Discovery Requests",
