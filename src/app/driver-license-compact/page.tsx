@@ -5,9 +5,9 @@ import DriverLicenseCompactLookup from "@/components/DriverLicenseCompactLookup"
 import TableExitStrip from "@/components/TableExitStrip";
 
 export const metadata: Metadata = {
-  title: "Driver License Compact (DLC) & Out-of-State Ticket Reciprocity (2026)",
+  title: "Driver License Compact (DLC) States 2026: Out-of-State Ticket & Point Transfer Lookup",
   description:
-    "Interactive 51-jurisdiction Driver License Compact (DLC) and Non-Resident Violator Compact (NRVC) lookup. Check State A to State B point transfer risk, written declaration eligibility, and auto insurance hike %.",
+    "Check all 51 jurisdictions in seconds: which 5 states aren't in the Driver License Compact (GA, MA, MI, TN, WI), NRVC suspension rules, and insurance hike %.",
   alternates: {
     canonical: "/driver-license-compact/",
   },
