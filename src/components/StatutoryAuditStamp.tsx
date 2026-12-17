@@ -1,4 +1,8 @@
-export default function StatutoryAuditStamp() {
+export default function StatutoryAuditStamp({
+  auditedDate = 'Dec 17, 2026',
+}: {
+  auditedDate?: string;
+} = {}) {
   return (
     <div
       className="inline-flex flex-wrap items-center gap-x-2.5 gap-y-1 rounded-xl border border-emerald-200 bg-emerald-50/80 px-3.5 py-2 text-xs text-slate-700 no-print"
@@ -10,7 +14,7 @@ export default function StatutoryAuditStamp() {
       </span>
       <span className="text-slate-400" aria-hidden="true">·</span>
       <span>
-        Verified against State Vehicle Codes (e.g. CA CVC §40902, NY VTL, NC SDIP) &amp; NHTSA Calibration Standards · Audited Nov 2026
+        Verified against State Vehicle Codes (CA CVC §40902, NY VTL, NC SDIP) &amp; NHTSA Standards · Audited {auditedDate}
       </span>
       <span className="text-slate-400" aria-hidden="true">·</span>
       <span className="inline-flex flex-wrap items-center gap-2 font-semibold">

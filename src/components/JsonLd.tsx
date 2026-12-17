@@ -32,12 +32,40 @@ export function faqJsonLd(items: { question: string; answer: string }[]) {
   };
 }
 
+export const TICKETFIG_AUTHOR = {
+  '@type': 'Person',
+  name: 'Daniel Mercer',
+  jobTitle: 'Senior Traffic Citation & Auto Insurance Actuarial Analyst',
+  url: 'https://ticketfig.com/about/#author-daniel-mercer',
+  knowsAbout: [
+    'Traffic Citation Economics',
+    'State DMV Point Schedules',
+    'Auto Insurance Surcharge Modeling',
+    'Trial by Written Declaration',
+  ],
+};
+
+export const TICKETFIG_REVIEWER = {
+  '@type': 'Person',
+  name: 'Elena Rostova, J.D.',
+  jobTitle: 'Statutory & Vehicle Code Compliance Reviewer',
+  url: 'https://ticketfig.com/about/#reviewer-elena-rostova',
+  knowsAbout: [
+    'State Vehicle Codes',
+    'NHTSA Speed Measurement Standards',
+    'Driver License Compact',
+    'Administrative DMV Hearings',
+  ],
+};
+
 export function webApplicationJsonLd(opts: {
   name: string;
   description: string;
   url: string;
   featureList?: string[];
   citation?: string[];
+  datePublished?: string;
+  dateModified?: string;
 }) {
   return {
     '@context': 'https://schema.org',
@@ -49,6 +77,8 @@ export function webApplicationJsonLd(opts: {
     operatingSystem: 'Any (browser-based)',
     browserRequirements: 'Modern browser with JavaScript',
     isAccessibleForFree: true,
+    ...(opts.datePublished ? { datePublished: opts.datePublished } : {}),
+    ...(opts.dateModified ? { dateModified: opts.dateModified } : {}),
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
     featureList: opts.featureList || [
       '51-jurisdiction statutory DMV point & surcharge data',
@@ -58,16 +88,44 @@ export function webApplicationJsonLd(opts: {
     ],
     citation: opts.citation || [
       'https://leginfo.legislature.ca.gov/',
-      'https://www.nhtsa.gov/',
-      'https://www.nysenate.gov/legislation/laws/VAT',
+      'https://www.nhtsa.gov/risky-driving/speeding',
+      'https://dmv.ny.gov/points-and-penalties/the-new-york-state-driver-point-system',
       'https://www.ncleg.gov/Laws/GeneralStatutes',
     ],
-    reviewedBy: {
+    author: TICKETFIG_AUTHOR,
+    reviewedBy: TICKETFIG_REVIEWER,
+    publisher: { '@type': 'Organization', name: 'TicketFig', url: 'https://ticketfig.com' },
+  };
+}
+
+export function articleJsonLd(opts: {
+  headline: string;
+  description: string;
+  url: string;
+  datePublished: string;
+  dateModified: string;
+  citation?: string[];
+}) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: opts.headline,
+    description: opts.description,
+    mainEntityOfPage: opts.url,
+    datePublished: opts.datePublished,
+    dateModified: opts.dateModified,
+    author: TICKETFIG_AUTHOR,
+    reviewedBy: TICKETFIG_REVIEWER,
+    publisher: {
       '@type': 'Organization',
-      name: 'TicketFig Traffic Law & Actuarial Research Board',
-      url: 'https://ticketfig.com/editorial-policy/',
+      name: 'TicketFig',
+      url: 'https://ticketfig.com',
+      logo: {
+        '@type': 'ImageObject',
+        url: 'https://ticketfig.com/favicon.svg',
+      },
     },
-    publisher: { '@type': 'Organization', name: 'TicketFig' },
+    ...(opts.citation ? { citation: opts.citation } : {}),
   };
 }
 

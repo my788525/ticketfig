@@ -99,7 +99,7 @@ export default function ResearchIndexPage() {
 
           <div className="mt-6 flex flex-wrap gap-3">
             <Link
-              href="/calculators/speeding-ticket-cost/"
+              href="/calculators/speeding-ticket-insurance-cost/"
               className="inline-flex items-center px-5 py-2.5 rounded-lg bg-[#0f2747] text-white font-semibold text-sm hover:bg-slate-800 transition"
             >
               Open 3-Year True Cost Estimator &rarr;

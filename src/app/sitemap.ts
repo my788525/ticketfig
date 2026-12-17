@@ -31,7 +31,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const routes: MetadataRoute.Sitemap = staticRoutes.map((r) => ({
     url: BASE + r,
-    lastModified: '2026-10-23',
+    lastModified:
+      r === '/calculators/speeding-ticket-insurance-cost/' ||
+      r === '/calculators/license-points-calculator/'
+        ? '2026-12-17'
+        : '2026-10-23',
     changeFrequency: r === '' ? 'daily' : r === '/wizard/' || r.startsWith('/calculators/') ? 'weekly' : 'monthly',
     priority: r === '' ? 1.0 : r === '/wizard/' || r.startsWith('/calculators/') ? 0.95 : 0.8,
   }));

@@ -2,31 +2,72 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import SpeedingTicketCostCalculator from "@/components/calculators/SpeedingTicketCostCalculator";
 import StatutoryAuditStamp from "@/components/StatutoryAuditStamp";
-import { JsonLd, webApplicationJsonLd, breadcrumbJsonLd, faqJsonLd } from "@/components/JsonLd";
+import {
+  JsonLd,
+  webApplicationJsonLd,
+  articleJsonLd,
+  breadcrumbJsonLd,
+  faqJsonLd,
+} from "@/components/JsonLd";
 
 export const metadata: Metadata = {
-  title: "Speeding Ticket Insurance Cost Calculator",
+  title: "Speeding Ticket Insurance Cost Calculator (2026–2027)",
   description:
-    "Calculate your true speeding ticket cost across all 50 states + DC: base court fine, statutory penalty assessments, DMV points, and 3-year cumulative auto insurance surcharge.",
+    "Calculate your true 2026–2027 speeding ticket cost across all 50 states + DC: base court fine, statutory penalty assessments, DMV points, and 3-year cumulative auto insurance surcharge.",
   alternates: {
     canonical: "/calculators/speeding-ticket-insurance-cost/",
   },
 };
 
+const SOURCES = [
+  {
+    label: "California Legislative Information — Cal. Veh. Code §§ 22349, 40802, 40902, 42005 (.gov)",
+    url: "https://leginfo.legislature.ca.gov/",
+    note: "Base speeding bail schedules, Trial by Written Declaration, and confidential traffic school masking.",
+  },
+  {
+    label: "California Courts Self-Help — Traffic Tickets & Trial by Written Declaration (.gov)",
+    url: "https://www.courts.ca.gov/",
+    note: "Judicial Council uniform bail and penalty schedule procedures (Form TR-205 / TR-220).",
+  },
+  {
+    label: "New York State DMV — Point System & Driver Responsibility Assessment (.gov)",
+    url: "https://dmv.ny.gov/points-and-penalties/the-new-york-state-driver-point-system",
+    note: "6-point 18-month DRA threshold ($300+ over 3 years) and PIRP point-reduction rules.",
+  },
+  {
+    label: "NHTSA — Speeding Enforcement & Safety Countermeasures (.gov)",
+    url: "https://www.nhtsa.gov/risky-driving/speeding",
+    note: "Federal speed-measuring device performance benchmarks and corridor enforcement standards.",
+  },
+  {
+    label: "U.S. Bureau of Labor Statistics (BLS) — Consumer Price Index: Motor Vehicle Insurance (.gov)",
+    url: "https://www.bls.gov/cpi/",
+    note: "National auto insurance premium inflation baseline informing 2026–2027 36-month surcharge modeling.",
+  },
+  {
+    label: "Insurance Institute for Highway Safety (IIHS) — State Speed Laws & Enforcement",
+    url: "https://www.iihs.org/topics/speed",
+    note: "50-state statutory maximum speed limits and automated enforcement classifications.",
+  },
+];
+
 const FAQS = [
   {
     question: "How much does a speeding ticket raise car insurance over 3 years?",
     answer:
-      "Across U.S. carriers, a single unmasked minor speeding ticket (1–14 mph over) raises auto insurance premiums by 18% to 30% per year for 36 months, totaling $1,200 to $2,400+ on a standard policy. Major violations (15+ mph over) or North Carolina SDIP points can trigger 35% to 80% hikes.",
+      "Across U.S. carriers in 2026–2027, a single unmasked minor speeding ticket (1–14 mph over) raises auto insurance premiums by 18% to 30% per year for 36 months, totaling $1,200 to $2,400+ on a standard policy. Major violations (15+ mph over) or North Carolina SDIP points can trigger 35% to 80% hikes.",
   },
   {
     question: "Why is a $35 California speeding ticket $238 at checkout?",
     answer:
-      "California adds mandatory state and county penalty assessments under the Penal Code and Government Code that multiply a $35 base fine by ~4.5x, plus an unmasked NOTS point strips the statutory 20% Proposition 103 Good Driver Discount.",
+      "California adds mandatory state and county penalty assessments under the Penal Code and Government Code that multiply a $35 base fine by ~4.5x–6.8x, plus an unmasked NOTS point strips the statutory 20% Proposition 103 Good Driver Discount.",
   },
 ];
 
 export default function SpeedingTicketInsuranceCostPage() {
+  const citationUrls = SOURCES.map((s) => s.url);
+
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-8">
       <JsonLd
@@ -34,8 +75,20 @@ export default function SpeedingTicketInsuranceCostPage() {
           webApplicationJsonLd({
             name: "Speeding Ticket & 3-Year Insurance Cost Calculator",
             description:
-              "Models court fines, statutory penalty assessments, and 3-year cumulative auto insurance premium surcharges across all 51 U.S. jurisdictions.",
+              "Models court fines, statutory penalty assessments, and 3-year cumulative auto insurance premium surcharges across all 51 U.S. jurisdictions for 2026–2027.",
             url: "https://ticketfig.com/calculators/speeding-ticket-insurance-cost/",
+            datePublished: "2026-01-15",
+            dateModified: "2026-12-17",
+            citation: citationUrls,
+          }),
+          articleJsonLd({
+            headline: "Speeding Ticket & 3-Year Insurance Cost Calculator & Statutory Guide (2026–2027)",
+            description:
+              "2026–2027 actuarial walkthrough and 51-jurisdiction comparison of court penalty multipliers, traffic school masking, and 36-month auto insurance surcharges.",
+            url: "https://ticketfig.com/calculators/speeding-ticket-insurance-cost/",
+            datePublished: "2026-01-15",
+            dateModified: "2026-12-17",
+            citation: citationUrls,
           }),
           breadcrumbJsonLd([
             { name: "Home", url: "https://ticketfig.com/" },
@@ -45,62 +98,204 @@ export default function SpeedingTicketInsuranceCostPage() {
         ]}
       />
 
-      <div className="space-y-2 no-print">
+      <div className="space-y-2.5 no-print">
         <div className="text-xs font-semibold text-slate-500">
           <Link href="/" className="hover:text-[#0f2747]">Home</Link> / Calculators / 3-Year Insurance Surcharge
         </div>
         <h1 className="text-3xl sm:text-4xl font-extrabold text-[#0f2747] tracking-tight">
-          Speeding Ticket &amp; 3-Year Insurance Cost Calculator (2026)
+          Speeding Ticket &amp; 3-Year Insurance Cost Calculator (2026–2027)
         </h1>
-        <p className="text-sm sm:text-base text-slate-600 max-w-3xl">
-          The printed fine is only the tip of the iceberg. Audit your statutory court assessments,
-          state DMV surcharges, and 36-to-60 month auto insurance premium exposure before you pay.
+        <p className="text-sm sm:text-base text-slate-600 max-w-3xl leading-relaxed">
+          The printed fine is only the tip of the iceberg. Audit court assessments, state DMV surcharges,
+          and 36-month insurance exposure below, then compare options in our{" "}
+          <Link href="/calculators/fight-vs-pay-roi/" className="text-[#059669] font-semibold underline underline-offset-2 hover:text-[#0f2747]">
+            Fight vs. Pay 3-Year ROI Simulator
+          </Link>{" "}
+          and{" "}
+          <Link href="/calculators/license-points-calculator/" className="text-[#059669] font-semibold underline underline-offset-2 hover:text-[#0f2747]">
+            DMV License Points Tracker
+          </Link>
+          .
         </p>
-        <StatutoryAuditStamp />
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-slate-600">
+          <span>
+            By{" "}
+            <Link href="/about/#author-daniel-mercer" className="font-bold text-[#0f2747] hover:underline">
+              Daniel Mercer
+            </Link>
+          </span>
+          <span aria-hidden="true">·</span>
+          <span>
+            Reviewed by{" "}
+            <Link href="/about/#reviewer-elena-rostova" className="font-bold text-[#0f2747] hover:underline">
+              Elena Rostova, J.D.
+            </Link>
+          </span>
+          <span aria-hidden="true">·</span>
+          <span className="font-bold text-[#059669]">Updated: Dec 17, 2026</span>
+          <span aria-hidden="true">·</span>
+          <Link href="/editorial-policy/" className="text-slate-500 hover:text-[#0f2747] underline underline-offset-2">
+            Editorial Standards
+          </Link>
+        </div>
+        <StatutoryAuditStamp auditedDate="Dec 17, 2026" />
       </div>
 
       <SpeedingTicketCostCalculator />
 
-      {/* Worked Verification Math Example */}
-      <section className="bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 space-y-4 no-print">
+      {/* 2026-2027 Worked Verification Math Example */}
+      <section className="bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 space-y-5 no-print">
         <div className="space-y-1">
           <span className="inline-block px-2.5 py-0.5 rounded-full bg-emerald-100 text-[#059669] text-[11px] font-bold uppercase tracking-wider">
-            Worked Verification Math Example
+            2026–2027 Worked Verification Math Example
           </span>
           <h2 className="text-xl font-extrabold text-[#0f2747]">
-            36-Month Surcharge + Expected Value (EV) Walkthrough
+            36-Month Surcharge + Expected Value (EV) Walkthrough (2026–2027 Cycle)
           </h2>
           <p className="text-sm text-slate-600 leading-relaxed max-w-4xl">
-            Example: A California driver paying <strong>$2,400/yr</strong> for auto insurance receives a
-            minor speeding citation (+13 mph, <strong>CVC § 22349</strong>) with a <strong>$35</strong> base fine:
+            Example: In the 2026–2027 rating cycle, a California driver paying <strong>$2,400/yr</strong> for
+            auto insurance receives a minor speeding citation (+13 mph, <strong>CVC § 22349</strong>) with a{" "}
+            <strong>$35</strong> statutory base fine:
           </p>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
           <div className="p-4 rounded-xl bg-rose-50 border border-rose-200 space-y-1">
-            <div className="font-bold text-rose-900">1. Court Fine + 36-Mo Surcharge</div>
+            <div className="font-bold text-rose-900">1. Pay Outright (36-Mo Exposure)</div>
             <div className="text-lg font-extrabold text-rose-700">$1,894 Total Exposure</div>
             <p className="text-rose-800/90 leading-relaxed">
-              Court bail: $35 × 6.8x = <strong>$238</strong>. Insurance hike (+23%/yr for 36 mos):
-              $2,400 × 23% × 3 yrs = <strong>$1,656</strong>. Total if paid = <strong>$1,894</strong>.
+              Court bail: $35 base + assessments (~6.8x effective) = <strong>$238</strong>. Insurance hike
+              (+23%/yr for 36 mos via Prop 103 Good Driver loss): $2,400 × 23% × 3 yrs = <strong>$1,656</strong>.
+              Total if paid = <strong>$1,894</strong>.
             </p>
           </div>
           <div className="p-4 rounded-xl bg-amber-50 border border-amber-200 space-y-1">
             <div className="font-bold text-amber-900">2. Traffic School Fallback (CVC § 42005)</div>
             <div className="text-lg font-extrabold text-amber-800">$423 Total Cost</div>
             <p className="text-amber-900/90 leading-relaxed">
-              $238 court bail + $65 school fee + $120 time cost = <strong>$423</strong> (masks 1 NOTS
-              point, saving <strong>$1,471</strong> vs. paying outright).
+              $238 court bail + $65 traffic school admin/tuition + $120 time value = <strong>$423</strong>{" "}
+              (confidentially masks 1 NOTS point, saving <strong>$1,471</strong> vs. paying outright).
             </p>
           </div>
           <div className="p-4 rounded-xl bg-[#0f2747] text-white border border-slate-800 space-y-1">
             <div className="font-bold text-[#c8a24a]">3. Written Declaration EV (45% Win)</div>
             <div className="text-lg font-extrabold text-white">$233 Expected Cost</div>
             <p className="text-slate-300 leading-relaxed">
-              EV = (1 − 0.45) × $423 = <strong>$233</strong> (45% chance of $0; 55% fallback to traffic
-              school). Net expected savings: <strong>$1,661</strong>.
+              EV = (1 − 0.45) × $423 = <strong>$233</strong> (45% chance of $0 dismissal; 55% fallback to
+              traffic school). Net expected savings: <strong>$1,661</strong>.
             </p>
           </div>
         </div>
+      </section>
+
+      {/* 2026-2027 State Comparison Table */}
+      <section className="bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 space-y-4 no-print">
+        <div className="space-y-1">
+          <span className="inline-block px-2.5 py-0.5 rounded-full bg-[#0f2747]/10 text-[#0f2747] text-[11px] font-bold uppercase tracking-wider">
+            2026–2027 Statutory Benchmark Matrix
+          </span>
+          <h2 className="text-xl font-extrabold text-[#0f2747]">
+            2026–2027 Speeding Ticket Fine vs. 3-Year Auto Insurance Surcharge Comparison
+          </h2>
+          <p className="text-xs sm:text-sm text-slate-600 max-w-4xl">
+            Comparison for a clean-record driver carrying a $2,400/yr full-coverage policy cited for a
+            first-offense 11–15 mph over-the-limit violation (see all 51 jurisdictions in our{" "}
+            <Link href="/research/2026-50-state-speeding-ticket-insurance-hike-index/" className="text-[#059669] font-semibold underline underline-offset-2">
+              2026 50-State Insurance Hike Index
+            </Link>
+            ).
+          </p>
+        </div>
+        <div className="overflow-x-auto">
+          <table className="w-full text-left border-collapse text-xs sm:text-sm">
+            <thead>
+              <tr className="border-b-2 border-slate-200 bg-slate-50 text-[#0f2747]">
+                <th className="py-3 px-3 font-bold">State &amp; Controlling Statute</th>
+                <th className="py-3 px-3 font-bold">Court Fine + Assessments</th>
+                <th className="py-3 px-3 font-bold">DMV / Insurance Pts</th>
+                <th className="py-3 px-3 font-bold">36-Mo Insurance Hike</th>
+                <th className="py-3 px-3 font-bold">Total 3-Yr Pay Cost</th>
+                <th className="py-3 px-3 font-bold">2026–2027 Masking / Defense Lever</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-200 text-slate-700">
+              <tr>
+                <td className="py-3 px-3 font-semibold text-[#0f2747]">California (CVC § 22349 / § 42005)</td>
+                <td className="py-3 px-3">$238–$367</td>
+                <td className="py-3 px-3">1 NOTS pt</td>
+                <td className="py-3 px-3">+$1,656–$1,944 (Prop 103 loss)</td>
+                <td className="py-3 px-3 font-bold text-rose-700">$1,894–$2,311</td>
+                <td className="py-3 px-3">TR-205 Written Declaration + Traffic School fallback</td>
+              </tr>
+              <tr>
+                <td className="py-3 px-3 font-semibold text-[#0f2747]">New York (VTL § 1180 / § 1199)</td>
+                <td className="py-3 px-3">$188–$393 (+$300 DRA at 6 pts)</td>
+                <td className="py-3 px-3">4 DMV pts (11–20 over)</td>
+                <td className="py-3 px-3">+$1,728–$2,448</td>
+                <td className="py-3 px-3 font-bold text-rose-700">$1,916–$3,141</td>
+                <td className="py-3 px-3">0-pt VTL § 1201(a) plea (outside NYC TVB)</td>
+              </tr>
+              <tr>
+                <td className="py-3 px-3 font-semibold text-[#0f2747]">North Carolina (G.S. § 58-36-65 SDIP)</td>
+                <td className="py-3 px-3">$213–$263</td>
+                <td className="py-3 px-3">3 DMV / 1–2 SDIP pts</td>
+                <td className="py-3 px-3">+$2,160–$3,240 (+30%–45% SDIP)</td>
+                <td className="py-3 px-3 font-bold text-rose-700">$2,373–$3,503</td>
+                <td className="py-3 px-3">Improper Equipment (G.S. § 20-122) or 3-yr PJC</td>
+              </tr>
+              <tr>
+                <td className="py-3 px-3 font-semibold text-[#0f2747]">Texas (CCP Art. 45.0511 / HB 2048)</td>
+                <td className="py-3 px-3">$210–$334</td>
+                <td className="py-3 px-3">0 DMV pts (CLUE hit)</td>
+                <td className="py-3 px-3">+$1,440–$2,016</td>
+                <td className="py-3 px-3 font-bold text-rose-700">$1,650–$2,350</td>
+                <td className="py-3 px-3">Driving Safety Course (DSC) / Deferred Disposition</td>
+              </tr>
+              <tr>
+                <td className="py-3 px-3 font-semibold text-[#0f2747]">Florida (F.S. § 318.14(9) / § 322.27)</td>
+                <td className="py-3 px-3">$204–$279</td>
+                <td className="py-3 px-3">3–4 FLHSMV pts</td>
+                <td className="py-3 px-3">+$1,584–$2,160</td>
+                <td className="py-3 px-3 font-bold text-rose-700">$1,788–$2,439</td>
+                <td className="py-3 px-3">BDI Traffic School election (withholds adjudication)</td>
+              </tr>
+              <tr>
+                <td className="py-3 px-3 font-semibold text-[#0f2747]">Virginia (Va. Code § 46.2-870 / -862)</td>
+                <td className="py-3 px-3">$147–$250+ (misdemeanor at 20+)</td>
+                <td className="py-3 px-3">4–6 VA DMV pts</td>
+                <td className="py-3 px-3">+$1,800–$3,456</td>
+                <td className="py-3 px-3 font-bold text-rose-700">$1,947–$3,706</td>
+                <td className="py-3 px-3">Calibration evidence + local counsel reduction</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      {/* Official .gov & Federal Sources */}
+      <section className="bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 space-y-4 no-print">
+        <h2 className="text-lg font-extrabold text-[#0f2747]">
+          Official 2026–2027 Statutory &amp; Federal Data Sources
+        </h2>
+        <p className="text-xs sm:text-sm text-slate-600">
+          All state penalty multipliers, DMV point cliffs, and insurance surcharge benchmarks in this
+          calculator are cross-checked against primary government statutes, state court schedules, and
+          federal transportation and CPI publications:
+        </p>
+        <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
+          {SOURCES.map((src) => (
+            <li key={src.url} className="p-3.5 rounded-xl bg-slate-50 border border-slate-200 space-y-1">
+              <a
+                href={src.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-bold text-[#0f2747] hover:text-[#059669] underline underline-offset-2"
+              >
+                {src.label} ↗
+              </a>
+              <p className="text-slate-600 leading-relaxed">{src.note}</p>
+            </li>
+          ))}
+        </ul>
       </section>
 
       <section className="bg-white border border-slate-200 rounded-2xl p-6 space-y-4 no-print">

@@ -460,7 +460,7 @@ export const GUIDES_2026: GuideArticle[] = [
         heading: '1. Why Formal Discovery Changes Speeding Ticket Leverage',
         paragraphs: [
           'Most drivers walk into traffic court or submit a Trial by Written Declaration arguing that they "were keeping up with traffic." Courts routinely reject subjective speed estimates. A formal, timely Discovery Request shifts the burden back onto the prosecution and citing agency to produce objective foundational evidence.',
-          'Before you decide whether to pay, take traffic school, or contest, run your citation numbers in our 3-Year True Cost Estimator (/calculators/speeding-ticket-cost/) and compare your state in the 2026 50-State Insurance Hike Index (/research/2026-50-state-speeding-ticket-insurance-hike-index/). When 3-year insurance surcharges average $1,806 against a $238 base fine, investing 30 minutes in a structured discovery request is often the highest-ROI defense step.',
+          'Before you decide whether to pay, take traffic school, or contest, run your citation numbers in our 3-Year True Cost Estimator (/calculators/speeding-ticket-insurance-cost/) and compare your state in the 2026 50-State Insurance Hike Index (/research/2026-50-state-speeding-ticket-insurance-hike-index/). When 3-year insurance surcharges average $1,806 against a $238 base fine, investing 30 minutes in a structured discovery request is often the highest-ROI defense step.',
         ],
       },
       {
@@ -495,7 +495,7 @@ export const GUIDES_2026: GuideArticle[] = [
         answer: 'Keep your certified mail receipt or proof of service. At trial, present the proof of service and move to exclude the radar/LIDAR speed reading or dismiss the citation for failure to provide timely discovery.',
       },
     ],
-    relatedCalculator: { href: '/calculators/speeding-ticket-cost/', label: 'Calculate Your 3-Year True Cost & Contest EV' },
+    relatedCalculator: { href: '/calculators/speeding-ticket-insurance-cost/', label: 'Calculate Your 3-Year True Cost & Contest EV' },
     secondaryLinks: [
       { href: '/research/2026-50-state-speeding-ticket-insurance-hike-index/', label: '2026 50-State Insurance Hike Index' },
       { href: '/toolkits/', label: 'Get the Complete Dispute & Discovery Kit' },

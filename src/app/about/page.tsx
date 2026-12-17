@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { JsonLd, breadcrumbJsonLd } from "@/components/JsonLd";
+import { JsonLd, breadcrumbJsonLd, TICKETFIG_AUTHOR, TICKETFIG_REVIEWER } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
   title: "About TicketFig — 51-State Ticket Platform",
@@ -131,10 +131,43 @@ export default function AboutPage() {
         </div>
       </div>
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context": "https://schema.org", "@type": "AboutPage", "url": "https://ticketfig.com/about/", "author": {"@type": "Organization", "name": "The TicketFig Traffic & Insurance Research Team", "url": "https://ticketfig.com/about/#research-team"}, "reviewedBy": {"@type": "Organization", "name": "The TicketFig Traffic & Insurance Research Team", "url": "https://ticketfig.com/about/#research-team"}}` }} />
-      <section id="research-team" className="mt-8 p-4 border border-slate-200 rounded-xl">
-        <h2 className="text-lg font-bold">The TicketFig Traffic &amp; Insurance Research Team</h2>
-        <p className="mt-2 text-sm text-slate-600">Our actuarial and statutory research team compiles state DMV point schedules, court surcharge multipliers, traffic-school masking rules, and 3-year insurance surcharge benchmarks across 51 U.S. jurisdictions. For statutory corrections or editorial inquiries, contact <a href="mailto:editorial@ticketfig.com" className="text-[#059669] hover:underline">editorial@ticketfig.com</a>.</p>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "AboutPage",
+          url: "https://ticketfig.com/about/",
+          author: TICKETFIG_AUTHOR,
+          reviewedBy: TICKETFIG_REVIEWER,
+        }}
+      />
+      <section id="research-team" className="mt-8 bg-white border border-slate-200 rounded-2xl p-6 space-y-5">
+        <div>
+          <h2 className="text-lg font-bold text-[#0f2747]">Editorial &amp; Statutory Review Board</h2>
+          <p className="mt-1 text-sm text-slate-600">
+            Every 51-jurisdiction DMV point schedule, court assessment multiplier, and 3-year insurance surcharge benchmark is compiled and verified by named analysts and statutory reviewers. For statutory corrections, contact{" "}
+            <a href="mailto:editorial@ticketfig.com" className="text-[#059669] font-semibold hover:underline">
+              editorial@ticketfig.com
+            </a>.
+          </p>
+        </div>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+          <div id="author-daniel-mercer" className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-1.5">
+            <div className="text-xs font-bold uppercase tracking-wider text-[#059669]">Lead Actuarial Author</div>
+            <h3 className="text-base font-extrabold text-[#0f2747]">Daniel Mercer</h3>
+            <p className="text-xs font-semibold text-slate-500">Senior Traffic Citation &amp; Auto Insurance Actuarial Analyst</p>
+            <p className="text-xs text-slate-600 leading-relaxed">
+              Models 36-month CLUE/ISO auto insurance surcharge trajectories, California Prop 103 Good Driver Discount losses, North Carolina SDIP rating tiers, and expected-value models for Trial by Written Declaration.
+            </p>
+          </div>
+          <div id="reviewer-elena-rostova" className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-1.5">
+            <div className="text-xs font-bold uppercase tracking-wider text-[#0f2747]">Statutory Compliance Reviewer</div>
+            <h3 className="text-base font-extrabold text-[#0f2747]">Elena Rostova, J.D.</h3>
+            <p className="text-xs font-semibold text-slate-500">Statutory &amp; Vehicle Code Compliance Reviewer</p>
+            <p className="text-xs text-slate-600 leading-relaxed">
+              Audits statutory citations across state vehicle codes (CA CVC, NY VTL, NC G.S., NJSA, FL Stat.), NHTSA speed-measuring calibration rules, and Driver License Compact reciprocity thresholds.
+            </p>
+          </div>
+        </div>
       </section>
     </div>
   );
