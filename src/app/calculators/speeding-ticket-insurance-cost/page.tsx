@@ -11,9 +11,9 @@ import {
 } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
-  title: "Speeding Ticket Insurance Cost Calculator (2026–2027)",
+  title: "Speeding Ticket Insurance Cost Calculator: 3-Year Hike (2026)",
   description:
-    "Calculate your true 2026–2027 speeding ticket cost across all 50 states + DC: base court fine, statutory penalty assessments, DMV points, and 3-year cumulative auto insurance surcharge.",
+    "See how much a speeding ticket raises car insurance over 3 years (18%–30% typical hike). Compare court fines, DMV points, and 50-state surcharge estimates for 2026–2027.",
   alternates: {
     canonical: "/calculators/speeding-ticket-insurance-cost/",
   },
