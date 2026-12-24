@@ -119,7 +119,7 @@ export default function FightVsPayRoiPage() {
                 <td className="py-3 px-3">Prosecutor reduction to 0-pt VTL § 1201(a) parking</td>
               </tr>
               <tr>
-                <td className="py-3 px-3 font-semibold text-[#0f2747]">Texas (CCP Art. 45.0511 / HB 2048)</td>
+                <td className="py-3 px-3 font-semibold text-[#0f2747]">Texas (CCP Ch. 45A (Art. 45A.351 et seq.) / HB 2048)</td>
                 <td className="py-3 px-3">$210–$334 (municipal + state costs)</td>
                 <td className="py-3 px-3">+$1,260–$1,890 (+20%–32%/yr)</td>
                 <td className="py-3 px-3 font-bold text-rose-700">$1,470–$2,224</td>

@@ -24,7 +24,7 @@ export default function CasesIndexPage() {
 
       <div className="space-y-2">
         <h1 className="text-3xl sm:text-4xl font-extrabold text-[#0f2747] tracking-tight">
-          Real-Ledger Traffic Defense Case Studies (2026)
+          Illustrative Traffic Defense Scenarios (2026)
         </h1>
         <p className="text-sm sm:text-base text-slate-600 max-w-3xl">
           Side-by-side 3-year actuarial comparisons between paying a citation outright vs. executing
@@ -67,7 +67,7 @@ export default function CasesIndexPage() {
           good-driver discounts.
         </p>
         <p>
-          Each TicketFig Real-Ledger Case Study audits these two paths side by side—<strong>Path A
+          Each TicketFig Illustrative Defense Scenario audits these two paths side by side—<strong>Path A
           (Pay Outright)</strong> versus <strong>Path B (Statutory Defense or Mitigation)</strong>—using
           verified 2026 court schedules and state insurance rating rules:
         </p>

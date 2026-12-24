@@ -213,7 +213,7 @@ export default function LicensePointsCalculatorPage() {
                 <td className="py-3 px-3">BDI Election (F.S. § 318.14(9), max 5 lifetime)</td>
               </tr>
               <tr>
-                <td className="py-3 px-3 font-semibold text-[#0f2747]">Texas (HB 2048 Repeal / Art. 45.0511)</td>
+                <td className="py-3 px-3 font-semibold text-[#0f2747]">Texas (HB 2048 Repeal / Art. 45A.351 (Ch. 45A))</td>
                 <td className="py-3 px-3">0 DMV pts (DRP repealed 2019); 4+ conv/12 mo</td>
                 <td className="py-3 px-3">$0 state DRP surcharge</td>
                 <td className="py-3 px-3 font-bold text-rose-700">+$1,260–$1,920 (CLUE record)</td>
@@ -254,7 +254,7 @@ export default function LicensePointsCalculatorPage() {
           <div className="p-4 rounded-xl bg-[#0f2747] text-white border border-slate-800 space-y-1">
             <div className="font-bold text-[#c8a24a]">0-Pt Plea Reduction (VTL § 1201(a))</div>
             <div className="text-lg font-extrabold text-white">$225 Total · Saves $2,468</div>
-            <p className="text-slate-300">Amends charge to 0-point non-moving parking/equipment violation: $0 DRA, $0 insurance hike, 99x ROI on $24.99 kit.</p>
+            <p className="text-slate-300">Amends charge to 0-point non-moving parking/equipment violation: $0 DRA, $0 insurance hike, 99x ROI on $9.90 kit.</p>
           </div>
         </div>
 
@@ -319,7 +319,7 @@ export default function LicensePointsCalculatorPage() {
                 <strong className="text-[#059669]">Cite Statute:</strong>{" "}
                 While <strong>Tex. HB 2048 (2019)</strong> repealed state DRP surcharges, an un-deferred
                 conviction still posts to your Tex. DPS driving record and LexisNexis CLUE report—triggering
-                20%–35% insurer rate hikes unless dismissed via <strong>CCP Art. 45.0511</strong>.
+                20%–35% insurer rate hikes unless dismissed via <strong>CCP Ch. 45A (Art. 45A.351 et seq.)</strong>.
               </div>
             </div>
             <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-1.5">
@@ -356,7 +356,7 @@ export default function LicensePointsCalculatorPage() {
               Free Point Audit vs. Pro Written Defense &amp; Discovery Kit
             </h2>
             <p className="text-xs sm:text-sm text-slate-600">
-              Protect against $1,500–$3,400 in 3-year point surcharges with turnkey .docx plea &amp; discovery filings ($24.99 = 60x–136x ROI).
+              Protect against $1,500–$3,400 in 3-year point surcharges with turnkey .docx plea &amp; discovery filings ($9.90 = 60x–136x ROI).
             </p>
           </div>
           <a
@@ -368,7 +368,7 @@ export default function LicensePointsCalculatorPage() {
             data-offer-id="prod_7T5pRdrGrJugfSOB1sXZfb"
             className="px-4 py-2.5 rounded-xl bg-[#c8a24a] hover:bg-amber-400 text-slate-950 text-xs font-extrabold transition"
           >
-            Unlock Pro Point-Defense Kit ($24.99) &rarr;
+            Unlock Pro Point-Defense Kit ($9.90) &rarr;
           </a>
         </div>
 
@@ -378,7 +378,7 @@ export default function LicensePointsCalculatorPage() {
               <tr className="border-b-2 border-slate-200 bg-slate-50 text-[#0f2747]">
                 <th className="py-3 px-3 font-bold">Feature / Statutory Protection</th>
                 <th className="py-3 px-3 font-bold">Free Point Tracker ($0)</th>
-                <th className="py-3 px-3 font-bold text-[#059669]">Pro Written Defense &amp; Discovery Kit ($24.99)</th>
+                <th className="py-3 px-3 font-bold text-[#059669]">Pro Written Defense &amp; Discovery Kit ($9.90)</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-slate-200 text-slate-700">
@@ -398,7 +398,7 @@ export default function LicensePointsCalculatorPage() {
                 <td className="py-2.5 px-3 font-semibold text-[#0f2747]">✓ Formal .docx Discovery Request Templates</td>
               </tr>
               <tr>
-                <td className="py-2.5 px-3 font-semibold">3-Year ROI Leverage ($24.99 vs. $1,500–$3,400 risk)</td>
+                <td className="py-2.5 px-3 font-semibold">3-Year ROI Leverage ($9.90 vs. $1,500–$3,400 risk)</td>
                 <td className="py-2.5 px-3">Diagnostic only</td>
                 <td className="py-2.5 px-3 font-extrabold text-[#059669]">60x–136x Net Financial Leverage + All-Access Pass</td>
               </tr>

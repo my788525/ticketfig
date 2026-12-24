@@ -95,7 +95,7 @@ export default function ChangelogPage() {
           <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
             Launched verified 2026 DMV point schedules across all 50 states + D.C., 3-year auto
             insurance surcharge benchmarks, NY DRA / NJ MVC / NC SDIP statutory triggers, CA CVC §
-            40902 Written Declaration eligibility generator, 3 Real-Ledger Case Studies, and 6 deep
+            40902 Written Declaration eligibility generator, 3 Illustrative Defense Scenarios, and 6 deep
             actuarial defense guides.
           </p>
         </div>

@@ -68,12 +68,12 @@ export const COUNTY_COURTS_2026: CountyCourtGuide[] = [
     county: 'Harris County',
     stateAbbr: 'TX',
     stateName: 'Texas',
-    statute: 'Tex. Code Crim. Proc. Art. 45.0511 (DSC) & Art. 45.051 (Deferred)',
+    statute: 'Tex. Code Crim. Proc. Ch. 45A (Art. 45A.351 et seq.) (DSC) & Art. 45.051 (Deferred)',
     writtenContestMethod: 'Driving Safety Course (DSC) or Deferred Disposition Request',
     typicalFineRange: '$185 – $330',
     threeYrInsuranceImpact: '$1,250 – $2,200 (Avoided via DSC / Deferred Dismissal)',
     localProcedureTip:
-      'Even though Texas repealed Driver Responsibility surcharges, insurers still rate moving-violation convictions. Always elect Art. 45.0511 DSC or Deferred Disposition before your plea deadline.',
+      'Even though Texas repealed Driver Responsibility surcharges, insurers still rate moving-violation convictions. Always elect Art. 45A.351 (Ch. 45A) DSC or Deferred Disposition before your plea deadline.',
     portalUrl: 'https://www.houstontx.gov/courts/',
     faqs: [
       {
@@ -82,7 +82,7 @@ export const COUNTY_COURTS_2026: CountyCourtGuide[] = [
       },
       {
         q: 'When am I ineligible for Texas DSC in Harris County?',
-        a: 'Drivers cited for 25+ mph over the limit, 95+ mph total, construction-zone violations with workers present, or CDL holders are barred from Art. 45.0511 DSC.'
+        a: 'Drivers cited for 25+ mph over the limit, 95+ mph total, construction-zone violations with workers present, or CDL holders are barred from Art. 45A.351 (Ch. 45A) DSC.'
       }
     ]
   },

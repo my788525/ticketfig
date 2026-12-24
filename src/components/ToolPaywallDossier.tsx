@@ -20,7 +20,7 @@ export default function ToolPaywallDossier({
   badge = "2026 Written Defense & Discovery Kit",
   title,
   desc,
-  price = "$24.99",
+  price = "$9.90",
   pid = "prod_7T5pRdrGrJugfSOB1sXZfb",
   site = "ticketfig.com",
   features,

@@ -67,7 +67,7 @@ export default function Footer() {
             </li>
             <li>
               <Link href="/cases/" className="hover:text-[#c8a24a]">
-                Real-Ledger Case Studies
+                Illustrative Defense Scenarios
               </Link>
             </li>
             <li>

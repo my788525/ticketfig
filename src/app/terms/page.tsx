@@ -67,7 +67,7 @@ export default function TermsPage() {
             Radar/LiDAR discovery motions, and <code>.xlsx</code> ROI ledgers) are licensed for
             personal, non-commercial use by the purchaser. Redistribution, resale, or automated
             scraping of TicketFig&apos;s proprietary 51-state datasets is prohibited. All digital
-            kit purchases processed via Dodo Payments are covered by a 30-day money-back guarantee;
+            kit purchases processed via Dodo Payments are covered by a 14-day money-back guarantee;
             contact{" "}
             <span className="font-mono text-xs bg-slate-100 px-1.5 py-0.5 rounded">
               editorial@ticketfig.com

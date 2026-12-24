@@ -11,7 +11,7 @@ import { JsonLd, faqJsonLd } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "TicketFig — 2026 US Ticket & Insurance Defense",
+    absolute: "Traffic Ticket Point & 3-Year Insurance Cost Calculator",
   },
   description:
     "51-jurisdiction traffic ticket actuarial workbench. Calculate 3-year auto insurance surcharges, Fight vs. Pay ROI, and DMV points.",
@@ -65,7 +65,7 @@ const HOME_FAQS = [
   {
     question: "Which states allow Trial by Written Declaration (mail-in speeding ticket appeal) in 2026?",
     answer:
-      "California (CVC § 40902 via Form TR-205) and Oregon (ORS § 153.080) provide full statutory Trial by Written Declaration by mail. Several other states—including Florida (Fla. R. Traf. Ct. 6.340 affidavit in limited counties), Texas (Art. 45.0511 DSC / deferred disposition requests by mail), and Illinois—offer mail-in deferral or mitigation options, while states such as New York, Pennsylvania, Ohio, Georgia, North Carolina, and Virginia generally require an in-person or attorney appearance to contest.",
+      "California (CVC § 40902 via Form TR-205) and Oregon (ORS § 153.080) provide full statutory Trial by Written Declaration by mail. Several other states—including Florida (Fla. R. Traf. Ct. 6.340 affidavit in limited counties), Texas (Art. 45A.351 (Ch. 45A) DSC / deferred disposition requests by mail), and Illinois—offer mail-in deferral or mitigation options, while states such as New York, Pennsylvania, Ohio, Georgia, North Carolina, and Virginia generally require an in-person or attorney appearance to contest.",
   },
   {
     question: "How can radar or LiDAR calibration records get a speeding ticket dismissed?",
@@ -80,7 +80,7 @@ const HOME_FAQS = [
   {
     question: "Does Traffic School prevent insurance rate hikes in every state?",
     answer:
-      "No. While California (CVC § 42005) and Texas (Art. 45.0511 DSC) mask or dismiss eligible citations so insurers do not see the conviction, states like New York (PIRP) only reduce DMV points without masking the conviction from your MVR, and North Carolina's Safe Driver Incentive Plan (SDIP) imposes mandatory +30% to +45% surcharges unless reduced via Prayer for Judgment Continued (PJC) or improper equipment.",
+      "No. While California (CVC § 42005) and Texas (Art. 45A.351 (Ch. 45A) DSC) mask or dismiss eligible citations so insurers do not see the conviction, states like New York (PIRP) only reduce DMV points without masking the conviction from your MVR, and North Carolina's Safe Driver Incentive Plan (SDIP) imposes mandatory +30% to +45% surcharges unless reduced via Prayer for Judgment Continued (PJC) or improper equipment.",
   },
 ];
 
@@ -158,7 +158,7 @@ export default function HomePage() {
               </div>
               <div className="flex justify-between items-center gap-3 py-1.5">
                 <span className="text-zinc-300 min-w-0">TX HB 2048 Points Repealed</span>
-                <span className="font-bold text-emerald-400 shrink-0">DSC / Art. 45.0511 Shield</span>
+                <span className="font-bold text-emerald-400 shrink-0">DSC / Art. 45A.351 (Ch. 45A) Shield</span>
               </div>
             </div>
           </div>
@@ -389,11 +389,11 @@ export default function HomePage() {
         />
       </section>
 
-      {/* Real-Ledger Case Studies */}
+      {/* Illustrative Defense Scenarios */}
       <section className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 space-y-6">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
-            <h2 className="text-2xl font-extrabold text-[#0b1120]">Real-Ledger Case Studies</h2>
+            <h2 className="text-2xl font-extrabold text-[#0b1120]">Illustrative Defense Scenarios</h2>
             <p className="text-sm text-slate-600 mt-1.5">
               Line-by-line 3-year financial ledgers across California, North Carolina, and New York.
             </p>
@@ -528,7 +528,7 @@ export default function HomePage() {
                   <td className="py-2.5">+18% to +35% ($1,150–$2,300)</td>
                 </tr>
                 <tr>
-                  <td className="py-2.5 pr-4 font-semibold text-[#0b1120]">Georgia (O.C.G.A. § 40-5-57)</td>
+                  <td className="py-2.5 pr-4 font-semibold text-[#0b1120]">Georgia (O.C.G.A. § 40-5-57 points / § 40-6-189 Super Speeder)</td>
                   <td className="py-2.5 pr-4">2 pts (15–18 mph) / 3–6 pts (19+ mph)</td>
                   <td className="py-2.5 pr-4">15 pts in 24 mos</td>
                   <td className="py-2.5">+21% to +42% ($1,300–$2,750)</td>

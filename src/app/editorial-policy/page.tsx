@@ -116,7 +116,7 @@ export default function EditorialPolicyPage() {
             fabricated case citations, unverified fine multipliers, or synthetic court outcomes.
           </p>
           <p>
-            All Real-Ledger Case Studies and Direct Answer tables are clearly labeled with their
+            All Illustrative Defense Scenarios and Direct Answer tables are clearly labeled with their
             controlling statutory authority and effective verification year so readers can audit
             every assumption independently. Whenever a statutory amendment or Judicial Council fee
             update takes effect, our editorial team updates the affected state dossier, refreshes

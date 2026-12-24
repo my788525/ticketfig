@@ -62,7 +62,7 @@ export const PITFALLS_2026: PitfallVignette[] = [
     title: "The Traffic School Cooldown & CDL Disqualification Trap",
     badge: "Silent Point Leak",
     financialImpact: "Wasted Fee + Unmasked Point",
-    statute: "Cal. Veh. Code § 42005 · Tex. Code Crim. Proc. Art. 45.0511 · 49 C.F.R. § 384.226",
+    statute: "Cal. Veh. Code § 42005 · Tex. Code Crim. Proc. Ch. 45A (Art. 45A.351 et seq.) · 49 C.F.R. § 384.226",
     realCaseScenario:
       "A driver pays court admin fees plus $45 for an online Defensive Driving / Traffic Violator School course—or a Commercial Driver's License (CDL) holder takes traffic school for a personal-car weekend speeding ticket—assuming the point will automatically disappear.",
     hiddenBlackHole:

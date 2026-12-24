@@ -243,7 +243,7 @@ export default function SpeedingTicketInsuranceCostPage() {
                 <td className="py-3 px-3">Improper Equipment (G.S. § 20-122) or 3-yr PJC</td>
               </tr>
               <tr>
-                <td className="py-3 px-3 font-semibold text-[#0f2747]">Texas (CCP Art. 45.0511 / HB 2048)</td>
+                <td className="py-3 px-3 font-semibold text-[#0f2747]">Texas (CCP Ch. 45A (Art. 45A.351 et seq.) / HB 2048)</td>
                 <td className="py-3 px-3">$210–$334</td>
                 <td className="py-3 px-3">0 DMV pts (CLUE hit)</td>
                 <td className="py-3 px-3">+$1,440–$2,016</td>

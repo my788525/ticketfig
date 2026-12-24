@@ -93,7 +93,7 @@ export default function ContactPage() {
             <span className="font-mono text-xs bg-slate-100 px-1.5 py-0.5 rounded">
               editorial@ticketfig.com
             </span>{" "}
-            with your checkout receipt ID. Every digital kit is backed by our 30-day money-back
+            with your checkout receipt ID. Every digital kit is backed by our 14-day money-back
             guarantee.
           </p>
         </section>

@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     canonical: './',
   },
   title: {
-    default: 'TicketFig — 2026 US Ticket & Insurance Defense',
+    default: 'Traffic Ticket Point & 3-Year Insurance Cost Calculator',
     template: '%s | TicketFig',
   },
   description:

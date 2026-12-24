@@ -83,7 +83,7 @@ const DODO_TIERS: DodoTier[] = [
   {
     id: "written",
     pid: "prod_7T5pRdrGrJugfSOB1sXZfb",
-    price: "$24.99",
+    price: "$9.90",
     badge: "Written Defense & Discovery",
     title: "50-State Traffic Ticket Written Defense & 3-Year Insurance Shield VIP Suite",
     subtitle: "Best for Trial by Written Declaration & Radar/LiDAR contests",
@@ -903,14 +903,14 @@ export default function TicketDefenseWizard() {
                   Dynamic 3-Year ROI Value Anchor
                 </div>
                 <h3 className="text-lg sm:text-xl font-extrabold tracking-tight">
-                  Protect ${analysis.totalThreeYearExposure.toLocaleString()} in 3-Year Insurance &amp; Fine Exposure for $24.99
+                  Protect ${analysis.totalThreeYearExposure.toLocaleString()} in 3-Year Insurance &amp; Fine Exposure for $9.90
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-300">
                   Your {selectedState.name} ({selectedState.statuteRef}) exposure is{" "}
                   <strong className="text-white">${analysis.totalThreeYearExposure.toLocaleString()}</strong>{" "}
                   (${analysis.estimatedCourtTotal.toLocaleString()} court total + $
                   {(analysis.threeYearInsuranceHike + analysis.stateSurcharge).toLocaleString()} in 36-month surcharges) vs. the{" "}
-                  <strong className="text-[#c8a24a]">$24.99 Defense Kit</strong>.
+                  <strong className="text-[#c8a24a]">$9.90 Defense Kit</strong>.
                 </p>
               </div>
               <div className="shrink-0 flex items-center gap-3 bg-slate-950/80 border border-[#c8a24a]/50 rounded-xl px-4 py-3">

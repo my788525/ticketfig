@@ -434,7 +434,7 @@ III. FALLBACK & MITIGATION PRESERVATION
         badge="2026 Forensic Defense & Speed-Trap Kit"
         title="Download Full Speed-Trap Motion & Cross-Examination Pack"
         desc="Unlock editable .docx Speed-Trap Dismissal Motions (Cal. Veh. Code § 40802), ETS Subpoena Templates, and Officer Cross-Examination Scripts."
-        price="$24.99"
+        price="$9.90"
         pid="prod_7T5pRdrGrJugfSOB1sXZfb"
         dynamicAmount={`${analysis.score}/100 Leverage`}
         docType="Speed-Trap & Citation Forensics Pack"

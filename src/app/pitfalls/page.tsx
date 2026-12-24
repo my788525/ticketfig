@@ -192,7 +192,7 @@ export default function PitfallsPlaybookPage() {
           badge="2026 Written Defense & Discovery Kit"
           title="Avoid Every Black Hole: Download the Complete 51-State Defense & Discovery Kit"
           desc="Get editable .docx Trial by Written Declaration (TR-205 / ORS § 153.080) briefs, formal Radar/LiDAR & ETS Discovery Requests, and our 51-state .xlsx 3-Year ROI Ledger before you miss a statutory deadline."
-          price="$24.99"
+          price="$9.90"
           pid="prod_7T5pRdrGrJugfSOB1sXZfb"
           features={[
             "Editable .docx Written Declaration & Trial de Novo Templates",
@@ -206,7 +206,7 @@ export default function PitfallsPlaybookPage() {
             { label: "Click-to-Pay 3-Yr Hike", value: "+$1,650 to $2,400+" },
             { label: "CA Trial de Novo Cutoff", value: "20 Days (TR-220)" },
             { label: "NC Household PJC Cap", value: "1 per 36 Months" },
-            { label: "Kit Price (One-Time)", value: "$24.99 All-Access" },
+            { label: "Kit Price (One-Time)", value: "$9.90 All-Access" },
           ]}
         />
 

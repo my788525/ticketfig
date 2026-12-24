@@ -144,7 +144,7 @@ export const GUIDES_2026: GuideArticle[] = [
         metric: 'Traffic School / Deferred Adjudication',
         value: '-$300 to -$400 (0 Insurance Hike)',
         statutoryNote:
-          'Masks or defers conviction from insurer MVR in eligible states (CA CVC § 42005, FL § 318.14(9), TX Art. 45.0511); burns 12–18 month cooldown.',
+          'Masks or defers conviction from insurer MVR in eligible states (CA CVC § 42005, FL § 318.14(9), TX Art. 45A.351 (Ch. 45A)); burns 12–18 month cooldown.',
       },
       {
         metric: 'Trial by Written Declaration (e.g., CA TR-205)',
@@ -172,7 +172,7 @@ export const GUIDES_2026: GuideArticle[] = [
         heading: '2. The 4-Path Breakdown: Fine vs. 36-Month Underwriting Exposure',
         paragraphs: [
           'Path 1 — Paying Online (Automatic Guilty Plea): Every court payment portal warns in fine print that submitting payment waives your trial rights and enters a formal guilty conviction. The court clerk transmits that conviction to your state DMV and your auto insurer’s Motor Vehicle Record (MVR) vendor. In North Carolina, even 1 SDIP point triggers a mandatory +30% rate hike for 3 years; in California, 1 unmasked NOTS point strips your statutory 20% Proposition 103 Good Driver Discount for 36 months.',
-          'Path 2 — Traffic School / Deferred Adjudication: If you are eligible for confidential point masking (such as California CVC § 42005 once every 18 months, Florida BDI under § 318.14(9), or Texas Driver Safety Course under Art. 45.0511), you pay the court fine plus an administrative/course fee (~$300–$400 total) and your insurer never sees the point. You avoid the $2,100 surcharge, though you consume your statutory cooldown window.',
+          'Path 2 — Traffic School / Deferred Adjudication: If you are eligible for confidential point masking (such as California CVC § 42005 once every 18 months, Florida BDI under § 318.14(9), or Texas Driver Safety Course under Art. 45A.351 (Ch. 45A)), you pay the court fine plus an administrative/course fee (~$300–$400 total) and your insurer never sees the point. You avoid the $2,100 surcharge, though you consume your statutory cooldown window.',
           'Path 3 — Trial by Written Declaration (CA Form TR-205, OR, WA): In jurisdictions with statutory mail-in trials, contesting by written declaration costs $0 in attorney fees. Under California CVC § 40902, you post bail and file Form TR-205 alongside an Informal Discovery Request for radar/LiDAR tuning-fork calibration logs and Engineering & Traffic Surveys (CVC § 40802). If the officer fails to file a timely written declaration or lacks foundation, your bail is refunded 100% and your traffic-school cooldown remains untouched.',
           'Path 4 — Automated Speed Camera Civil Notices: Drivers frequently confuse mailed speed-camera notices with officer-issued citations. Under statutes like California AB 645 (CVC § 22425), New York VTL § 1180-b, Florida § 316.1896, and Washington RCW § 46.63.170, automated speed-camera tickets are non-moving civil penalties against the registered owner. They carry 0 DMV points and $0 insurance surcharge—paying a $50–$125 camera notice does not trigger the $2,100 insurance trap.',
         ],
@@ -226,7 +226,7 @@ export const GUIDES_2026: GuideArticle[] = [
       },
       {
         href: '/toolkits/',
-        label: 'Get the $24.99 Written Defense VIP Suite',
+        label: 'Get the $9.90 Written Defense VIP Suite',
       },
     ],
   },
@@ -255,7 +255,7 @@ export const GUIDES_2026: GuideArticle[] = [
       {
         heading: '2. When Traffic School Beats Fighting—and When It Doesn’t',
         paragraphs: [
-          'If your state offers statutory point-masking or dismissal—such as California CVC § 42005 (once per 18 months), Florida BDI under § 318.14(9), Texas DSC under Art. 45.0511, or Arizona Defensive Driving under A.R.S. § 28-3392—traffic school guarantees zero insurance impact.',
+          'If your state offers statutory point-masking or dismissal—such as California CVC § 42005 (once per 18 months), Florida BDI under § 318.14(9), Texas DSC under Art. 45A.351 (Ch. 45A), or Arizona Defensive Driving under A.R.S. § 28-3392—traffic school guarantees zero insurance impact.',
           'However, in states where defensive driving only gives a post-conviction DMV point credit (such as New York PIRP or Pennsylvania), attending traffic school does NOT stop your auto insurer from raising rates. In those states, contesting for a 0-point non-moving amendment is essential.',
         ],
       },
