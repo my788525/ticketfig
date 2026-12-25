@@ -107,19 +107,19 @@ export default function DriverLicenseCompactPage() {
             Contest Out-of-State Tickets &amp; Prevent NRVC Suspension Holds
           </h2>
           <p className="text-xs sm:text-sm text-slate-600">
-            Get editable .docx Written Declaration &amp; informal discovery templates plus the 51-state DLC/NRVC reciprocity workbook ($9.90 one-time).
+            Fight vs. Pay &amp; 3-Year Insurance ROI Workbook (2027) — No Macros · Excel &amp; Google Sheets · Edit Blue Cells Only · One-Time Purchase ($15.00) · 14-day full refund.
           </p>
         </div>
         <a
-          href="https://mail.lianu.com/api/creem/checkout?pid=prod_7T5pRdrGrJugfSOB1sXZfb&src=ticketfig_driver-license-compact&redirect_url=https%3A%2F%2Fticketfig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess"
+          href="https://www.creem.io/product/prod_55lWarErrJ7JRx4yxRfCaQ?src=ticketfig_dlc_3yr"
           target="_blank"
           rel="noopener noreferrer"
           data-matrix-offer="1"
           data-offer-slot="inline"
-          data-offer-id="prod_7T5pRdrGrJugfSOB1sXZfb"
+          data-offer-id="prod_55lWarErrJ7JRx4yxRfCaQ"
           className="shrink-0 inline-flex items-center justify-center min-h-[44px] px-4 py-2.5 rounded-xl bg-[#c8a24a] hover:bg-amber-400 text-slate-950 text-xs font-extrabold transition"
         >
-          Unlock Pro Defense Kit ($9.90) &rarr;
+          Get 2027 Workbook ($15.00) &rarr;
         </a>
       </div>
 
