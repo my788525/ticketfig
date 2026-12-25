@@ -5,9 +5,9 @@ import DriverLicenseCompactLookup from "@/components/DriverLicenseCompactLookup"
 import TableExitStrip from "@/components/TableExitStrip";
 
 export const metadata: Metadata = {
-  title: "Driver License Compact (DLC) States 2026: Out-of-State Ticket & Point Transfer Lookup",
+  title: "Driver License Compact & NRVC Suspension Lookup (2026–2027)",
   description:
-    "Check all 51 jurisdictions in seconds: which 5 states aren't in the Driver License Compact (GA, MA, MI, TN, WI), NRVC suspension rules, and insurance hike %.",
+    "Out-of-state ticket & point transfer lookup for all 51 jurisdictions. Check the 5 Non-DLC states (GA, MA, MI, TN, WI), NRVC suspension holds, and 3-year insurance hikes.",
   alternates: {
     canonical: "/driver-license-compact/",
   },
@@ -97,6 +97,31 @@ export default function DriverLicenseCompactPage() {
       </div>
 
       <DriverLicenseCompactLookup />
+
+      <div className="no-print bg-white border-2 border-[#0f2747]/15 rounded-2xl p-6 shadow-xs flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div className="space-y-1">
+          <div className="text-[11px] font-extrabold uppercase tracking-wider text-[#059669]">
+            2026–2027 Interstate Defense Kit
+          </div>
+          <h2 className="text-lg sm:text-xl font-extrabold text-[#0f2747]">
+            Contest Out-of-State Tickets &amp; Prevent NRVC Suspension Holds
+          </h2>
+          <p className="text-xs sm:text-sm text-slate-600">
+            Get editable .docx Written Declaration &amp; informal discovery templates plus the 51-state DLC/NRVC reciprocity workbook ($9.90 one-time).
+          </p>
+        </div>
+        <a
+          href="https://mail.lianu.com/api/creem/checkout?pid=prod_7T5pRdrGrJugfSOB1sXZfb&src=ticketfig_driver-license-compact&redirect_url=https%3A%2F%2Fticketfig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-matrix-offer="1"
+          data-offer-slot="inline"
+          data-offer-id="prod_7T5pRdrGrJugfSOB1sXZfb"
+          className="shrink-0 inline-flex items-center justify-center min-h-[44px] px-4 py-2.5 rounded-xl bg-[#c8a24a] hover:bg-amber-400 text-slate-950 text-xs font-extrabold transition"
+        >
+          Unlock Pro Defense Kit ($9.90) &rarr;
+        </a>
+      </div>
 
       <TableExitStrip
         calculationType="dlc_51_state_reciprocity_table"

@@ -11,9 +11,9 @@ import {
 } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
-  title: "Speeding Ticket Insurance Cost Calculator: 3-Year Hike (2026)",
+  title: "Speeding Ticket Insurance Cost: 3-Year Hike & Breakeven (2026–2027)",
   description:
-    "See how much a speeding ticket raises car insurance over 3 years (18%–30% typical hike). Compare court fines, DMV points, and 50-state surcharge estimates for 2026–2027.",
+    "Calculate your 3-year insurance hike vs fight-vs-pay breakeven for 2026–2027. Compare court fines, DMV points, and 51-jurisdiction surcharge estimates in seconds.",
   alternates: {
     canonical: "/calculators/speeding-ticket-insurance-cost/",
   },
@@ -142,6 +142,31 @@ export default function SpeedingTicketInsuranceCostPage() {
       </div>
 
       <SpeedingTicketCostCalculator />
+
+      <div className="no-print bg-white border-2 border-[#0f2747]/15 rounded-2xl p-6 shadow-xs flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div className="space-y-1">
+          <div className="text-[11px] font-extrabold uppercase tracking-wider text-[#059669]">
+            2026–2027 Fight-vs-Pay Defense Kit
+          </div>
+          <h2 className="text-lg sm:text-xl font-extrabold text-[#0f2747]">
+            Avoid 3 Years of Auto Insurance Surcharges
+          </h2>
+          <p className="text-xs sm:text-sm text-slate-600">
+            Unlock editable .docx Written Declaration &amp; radar calibration discovery templates to challenge your ticket before conviction ($9.90 one-time).
+          </p>
+        </div>
+        <a
+          href="https://mail.lianu.com/api/creem/checkout?pid=prod_7T5pRdrGrJugfSOB1sXZfb&src=ticketfig_calculators_speeding-ticket-insurance-cost&redirect_url=https%3A%2F%2Fticketfig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-matrix-offer="1"
+          data-offer-slot="inline"
+          data-offer-id="prod_7T5pRdrGrJugfSOB1sXZfb"
+          className="shrink-0 inline-flex items-center justify-center min-h-[44px] px-4 py-2.5 rounded-xl bg-[#c8a24a] hover:bg-amber-400 text-slate-950 text-xs font-extrabold transition"
+        >
+          Unlock Pro Defense Kit ($9.90) &rarr;
+        </a>
+      </div>
 
       {/* 2026-2027 Worked Verification Math Example */}
       <section className="bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 space-y-5 no-print">

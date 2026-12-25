@@ -4,6 +4,7 @@ import { useState, useMemo } from "react";
 import { TICKET_STATUTES_2026, TICKET_STATUTE_BY_ABBR } from "@/data/ticket_statutes_2026";
 import ToolPaywallDossier from "@/components/ToolPaywallDossier";
 import CopyBriefBox from "@/components/CopyBriefBox";
+import SummaryActionButtons from "@/components/SummaryActionButtons";
 
 const PRESETS = [
   { label: "NY 6-Pt DRA Cliff", state: "NY", existingPoints: 2, newSeverity: "major" as const },
@@ -194,6 +195,19 @@ Applicant respectfully requests eligibility confirmation for ${st.trafficSchoolR
                 </a>
               </div>
             </div>
+
+            <SummaryActionButtons
+              summaryText={[
+                `TicketFig 2026–2027 DMV License Points & Surcharge Summary`,
+                `State: ${st.name} (${st.abbr}) | Authority: ${st.authorityName}`,
+                `Projected Total Points: ${st.hasPoints ? `${summary.total} pts (+${summary.added} pts from pending ticket)` : "No Numeric Scale"}`,
+                `Suspension Trigger: ${st.suspensionThreshold}`,
+                `State Point Surcharge: ${summary.surchargeTriggered ? `$${summary.surchargeAmount} Triggered (6+ pt statutory assessment)` : "$0 State Fee (below surcharge cliff)"}`,
+                `Surcharge Rule: ${st.stateSurchargeRule}`,
+                `Official Statute Portal: ${st.officialUrl}`,
+                `Source: https://ticketfig.com/calculators/license-points-calculator/`,
+              ].join("\n")}
+            />
           </div>
 
           <CopyBriefBox

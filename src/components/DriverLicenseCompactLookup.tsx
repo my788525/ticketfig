@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import Link from "next/link";
 import { TICKET_STATUTES_2026, type StateTicketStatute } from "@/data/ticket_statutes_2026";
+import SummaryActionButtons from "@/components/SummaryActionButtons";
 
 export const NON_DLC_STATES = new Set(["GA", "MA", "MI", "TN", "WI"]);
 export const NON_NRVC_STATES = new Set(["AK", "CA", "MI", "MT", "OR", "WI"]);
@@ -256,6 +257,19 @@ export default function DriverLicenseCompactLookup() {
               : `At least one state (${!result.ticketInNrvc ? ticketState.abbr : homeState.abbr}) is not in the NRVC (AK, CA, MI, MT, OR, WI). However, ${ticketState.abbr} can still suspend local driving privileges and issue a bench warrant.`}
           </p>
         </div>
+
+        <SummaryActionButtons
+          summaryText={[
+            `TicketFig 2026–2027 DLC / NRVC Reciprocity Summary`,
+            `Ticket State: ${ticketState.name} (${ticketState.abbr}) | Home License State: ${homeState.name} (${homeState.abbr})`,
+            `DLC Reciprocity: ${result.sameState ? "In-State Violation" : result.dlcApplies ? "Active (Both DLC Members)" : "Non-DLC Pair (GA, MA, MI, TN, WI)"}`,
+            `NRVC Suspension Risk: ${result.sameState ? "In-state court hold" : result.nrvcApplies ? "Active NRVC Reciprocity (Failure to pay/appear suspends home license)" : "Non-NRVC Pair (Local privilege hold / warrant risk remains)"}`,
+            `Point Transfer Risk: ${result.pointTransferRisk} (${homeState.hasPoints ? `${homeState.minorPoints}–${homeState.majorPoints} pts under ${homeState.pointSystemName}` : "No numeric DMV points"})`,
+            `Mail-In Written Contest (${ticketState.abbr}): ${ticketState.writtenDeclarationAvailable ? `Eligible (${ticketState.writtenDeclarationStatute})` : "Court appearance or local counsel"}`,
+            `Estimated ${homeState.abbr} Auto Insurance Hike: +${homeState.minorHikePct}% to +${homeState.majorHikePct}%/yr (~$${home3YrMinor.toLocaleString()} over ${homeState.lookbackMonths} mos on $2,400/yr policy)`,
+            `Source: https://ticketfig.com/driver-license-compact/`,
+          ].join("\n")}
+        />
       </div>
 
       {/* 51-Jurisdiction Native HTML Table + CSV Export */}

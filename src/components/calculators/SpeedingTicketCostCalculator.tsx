@@ -4,6 +4,7 @@ import { useState, useMemo, useEffect } from "react";
 import { TICKET_STATUTES_2026, TICKET_STATUTE_BY_ABBR } from "@/data/ticket_statutes_2026";
 import VipConversionModule from "@/components/VipConversionModule";
 import CopyBriefBox from "@/components/CopyBriefBox";
+import SummaryActionButtons from "@/components/SummaryActionButtons";
 
 const PRESETS = [
   {
@@ -647,6 +648,20 @@ Submitted without waiver of right to contest or elect ${st.trafficSchoolEligible
                 Get Dispute Kit →
               </a>
             </div>
+
+            <SummaryActionButtons
+              summaryText={[
+                `TicketFig 2026–2027 Speeding Ticket & 3-Year Insurance Cost Summary`,
+                `State: ${st.name} (${st.abbr}) | Speed Over Limit: +${mphOver} mph (${isMajor ? "Major 15+" : "Minor 1–14"})`,
+                `Base Fine + Court Assessments: $${calc.courtTotal.toLocaleString()} ($${baseFine} × ${st.assessmentMultiplier}x)`,
+                `Cumulative Insurance Surcharge (${calc.years} yrs): $${calc.insurance3Yr.toLocaleString()} (+${calc.effectiveHikePct}%/yr on $${calc.effectivePremium.toLocaleString()}/yr)`,
+                `State DMV / Super Speeder Surcharge: $${calc.stateSurcharge.toLocaleString()} (${st.stateSurchargeRule})`,
+                `Total Estimated Exposure: $${calc.totalExposure.toLocaleString()}`,
+                `Written Declaration: ${st.writtenDeclarationAvailable ? `Eligible (${st.writtenDeclarationStatute})` : "Court Appearance / Counsel"}`,
+                `Traffic School: ${st.trafficSchoolEligible ? "Available" : "Not Statutory"}`,
+                `Source: https://ticketfig.com/calculators/speeding-ticket-insurance-cost/`,
+              ].join("\n")}
+            />
           </div>
 
           <CopyBriefBox
