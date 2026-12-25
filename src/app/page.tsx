@@ -11,10 +11,10 @@ import { JsonLd, faqJsonLd } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Traffic Ticket Point & 3-Year Insurance Cost Calculator",
+    absolute: "Traffic Ticket Point & 3-Year Insurance Cost Calculator (2026–2027)",
   },
   description:
-    "51-jurisdiction traffic ticket actuarial workbench. Calculate 3-year auto insurance surcharges, Fight vs. Pay ROI, and DMV points.",
+    "51-jurisdiction traffic ticket actuarial workbench (2026–2027 rules). Calculate 3-year auto insurance surcharges, Fight vs. Pay ROI, and DMV points — verify current-year local court standards.",
   alternates: {
     canonical: "/",
   },

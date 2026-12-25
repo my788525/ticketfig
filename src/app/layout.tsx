@@ -21,11 +21,11 @@ export const metadata: Metadata = {
     canonical: './',
   },
   title: {
-    default: 'Traffic Ticket Point & 3-Year Insurance Cost Calculator',
+    default: 'Traffic Ticket Point & 3-Year Insurance Cost Calculator (2026–2027)',
     template: '%s | TicketFig',
   },
   description:
-    'Calculate 3-year auto insurance surcharges, DMV license points, and Fight vs. Pay ROI across all 50 states + DC. Free traffic ticket defense tools.',
+    'Calculate 3-year auto insurance surcharges, DMV license points, and Fight vs. Pay ROI across all 50 states + DC (2026–2027 rules). Free traffic ticket defense tools — verify current-year local court standards.',
   keywords: [
     'speeding ticket insurance cost calculator',
     'fight vs pay speeding ticket ROI',
