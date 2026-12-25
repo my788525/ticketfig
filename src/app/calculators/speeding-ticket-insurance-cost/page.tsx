@@ -334,6 +334,18 @@ export default function SpeedingTicketInsuranceCostPage() {
           ))}
         </div>
       </section>
-    </div>
+    
+      <figure className="my-8 mx-auto w-full max-w-4xl">
+        <img
+          src="/charts/ticketfig_3yr_insurance_hike.webp"
+          alt="3-year auto insurance premium hike after a speeding ticket chart"
+          width={1200}
+          height={675}
+          loading="lazy"
+          className="w-full h-auto rounded-xl border border-slate-200 bg-white"
+        />
+        <figcaption className="mt-2 text-center text-xs text-slate-500">Estimated 3-year cumulative insurance surcharge following a speeding violation.</figcaption>
+      </figure>
+</div>
   );
 }
