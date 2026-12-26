@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { JsonLd, breadcrumbJsonLd, faqJsonLd } from "@/components/JsonLd";
 import DriverLicenseCompactLookup from "@/components/DriverLicenseCompactLookup";
 import TableExitStrip from "@/components/TableExitStrip";
+import { CiteThisPage } from "@/components/CiteThisPage";
 
 export const metadata: Metadata = {
   title: "Driver License Compact & NRVC Suspension Lookup (2026–2027)",
@@ -50,7 +51,12 @@ export default function DriverLicenseCompactPage() {
     creator: { "@type": "Organization", name: "TicketFig" },
     publisher: { "@type": "Organization", name: "TicketFig", url: "https://ticketfig.com" },
     spatialCoverage: { "@type": "Place", name: "United States" },
-    temporalCoverage: "2026",
+    temporalCoverage: "2026-2027",
+    citation: [
+      { "@type": "CreativeWork", name: "AAMVA — Driver License Compact (DLC) & NRVC", url: "https://www.aamva.org/topics/driver-licensing" },
+      { "@type": "CreativeWork", name: "NHTSA — Driver Licensing & Speeding Countermeasures", url: "https://www.nhtsa.gov/risky-driving/speeding" },
+      { "@type": "CreativeWork", name: "California DMV — CVC § 40902 Trial by Written Declaration", url: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/" },
+    ],
   };
 
   return (
@@ -152,6 +158,19 @@ export default function DriverLicenseCompactPage() {
           page: "driver-license-compact",
           total_faqs: DLC_FAQS.length,
         }}
+      />
+
+      <CiteThisPage
+        siteName="TicketFig"
+        pageTitle="Driver License Compact (DLC) & Out-of-State Ticket Reciprocity Hub"
+        canonicalUrl="https://ticketfig.com/driver-license-compact/"
+        updatedDate="December 26, 2026"
+        yearLabel="2026–2027"
+        sources={[
+          { label: "AAMVA — Driver Licensing & Interstate Compacts (DLC / NRVC)", url: "https://www.aamva.org/topics/driver-licensing" },
+          { label: "NHTSA — Speeding & Driver Licensing Countermeasures (.gov)", url: "https://www.nhtsa.gov/risky-driving/speeding" },
+          { label: "California DMV — Driver Handbook & Out-of-State Violations (.gov)", url: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/" },
+        ]}
       />
     </div>
   );

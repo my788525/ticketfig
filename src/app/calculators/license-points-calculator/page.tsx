@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import LicensePointsCalculator from "@/components/calculators/LicensePointsCalculator";
 import StatutoryAuditStamp from "@/components/StatutoryAuditStamp";
+import { CiteThisPage } from "@/components/CiteThisPage";
 import {
   JsonLd,
   webApplicationJsonLd,
@@ -444,6 +445,15 @@ export default function LicensePointsCalculatorPage() {
           ))}
         </div>
       </section>
+
+      <CiteThisPage
+        siteName="TicketFig"
+        pageTitle="DMV License Points & Surcharge Trigger Tracker"
+        canonicalUrl="https://ticketfig.com/calculators/license-points-calculator/"
+        updatedDate="December 26, 2026"
+        yearLabel="2026–2027"
+        sources={SOURCES.map((s) => ({ label: s.label, url: s.url }))}
+      />
     </div>
   );
 }
