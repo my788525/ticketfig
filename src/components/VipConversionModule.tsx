@@ -2,14 +2,12 @@
 
 import { useEffect, useRef, useState } from 'react';
 
-// Dodo Payments Checkout URLs
-// Tier 1 ($9): Written Contest / TBWD Template
-// TODO: Replace with $9 single-template Dodo link when created
+// Creem Payments Checkout URLs
+// Fight vs Pay 3-Yr ROI Workbook ($15)
 export const DODO_TIER1_URL =
-  'https://mail.lianu.com/api/creem/checkout?pid=prod_7T5pRdrGrJugfSOB1sXZfb&src=ticketfig_tier1_tbwd&redirect_url=https%3A%2F%2Fticketfig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess';
-// Tier 2 ($19): Complete Ticket Defense & Discovery Kit (MOST POPULAR)
+  'https://www.creem.io/product/prod_55lWarErrJ7JRx4yxRfCaQ?src=ticketfig_tier1_tbwd';
 export const DODO_TIER2_URL =
-  'https://mail.lianu.com/api/creem/checkout?pid=prod_7T5pRdrGrJugfSOB1sXZfb&src=ticketfig_tier2_defense&redirect_url=https%3A%2F%2Fticketfig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess';
+  'https://www.creem.io/product/prod_55lWarErrJ7JRx4yxRfCaQ?src=ticketfig_tier2_defense';
 
 interface VipConversionModuleProps {
   stateName: string;
