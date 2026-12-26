@@ -11,7 +11,7 @@ import {
 } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
-  title: "Speeding Ticket Insurance Cost: 3-Year Hike & Breakeven (2026–2027)",
+  title: "Speeding Ticket Insurance Cost (2026–2027): 3-Yr Hike",
   description:
     "Calculate your 3-year insurance hike vs fight-vs-pay breakeven for 2026–2027. Compare court fines, DMV points, and 51-jurisdiction surcharge estimates in seconds.",
   alternates: {

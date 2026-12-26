@@ -6,7 +6,7 @@ import TableExitStrip from "@/components/TableExitStrip";
 import { CiteThisPage } from "@/components/CiteThisPage";
 
 export const metadata: Metadata = {
-  title: "Driver License Compact & NRVC Suspension Lookup (2026–2027)",
+  title: "Driver License Compact States (2026–2027) & Points",
   description:
     "Out-of-state ticket & point transfer lookup for all 51 jurisdictions. Check the 5 Non-DLC states (GA, MA, MI, TN, WI), NRVC suspension holds, and 3-year insurance hikes.",
   alternates: {
